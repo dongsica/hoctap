@@ -2,7 +2,7 @@
 const KHOA = 'on-bai-v1';
 
 // Tháng 8–12 là học kì 1, còn lại coi là học kì 2. Bố mẹ đổi được.
-export const moi = () => ({ phienBan: 1, lop: 2, hinh: '', bamSo: false, tuDocDe: null, gioiHan: 0, docSai: [], tocDo: [], muc: 1, hocKi: new Date().getMonth() >= 7 ? 1 : 2, tatTieng: false, toi: false, ten: '', daBatDau: false, daHuongDan: false, sao: 0, soPhien: 0, ngayHoc: '', onLai: [], thongKe: {}, cauTuThem: [], daKiemTra: [], chang: { toan: 0, tiengViet: 0, tiengAnh: 0 }, nhatKy: [] });
+export const moi = () => ({ phienBan: 1, lop: 2, hinh: '', vietTay: false, tuDocDe: null, gioiHan: 0, docSai: [], tocDo: [], muc: 1, hocKi: new Date().getMonth() >= 7 ? 1 : 2, tatTieng: false, toi: false, ten: '', daBatDau: false, daHuongDan: false, sao: 0, soPhien: 0, ngayHoc: '', onLai: [], thongKe: {}, cauTuThem: [], daKiemTra: [], chang: { toan: 0, tiengViet: 0, tiengAnh: 0 }, nhatKy: [] });
 
 // Mỗi bé một khoá riêng; bé đầu tiên dùng khoá cũ để không mất tiến độ.
 const KHOA_BE = 'on-bai-be';

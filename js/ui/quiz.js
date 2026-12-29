@@ -58,13 +58,10 @@ export function trangHoc(app, mon) {
         ${c.kieu === 'chon'
           ? `<div class="u015 luachon n${c.luaChon.length} ${c.to ? 'to' : ''} ${c.luaChon.every(x => /^[<>=]$/.test(x)) ? 'dau' : ''}"><div class="u015-grp" role="group" aria-label="Các đáp án"><span class="u015-frame" aria-hidden="true"></span>
               ${c.luaChon.map((x, k) => `<button type="button" class="u015-opt" data-k="${k}"><span class="u015-dot" aria-hidden="true"></span><span>${esc(x)}</span></button>`).join('')}</div></div>`
-          : `<div class="u480 ${tienDo.bamSo ? '' : 'viet'}"><section class="u480-c">
-              <div class="cach-nhap" role="group" aria-label="Cách trả lời">
-                <button type="button" data-cach="viet" aria-pressed="${!tienDo.bamSo}">Viết tay</button>
-                <button type="button" data-cach="bam" aria-pressed="${!!tienDo.bamSo}">Bấm số</button>
-              </div>
+          : `<div class="u480 ${tienDo.vietTay ? 'viet' : ''}"><section class="u480-c">
+              <div class="cach-nhap"><button type="button" data-cach aria-pressed="${!!tienDo.vietTay}">${tienDo.vietTay ? 'Bấm số' : 'Viết tay'}</button></div>
               <p class="u480-so" aria-live="polite">?</p>
-              <div class="o-viet"><canvas width="600" height="400" role="img" aria-label="Ô viết số bằng tay"></canvas><p class="mo">Viết từng chữ số rồi nhấc tay.</p></div>
+              <div class="o-viet"><canvas width="600" height="480" role="img" aria-label="Ô viết số bằng tay"></canvas><p class="mo">Viết từng chữ số rồi nhấc tay.</p></div>
               <div class="u480-pad">${[1, 2, 3, 4, 5, 6, 7, 8, 9].map(n => `<button type="button" class="u480-k" data-n="${n}"><span>${n}</span></button>`).join('')}
                 <button type="button" class="u480-k" data-xoa aria-label="Xoá">${ICON.xoa}</button>
                 <button type="button" class="u480-k" data-n="0"><span>0</span></button>
@@ -129,13 +126,15 @@ export function trangHoc(app, mon) {
     };
     goc.querySelectorAll('[data-n]').forEach(b => (b.onclick = () => go(b.dataset.n)));
     const oViet = ganOViet(goc.querySelector('.o-viet canvas'), go, phim.signal);
-    goc.querySelectorAll('[data-cach]').forEach(b => (b.onclick = () => {
-      tienDo.bamSo = b.dataset.cach === 'bam';
+    const doiCach = goc.querySelector('[data-cach]');
+    doiCach.onclick = () => {
+      tienDo.vietTay = !tienDo.vietTay;
       app.luu();
       oViet();
-      goc.querySelector('.u480').classList.toggle('viet', !tienDo.bamSo);
-      goc.querySelectorAll('[data-cach]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
-    }));
+      goc.querySelector('.u480').classList.toggle('viet', tienDo.vietTay);
+      doiCach.setAttribute('aria-pressed', String(tienDo.vietTay));
+      doiCach.textContent = tienDo.vietTay ? 'Bấm số' : 'Viết tay';
+    };
     goc.querySelector('[data-xoa]').onclick = xoa;
     ok.onclick = nop;
     document.addEventListener('keydown', e => {

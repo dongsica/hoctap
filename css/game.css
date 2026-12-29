@@ -114,3 +114,12 @@ html[data-theme="dark"] .de-phep { background: #223255; color: #eaf2ff; }
 .u015.dau .u015-grp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .u015.dau .u015-opt { justify-content: center; min-height: 92px; font-size: 48px; font-weight: 900; }
 .u015.dau .u015-dot { display: none; }
+
+/* Ô trả lời bằng số: nút đổi cách nhỏ ở góc, ô viết tay rộng hết khung */
+.u480 .u480-c { max-width: 420px; padding: 10px 10px 8px; }
+.u480 .cach-nhap { justify-content: flex-end; margin-bottom: 6px; }
+.u480 .cach-nhap button { min-height: 36px; padding: 0 14px; font-size: 14px; }
+.u480 .o-viet canvas { max-width: 100%; aspect-ratio: 5 / 4; }
+.u480 .o-viet p { display: none; }
+.u480.viet .u480-pad { margin-top: 8px; }
+.u480 .u480-pad { grid-auto-rows: 64px; }
