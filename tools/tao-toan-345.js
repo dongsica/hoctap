@@ -9,7 +9,7 @@ const LOP = {
     ['soSanh10', 1, S, 'So sánh số đến 10', 'So sánh các số trong phạm vi 10.', 'Xếp hai nhóm kẹo rồi hỏi nhóm nào nhiều hơn.'],
     ['cong10', 1, S, 'Cộng trong phạm vi 10', 'Cộng nhẩm trong phạm vi 10.', 'Dùng ngón tay hoặc que tính.'],
     ['tru10', 1, S, 'Trừ trong phạm vi 10', 'Trừ nhẩm trong phạm vi 10.', 'Bày đồ vật rồi lấy bớt đi.'],
-    ['tachGop', 1, S, 'Tách và gộp số', 'Nhận biết ý nghĩa phép cộng, phép trừ.', 'Chia một nắm sỏi thành hai phần.'],
+    ['tachGop', 1, S, 'Trừ để tìm phần còn lại', 'Nhận biết ý nghĩa phép cộng, phép trừ.', 'Chia một nắm sỏi thành hai phần.'],
     ['lonBe10', 1, S, 'Số lớn nhất, bé nhất', 'Xếp thứ tự các số (nhóm không quá 4 số).', 'Viết số ra giấy để con xếp.'],
     ['hinhPhang', 1, H, 'Hình vuông, tròn, tam giác, chữ nhật', 'Nhận dạng hình vuông, tròn, tam giác, chữ nhật.', 'Tìm các hình quanh nhà.'],
     ['khoiHop', 1, H, 'Khối lập phương, khối hộp', 'Nhận dạng khối lập phương, khối hộp chữ nhật.', 'So xúc xắc với hộp sữa.'],

@@ -86,7 +86,7 @@ export function taoPhien(dsDang, tienDo, homNay, seed, mon) {
   const chuaDoc = d => tienDo.lop === 1 && (tienDo.muc || 1) === 1 && d.id.endsWith('docHieu');
   const cuaMon = dsDang.filter(d => d.mon === mon && cungLop(d) && !chuaDoc(d) && (!ki1 || d.hocKi === 1));
   const onCuaMon = tienDo.onLai.filter(x => (x.cau.mon || 'toan') === mon && cungLop(x.cau));
-  const on = denHan(onCuaMon, homNay).slice(0, TOI_DA_ON).map(x => ({ ...x.cau, laOnLai: true }));
+  const on = denHan(onCuaMon, homNay).slice(0, TOI_DA_ON).map(x => ({ ...x.cau, cauHoi: x.cau.cauHoi.replace(/^Số (\d+) gồm (\d+) và số mấy\?$/, '$1 − $2 = ?'), laOnLai: true }));
   const dangOn = new Set(tienDo.onLai.map(x => x.id));
   const them = r.tron(tienDo.cauTuThem.filter(c => (c.mon || 'toan') === mon && cungLop(c) && !dangOn.has(c.id)))
     .slice(0, TOI_DA_TU_THEM).map(c => cauTuThem(r, c));

@@ -27,7 +27,7 @@ export const hamSinh = {
   },
   tachGop(r) {
     const tong = r.so(3, 10), a = r.so(1, tong - 1);
-    return { cauHoi: `Số ${tong} gồm ${a} và số mấy?`, ...nhap(tong - a), giaiThich: `Gộp ${a} và ${tong - a} được ${tong}.` };
+    return { cauHoi: `${tong} − ${a} = ?`, ...nhap(tong - a), giaiThich: `Có ${tong}, bớt ${a} còn ${tong - a}. Thử lại: ${tong - a} + ${a} = ${tong}.` };
   },
   lonBe10(r) {
     const ds = r.khacNhau(4, 0, 10), lon = r() < 0.5, kq = lon ? Math.max(...ds) : Math.min(...ds);
