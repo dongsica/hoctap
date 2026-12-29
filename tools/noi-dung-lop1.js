@@ -33,13 +33,6 @@ Lỡ làm đổ nước của bạn, em nói gì?|Xin lỗi bạn!|Cảm ơn b�
 Muốn ra ngoài lớp, em nói gì?|Thưa cô, cho em ra ngoài ạ.|Cô ơi, đi đây.|Cảm ơn cô ạ.|Xin phép thì nói lễ phép.
 Đi học về, em nói gì với ông bà?|Cháu chào ông bà ạ!|Ông bà đâu rồi?|Cháu đi đây!|Về đến nhà thì chào người lớn.
 Bạn chúc mừng sinh nhật em, em nói gì?|Mình cảm ơn bạn!|Mình xin lỗi!|Không có gì!|Được chúc thì cảm ơn.`)),
-  D('tv1-dauCau', 'Dấu chấm, dấu chấm hỏi', 'Nhận biết công dụng của dấu chấm, dấu chấm hỏi.', 'Đọc câu, lên giọng ở câu hỏi cho con nghe.', bang(`
-Cuối câu “Bé đi học” đặt dấu gì?|.|?||Câu kể kết thúc bằng dấu chấm.
-Cuối câu “Mẹ đâu rồi” đặt dấu gì?|?|.||Câu hỏi kết thúc bằng dấu chấm hỏi.
-Cuối câu “Con mèo ngủ” đặt dấu gì?|.|?||Câu kể kết thúc bằng dấu chấm.
-Cuối câu “Bạn tên là gì” đặt dấu gì?|?|.||Đây là câu hỏi.
-Cuối câu “Nhà em có ba người” đặt dấu gì?|.|?||Câu kể kết thúc bằng dấu chấm.
-Cuối câu “Bạn có bút không” đặt dấu gì?|?|.||Đây là câu hỏi.`)),
   D('tv1-docHieu', 'Đọc hiểu', 'Đọc đúng đoạn ngắn và trả lời câu hỏi đơn giản.', 'Cho con chỉ tay vào từng tiếng khi đọc.', docHieu([
     ['Bà cho bé Na quả cam. Quả cam to và ngọt. Na mời bà ăn cùng.', `
 Ai cho Na quả cam?|Bà|Mẹ|Bố|Câu đầu nói bà cho.

@@ -465,69 +465,6 @@
    ]
   },
   {
-   "id": "tv1-dauCau",
-   "ten": "Dấu chấm, dấu chấm hỏi",
-   "yeuCauCanDat": "Nhận biết công dụng của dấu chấm, dấu chấm hỏi.",
-   "goiYPhuHuynh": "Đọc câu, lên giọng ở câu hỏi cho con nghe.",
-   "trangThai": "chua_kiem_tra",
-   "cau": [
-    {
-     "cauHoi": "Cuối câu “Bé đi học” đặt dấu gì?",
-     "luaChon": [
-      ".",
-      "?"
-     ],
-     "dapAn": 0,
-     "giaiThich": "Câu kể kết thúc bằng dấu chấm."
-    },
-    {
-     "cauHoi": "Cuối câu “Mẹ đâu rồi” đặt dấu gì?",
-     "luaChon": [
-      "?",
-      "."
-     ],
-     "dapAn": 0,
-     "giaiThich": "Câu hỏi kết thúc bằng dấu chấm hỏi."
-    },
-    {
-     "cauHoi": "Cuối câu “Con mèo ngủ” đặt dấu gì?",
-     "luaChon": [
-      ".",
-      "?"
-     ],
-     "dapAn": 0,
-     "giaiThich": "Câu kể kết thúc bằng dấu chấm."
-    },
-    {
-     "cauHoi": "Cuối câu “Bạn tên là gì” đặt dấu gì?",
-     "luaChon": [
-      "?",
-      "."
-     ],
-     "dapAn": 0,
-     "giaiThich": "Đây là câu hỏi."
-    },
-    {
-     "cauHoi": "Cuối câu “Nhà em có ba người” đặt dấu gì?",
-     "luaChon": [
-      ".",
-      "?"
-     ],
-     "dapAn": 0,
-     "giaiThich": "Câu kể kết thúc bằng dấu chấm."
-    },
-    {
-     "cauHoi": "Cuối câu “Bạn có bút không” đặt dấu gì?",
-     "luaChon": [
-      "?",
-      "."
-     ],
-     "dapAn": 0,
-     "giaiThich": "Đây là câu hỏi."
-    }
-   ]
-  },
-  {
    "id": "tv1-docHieu",
    "ten": "Đọc hiểu",
    "yeuCauCanDat": "Đọc đúng đoạn ngắn và trả lời câu hỏi đơn giản.",
