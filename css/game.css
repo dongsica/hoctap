@@ -123,3 +123,5 @@ html[data-theme="dark"] .de-phep { background: #223255; color: #eaf2ff; }
 .u480 .o-viet p { display: none; }
 .u480.viet .u480-pad { margin-top: 8px; }
 .u480 .u480-pad { grid-auto-rows: 64px; }
+.de-so { color: #d61f45; font-size: 1.35em; font-weight: 900; white-space: nowrap; }
+html[data-theme="dark"] .de-so { color: #ff7d92; }

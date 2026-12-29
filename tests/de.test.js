@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { tachDe } from '../js/ui/de.js';
+import { tachDe, toSo } from '../js/ui/de.js';
 import { quaDe } from '../js/session.js';
 
 test('lời dặn tách khỏi phép tính', () => {
@@ -14,4 +14,9 @@ test('lời dặn tách khỏi phép tính', () => {
 test('bỏ đề quá hiển nhiên', () => {
   for (const x of ['2 − 1 = ?', '5 × 1 = ?', '5 : 5 = ?', '20 − 20 = ?', 'Điền dấu >, < hoặc =: 4 … 4']) assert.ok(quaDe(x), x);
   for (const x of ['5 − 3 = ?', '4 + 2 = ?', '14 : 2 = ?', 'Điền dấu >, < hoặc =: 6 … 7']) assert.ok(!quaDe(x), x);
+});
+
+test('con số trong đề được đánh dấu, chữ thường vẫn được thoát ký tự', () => {
+  assert.equal(toSo('cho 3 cái <kẹo>'), 'cho <b class="de-so">3</b> cái &lt;kẹo&gt;');
+  assert.equal(toSo('giá 50 000 đồng'), 'giá <b class="de-so">50 000</b> đồng');
 });

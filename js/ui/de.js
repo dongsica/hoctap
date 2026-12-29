@@ -15,8 +15,11 @@ export function tachDe(cau) {
   return k > 0 ? { cho: y.slice(0, k).join(' '), loi: y.slice(k).join(' ') } : { loi: cau };
 }
 
+// Con số trong lời văn được tô đỏ, phóng to. Tách trước khi thoát ký tự để không đụng mã HTML.
+export const toSo = s => s.split(/(\d+(?:[ \u00a0]\d{3})*(?:,\d+)?)/).map((x, i) => (i % 2 ? `<b class="de-so">${x}</b>` : esc(x))).join('');
+
 export function veDe(cau) {
   const { cho, loi, phep } = tachDe(cau);
   const o = '<span class="o-trong" role="img" aria-label="ô trống"></span>';
-  return `${cho ? `<p class="de-cho">${esc(cho)}</p>` : ''}<p class="cauhoi">${esc(loi)}</p>${phep ? `<p class="de-phep">${esc(phep).replace(/…|\?/g, o)}</p>` : ''}`;
+  return `${cho ? `<p class="de-cho">${toSo(cho)}</p>` : ''}<p class="cauhoi">${toSo(loi)}</p>${phep ? `<p class="de-phep">${esc(phep).replace(/…|\?/g, o)}</p>` : ''}`;
 }
