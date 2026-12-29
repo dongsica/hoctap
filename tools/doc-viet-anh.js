@@ -11,7 +11,7 @@ export function themDocViet(dang, lop) {
     cau.push(x.hinh
       ? { cauHoi: `Đọc từ “${x.en}” rồi chọn hình.`, luaChon: [x.dap, ...khac.map(k => k.dap)], tu: x.en, to: true, ...chung }
       : { cauHoi: `Đọc từ “${x.en}”. Từ này nghĩa là gì?`, luaChon: [x.dap, ...khac.map(k => k.dap)], tu: x.en, ...chung });
-    if (!x.hinh) cau.push({ cauHoi: `“${x.dap}” tiếng Anh là từ nào?`, luaChon: [x.en, ...khac.map(k => k.en)], ...chung });
+    if (!x.hinh && !dang.cau.some(c => c.cauHoi === `“${x.dap}” trong tiếng Anh là gì?`)) cau.push({ cauHoi: `“${x.dap}” tiếng Anh là từ nào?`, luaChon: [x.en, ...khac.map(k => k.en)], ...chung });
     // Viết: xếp các chữ cái. Lớp 1 chỉ từ ngắn và được nhìn mẫu.
     if (/^[a-z]{3,8}$/.test(x.en) && (lop > 1 || x.en.length <= 4)) {
       cau.push({

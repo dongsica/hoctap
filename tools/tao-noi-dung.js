@@ -6,6 +6,7 @@ import * as lop3 from './noi-dung-lop3.js';
 import * as lop4 from './noi-dung-lop4.js';
 import * as lop5 from './noi-dung-lop5.js';
 import { themDocViet } from './doc-viet-anh.js';
+import { trichCau } from './trich-cau.js';
 
 // Câu chọn: [câu hỏi, đáp án đúng, [đáp án sai], giải thích, thêm]
 const C = (cauHoi, dung, sai, giaiThich, them = {}) => ({ cauHoi, luaChon: [dung, ...sai], dapAn: 0, giaiThich, ...them });
@@ -139,7 +140,7 @@ const LOP = {
 for (const [thuMuc, mon] of [['tieng-viet', 'tiengViet'], ['tieng-anh', 'tiengAnh']]) {
   mkdirSync(new URL(`../data/${thuMuc}/`, import.meta.url), { recursive: true });
   for (const [lop, nd] of Object.entries(LOP)) {
-    const dang = mon === 'tiengAnh' ? nd[mon].map(d => themDocViet(d, Number(lop))) : nd[mon];
+    const dang = nd[mon].map(d => trichCau(mon === 'tiengAnh' ? themDocViet(d, Number(lop)) : d));
     writeFileSync(new URL(`../data/${thuMuc}/lop-${lop}.json`, import.meta.url), JSON.stringify({ mon, lop: Number(lop), dang }, null, 1) + '\n');
     console.log(thuMuc, 'lớp', lop, dang.length, 'dạng', dang.reduce((s, d) => s + d.cau.length, 0), 'câu');
   }

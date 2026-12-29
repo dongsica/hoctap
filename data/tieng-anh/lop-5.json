@@ -147,16 +147,6 @@
      "giaiThich": "“Maths” nghĩa là “môn Toán”."
     },
     {
-     "cauHoi": "“môn Toán” tiếng Anh là từ nào?",
-     "luaChon": [
-      "Maths",
-      "History",
-      "Art"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“Maths” nghĩa là “môn Toán”."
-    },
-    {
      "cauHoi": "Đọc từ “Science”. Từ này nghĩa là gì?",
      "luaChon": [
       "môn Khoa học",
@@ -164,16 +154,6 @@
       "môn Toán"
      ],
      "tu": "Science",
-     "dapAn": 0,
-     "giaiThich": "“Science” nghĩa là “môn Khoa học”."
-    },
-    {
-     "cauHoi": "“môn Khoa học” tiếng Anh là từ nào?",
-     "luaChon": [
-      "Science",
-      "Geography",
-      "Maths"
-     ],
      "dapAn": 0,
      "giaiThich": "“Science” nghĩa là “môn Khoa học”."
     },
@@ -189,16 +169,6 @@
      "giaiThich": "“History” nghĩa là “môn Lịch sử”."
     },
     {
-     "cauHoi": "“môn Lịch sử” tiếng Anh là từ nào?",
-     "luaChon": [
-      "History",
-      "Music",
-      "Science"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“History” nghĩa là “môn Lịch sử”."
-    },
-    {
      "cauHoi": "Đọc từ “Geography”. Từ này nghĩa là gì?",
      "luaChon": [
       "môn Địa lí",
@@ -206,16 +176,6 @@
       "môn Lịch sử"
      ],
      "tu": "Geography",
-     "dapAn": 0,
-     "giaiThich": "“Geography” nghĩa là “môn Địa lí”."
-    },
-    {
-     "cauHoi": "“môn Địa lí” tiếng Anh là từ nào?",
-     "luaChon": [
-      "Geography",
-      "Art",
-      "History"
-     ],
      "dapAn": 0,
      "giaiThich": "“Geography” nghĩa là “môn Địa lí”."
     },
@@ -231,16 +191,6 @@
      "giaiThich": "“Music” nghĩa là “môn Âm nhạc”."
     },
     {
-     "cauHoi": "“môn Âm nhạc” tiếng Anh là từ nào?",
-     "luaChon": [
-      "Music",
-      "Maths",
-      "Geography"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“Music” nghĩa là “môn Âm nhạc”."
-    },
-    {
      "cauHoi": "Đọc từ “Art”. Từ này nghĩa là gì?",
      "luaChon": [
       "môn Mĩ thuật",
@@ -248,16 +198,6 @@
       "môn Âm nhạc"
      ],
      "tu": "Art",
-     "dapAn": 0,
-     "giaiThich": "“Art” nghĩa là “môn Mĩ thuật”."
-    },
-    {
-     "cauHoi": "“môn Mĩ thuật” tiếng Anh là từ nào?",
-     "luaChon": [
-      "Art",
-      "Science",
-      "Music"
-     ],
      "dapAn": 0,
      "giaiThich": "“Art” nghĩa là “môn Mĩ thuật”."
     }
@@ -408,16 +348,6 @@
      "giaiThich": "“headache” nghĩa là “đau đầu”."
     },
     {
-     "cauHoi": "“đau đầu” tiếng Anh là từ nào?",
-     "luaChon": [
-      "headache",
-      "fever",
-      "stomach ache"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“headache” nghĩa là “đau đầu”."
-    },
-    {
      "cauHoi": "Xếp chữ: “đau đầu” tiếng Anh viết thế nào?",
      "luaChon": [
       "headache"
@@ -438,16 +368,6 @@
      "giaiThich": "“toothache” nghĩa là “đau răng”."
     },
     {
-     "cauHoi": "“đau răng” tiếng Anh là từ nào?",
-     "luaChon": [
-      "toothache",
-      "cough",
-      "headache"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“toothache” nghĩa là “đau răng”."
-    },
-    {
      "cauHoi": "Đọc từ “fever”. Từ này nghĩa là gì?",
      "luaChon": [
       "sốt",
@@ -455,16 +375,6 @@
       "đau răng"
      ],
      "tu": "fever",
-     "dapAn": 0,
-     "giaiThich": "“fever” nghĩa là “sốt”."
-    },
-    {
-     "cauHoi": "“sốt” tiếng Anh là từ nào?",
-     "luaChon": [
-      "fever",
-      "sore throat",
-      "toothache"
-     ],
      "dapAn": 0,
      "giaiThich": "“fever” nghĩa là “sốt”."
     },
@@ -489,16 +399,6 @@
      "giaiThich": "“cough” nghĩa là “ho”."
     },
     {
-     "cauHoi": "“ho” tiếng Anh là từ nào?",
-     "luaChon": [
-      "cough",
-      "stomach ache",
-      "fever"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“cough” nghĩa là “ho”."
-    },
-    {
      "cauHoi": "Xếp chữ: “ho” tiếng Anh viết thế nào?",
      "luaChon": [
       "cough"
@@ -519,16 +419,6 @@
      "giaiThich": "“sore throat” nghĩa là “đau họng”."
     },
     {
-     "cauHoi": "“đau họng” tiếng Anh là từ nào?",
-     "luaChon": [
-      "sore throat",
-      "headache",
-      "cough"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“sore throat” nghĩa là “đau họng”."
-    },
-    {
      "cauHoi": "Đọc từ “stomach ache”. Từ này nghĩa là gì?",
      "luaChon": [
       "đau bụng",
@@ -536,16 +426,6 @@
       "đau họng"
      ],
      "tu": "stomach ache",
-     "dapAn": 0,
-     "giaiThich": "“stomach ache” nghĩa là “đau bụng”."
-    },
-    {
-     "cauHoi": "“đau bụng” tiếng Anh là từ nào?",
-     "luaChon": [
-      "stomach ache",
-      "toothache",
-      "sore throat"
-     ],
      "dapAn": 0,
      "giaiThich": "“stomach ache” nghĩa là “đau bụng”."
     }
@@ -696,16 +576,6 @@
      "giaiThich": "“beach” nghĩa là “bãi biển”."
     },
     {
-     "cauHoi": "“bãi biển” tiếng Anh là từ nào?",
-     "luaChon": [
-      "beach",
-      "island",
-      "fireworks"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“beach” nghĩa là “bãi biển”."
-    },
-    {
      "cauHoi": "Xếp chữ: “bãi biển” tiếng Anh viết thế nào?",
      "luaChon": [
       "beach"
@@ -722,16 +592,6 @@
       "bãi biển"
      ],
      "tu": "mountain",
-     "dapAn": 0,
-     "giaiThich": "“mountain” nghĩa là “ngọn núi”."
-    },
-    {
-     "cauHoi": "“ngọn núi” tiếng Anh là từ nào?",
-     "luaChon": [
-      "mountain",
-      "festival",
-      "beach"
-     ],
      "dapAn": 0,
      "giaiThich": "“mountain” nghĩa là “ngọn núi”."
     },
@@ -756,16 +616,6 @@
      "giaiThich": "“island” nghĩa là “hòn đảo”."
     },
     {
-     "cauHoi": "“hòn đảo” tiếng Anh là từ nào?",
-     "luaChon": [
-      "island",
-      "New Year",
-      "mountain"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“island” nghĩa là “hòn đảo”."
-    },
-    {
      "cauHoi": "Xếp chữ: “hòn đảo” tiếng Anh viết thế nào?",
      "luaChon": [
       "island"
@@ -782,16 +632,6 @@
       "hòn đảo"
      ],
      "tu": "festival",
-     "dapAn": 0,
-     "giaiThich": "“festival” nghĩa là “lễ hội”."
-    },
-    {
-     "cauHoi": "“lễ hội” tiếng Anh là từ nào?",
-     "luaChon": [
-      "festival",
-      "fireworks",
-      "island"
-     ],
      "dapAn": 0,
      "giaiThich": "“festival” nghĩa là “lễ hội”."
     },
@@ -816,16 +656,6 @@
      "giaiThich": "“New Year” nghĩa là “Năm mới”."
     },
     {
-     "cauHoi": "“Năm mới” tiếng Anh là từ nào?",
-     "luaChon": [
-      "New Year",
-      "beach",
-      "festival"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“New Year” nghĩa là “Năm mới”."
-    },
-    {
      "cauHoi": "Đọc từ “fireworks”. Từ này nghĩa là gì?",
      "luaChon": [
       "pháo hoa",
@@ -833,16 +663,6 @@
       "Năm mới"
      ],
      "tu": "fireworks",
-     "dapAn": 0,
-     "giaiThich": "“fireworks” nghĩa là “pháo hoa”."
-    },
-    {
-     "cauHoi": "“pháo hoa” tiếng Anh là từ nào?",
-     "luaChon": [
-      "fireworks",
-      "mountain",
-      "New Year"
-     ],
      "dapAn": 0,
      "giaiThich": "“fireworks” nghĩa là “pháo hoa”."
     }
@@ -993,16 +813,6 @@
      "giaiThich": "“rice” nghĩa là “cơm, gạo”."
     },
     {
-     "cauHoi": "“cơm, gạo” tiếng Anh là từ nào?",
-     "luaChon": [
-      "rice",
-      "vegetables",
-      "water"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“rice” nghĩa là “cơm, gạo”."
-    },
-    {
      "cauHoi": "Xếp chữ: “cơm, gạo” tiếng Anh viết thế nào?",
      "luaChon": [
       "rice"
@@ -1019,16 +829,6 @@
       "cơm, gạo"
      ],
      "tu": "noodles",
-     "dapAn": 0,
-     "giaiThich": "“noodles” nghĩa là “mì, phở sợi”."
-    },
-    {
-     "cauHoi": "“mì, phở sợi” tiếng Anh là từ nào?",
-     "luaChon": [
-      "noodles",
-      "beef",
-      "rice"
-     ],
      "dapAn": 0,
      "giaiThich": "“noodles” nghĩa là “mì, phở sợi”."
     },
@@ -1053,16 +853,6 @@
      "giaiThich": "“vegetables” nghĩa là “rau củ”."
     },
     {
-     "cauHoi": "“rau củ” tiếng Anh là từ nào?",
-     "luaChon": [
-      "vegetables",
-      "orange juice",
-      "noodles"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“vegetables” nghĩa là “rau củ”."
-    },
-    {
      "cauHoi": "Đọc từ “beef”. Từ này nghĩa là gì?",
      "luaChon": [
       "thịt bò",
@@ -1070,16 +860,6 @@
       "rau củ"
      ],
      "tu": "beef",
-     "dapAn": 0,
-     "giaiThich": "“beef” nghĩa là “thịt bò”."
-    },
-    {
-     "cauHoi": "“thịt bò” tiếng Anh là từ nào?",
-     "luaChon": [
-      "beef",
-      "water",
-      "vegetables"
-     ],
      "dapAn": 0,
      "giaiThich": "“beef” nghĩa là “thịt bò”."
     },
@@ -1104,16 +884,6 @@
      "giaiThich": "“orange juice” nghĩa là “nước cam”."
     },
     {
-     "cauHoi": "“nước cam” tiếng Anh là từ nào?",
-     "luaChon": [
-      "orange juice",
-      "rice",
-      "beef"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“orange juice” nghĩa là “nước cam”."
-    },
-    {
      "cauHoi": "Đọc từ “water”. Từ này nghĩa là gì?",
      "luaChon": [
       "nước lọc",
@@ -1121,16 +891,6 @@
       "nước cam"
      ],
      "tu": "water",
-     "dapAn": 0,
-     "giaiThich": "“water” nghĩa là “nước lọc”."
-    },
-    {
-     "cauHoi": "“nước lọc” tiếng Anh là từ nào?",
-     "luaChon": [
-      "water",
-      "noodles",
-      "orange juice"
-     ],
      "dapAn": 0,
      "giaiThich": "“water” nghĩa là “nước lọc”."
     },
@@ -1290,16 +1050,6 @@
      "giaiThich": "“pilot” nghĩa là “phi công”."
     },
     {
-     "cauHoi": "“phi công” tiếng Anh là từ nào?",
-     "luaChon": [
-      "pilot",
-      "architect",
-      "firefighter"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“pilot” nghĩa là “phi công”."
-    },
-    {
      "cauHoi": "Xếp chữ: “phi công” tiếng Anh viết thế nào?",
      "luaChon": [
       "pilot"
@@ -1316,16 +1066,6 @@
       "phi công"
      ],
      "tu": "writer",
-     "dapAn": 0,
-     "giaiThich": "“writer” nghĩa là “nhà văn”."
-    },
-    {
-     "cauHoi": "“nhà văn” tiếng Anh là từ nào?",
-     "luaChon": [
-      "writer",
-      "engineer",
-      "pilot"
-     ],
      "dapAn": 0,
      "giaiThich": "“writer” nghĩa là “nhà văn”."
     },
@@ -1350,16 +1090,6 @@
      "giaiThich": "“architect” nghĩa là “kiến trúc sư”."
     },
     {
-     "cauHoi": "“kiến trúc sư” tiếng Anh là từ nào?",
-     "luaChon": [
-      "architect",
-      "artist",
-      "writer"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“architect” nghĩa là “kiến trúc sư”."
-    },
-    {
      "cauHoi": "Đọc từ “engineer”. Từ này nghĩa là gì?",
      "luaChon": [
       "kĩ sư",
@@ -1367,16 +1097,6 @@
       "kiến trúc sư"
      ],
      "tu": "engineer",
-     "dapAn": 0,
-     "giaiThich": "“engineer” nghĩa là “kĩ sư”."
-    },
-    {
-     "cauHoi": "“kĩ sư” tiếng Anh là từ nào?",
-     "luaChon": [
-      "engineer",
-      "firefighter",
-      "architect"
-     ],
      "dapAn": 0,
      "giaiThich": "“engineer” nghĩa là “kĩ sư”."
     },
@@ -1401,16 +1121,6 @@
      "giaiThich": "“artist” nghĩa là “họa sĩ”."
     },
     {
-     "cauHoi": "“họa sĩ” tiếng Anh là từ nào?",
-     "luaChon": [
-      "artist",
-      "pilot",
-      "engineer"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“artist” nghĩa là “họa sĩ”."
-    },
-    {
      "cauHoi": "Xếp chữ: “họa sĩ” tiếng Anh viết thế nào?",
      "luaChon": [
       "artist"
@@ -1427,16 +1137,6 @@
       "họa sĩ"
      ],
      "tu": "firefighter",
-     "dapAn": 0,
-     "giaiThich": "“firefighter” nghĩa là “lính cứu hỏa”."
-    },
-    {
-     "cauHoi": "“lính cứu hỏa” tiếng Anh là từ nào?",
-     "luaChon": [
-      "firefighter",
-      "writer",
-      "artist"
-     ],
      "dapAn": 0,
      "giaiThich": "“firefighter” nghĩa là “lính cứu hỏa”."
     }
@@ -1470,7 +1170,7 @@
      "giaiThich": "“What’s the matter?” là hỏi bị sao."
     },
     {
-     "cauHoi": "You should … .",
+     "cauHoi": "You have a toothache. You should … .",
      "luaChon": [
       "see a dentist",
       "seeing a dentist",
@@ -1635,7 +1335,7 @@
       "To Hue"
      ],
      "dapAn": 0,
-     "giaiThich": "Câu đầu.",
+     "giaiThich": "Trong bài có câu: “Last summer, Minh went to Ha Long Bay with his family.”",
      "bai": "Last summer, Minh went to Ha Long Bay with his family. They stayed there for three days. On the first day, they took a boat trip and saw many islands. Minh swam in the sea on the second day. He also ate seafood. He thought it was a wonderful holiday."
     },
     {
@@ -1646,7 +1346,7 @@
       "A week"
      ],
      "dapAn": 0,
-     "giaiThich": "Câu thứ hai.",
+     "giaiThich": "Trong bài có câu: “They stayed there for three days.”",
      "bai": "Last summer, Minh went to Ha Long Bay with his family. They stayed there for three days. On the first day, they took a boat trip and saw many islands. Minh swam in the sea on the second day. He also ate seafood. He thought it was a wonderful holiday."
     },
     {
@@ -1657,7 +1357,7 @@
       "He climbed a mountain"
      ],
      "dapAn": 0,
-     "giaiThich": "“Minh swam in the sea on the second day.”",
+     "giaiThich": "Trong bài có câu: “Minh swam in the sea on the second day.”",
      "bai": "Last summer, Minh went to Ha Long Bay with his family. They stayed there for three days. On the first day, they took a boat trip and saw many islands. Minh swam in the sea on the second day. He also ate seafood. He thought it was a wonderful holiday."
     },
     {
@@ -1668,7 +1368,7 @@
       "Twelve"
      ],
      "dapAn": 0,
-     "giaiThich": "Câu thứ hai.",
+     "giaiThich": "Trong bài có câu: “She is eleven years old and she lives near my house.”",
      "bai": "My best friend is Hoa. She is eleven years old and she lives near my house. Her favourite subject is Science because she likes doing experiments. In the future, she would like to be a doctor. She often reads books about the human body in the school library."
     },
     {
@@ -1679,7 +1379,7 @@
       "Because it is easy"
      ],
      "dapAn": 0,
-     "giaiThich": "Câu thứ ba.",
+     "giaiThich": "Trong bài có câu: “Her favourite subject is Science because she likes doing experiments.”",
      "bai": "My best friend is Hoa. She is eleven years old and she lives near my house. Her favourite subject is Science because she likes doing experiments. In the future, she would like to be a doctor. She often reads books about the human body in the school library."
     },
     {
@@ -1690,7 +1390,7 @@
       "A writer"
      ],
      "dapAn": 0,
-     "giaiThich": "Câu thứ tư.",
+     "giaiThich": "Trong bài có câu: “In the future, she would like to be a doctor.”",
      "bai": "My best friend is Hoa. She is eleven years old and she lives near my house. Her favourite subject is Science because she likes doing experiments. In the future, she would like to be a doctor. She often reads books about the human body in the school library."
     }
    ]

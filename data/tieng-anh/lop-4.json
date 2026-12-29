@@ -147,16 +147,6 @@
      "giaiThich": "“get up” nghĩa là “thức dậy”."
     },
     {
-     "cauHoi": "“thức dậy” tiếng Anh là từ nào?",
-     "luaChon": [
-      "get up",
-      "go to school",
-      "go to bed"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“get up” nghĩa là “thức dậy”."
-    },
-    {
      "cauHoi": "Đọc từ “have breakfast”. Từ này nghĩa là gì?",
      "luaChon": [
       "ăn sáng",
@@ -164,16 +154,6 @@
       "thức dậy"
      ],
      "tu": "have breakfast",
-     "dapAn": 0,
-     "giaiThich": "“have breakfast” nghĩa là “ăn sáng”."
-    },
-    {
-     "cauHoi": "“ăn sáng” tiếng Anh là từ nào?",
-     "luaChon": [
-      "have breakfast",
-      "do homework",
-      "get up"
-     ],
      "dapAn": 0,
      "giaiThich": "“have breakfast” nghĩa là “ăn sáng”."
     },
@@ -189,16 +169,6 @@
      "giaiThich": "“go to school” nghĩa là “đi học”."
     },
     {
-     "cauHoi": "“đi học” tiếng Anh là từ nào?",
-     "luaChon": [
-      "go to school",
-      "watch TV",
-      "have breakfast"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“go to school” nghĩa là “đi học”."
-    },
-    {
      "cauHoi": "Đọc từ “do homework”. Từ này nghĩa là gì?",
      "luaChon": [
       "làm bài tập",
@@ -206,16 +176,6 @@
       "đi học"
      ],
      "tu": "do homework",
-     "dapAn": 0,
-     "giaiThich": "“do homework” nghĩa là “làm bài tập”."
-    },
-    {
-     "cauHoi": "“làm bài tập” tiếng Anh là từ nào?",
-     "luaChon": [
-      "do homework",
-      "go to bed",
-      "go to school"
-     ],
      "dapAn": 0,
      "giaiThich": "“do homework” nghĩa là “làm bài tập”."
     },
@@ -231,16 +191,6 @@
      "giaiThich": "“watch TV” nghĩa là “xem ti vi”."
     },
     {
-     "cauHoi": "“xem ti vi” tiếng Anh là từ nào?",
-     "luaChon": [
-      "watch TV",
-      "get up",
-      "do homework"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“watch TV” nghĩa là “xem ti vi”."
-    },
-    {
      "cauHoi": "Đọc từ “go to bed”. Từ này nghĩa là gì?",
      "luaChon": [
       "đi ngủ",
@@ -248,16 +198,6 @@
       "xem ti vi"
      ],
      "tu": "go to bed",
-     "dapAn": 0,
-     "giaiThich": "“go to bed” nghĩa là “đi ngủ”."
-    },
-    {
-     "cauHoi": "“đi ngủ” tiếng Anh là từ nào?",
-     "luaChon": [
-      "go to bed",
-      "have breakfast",
-      "watch TV"
-     ],
      "dapAn": 0,
      "giaiThich": "“go to bed” nghĩa là “đi ngủ”."
     }
@@ -408,16 +348,6 @@
      "giaiThich": "“doctor” nghĩa là “bác sĩ”."
     },
     {
-     "cauHoi": "“bác sĩ” tiếng Anh là từ nào?",
-     "luaChon": [
-      "doctor",
-      "teacher",
-      "worker"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“doctor” nghĩa là “bác sĩ”."
-    },
-    {
      "cauHoi": "Xếp chữ: “bác sĩ” tiếng Anh viết thế nào?",
      "luaChon": [
       "doctor"
@@ -434,16 +364,6 @@
       "bác sĩ"
      ],
      "tu": "nurse",
-     "dapAn": 0,
-     "giaiThich": "“nurse” nghĩa là “y tá”."
-    },
-    {
-     "cauHoi": "“y tá” tiếng Anh là từ nào?",
-     "luaChon": [
-      "nurse",
-      "farmer",
-      "doctor"
-     ],
      "dapAn": 0,
      "giaiThich": "“nurse” nghĩa là “y tá”."
     },
@@ -468,16 +388,6 @@
      "giaiThich": "“teacher” nghĩa là “giáo viên”."
     },
     {
-     "cauHoi": "“giáo viên” tiếng Anh là từ nào?",
-     "luaChon": [
-      "teacher",
-      "driver",
-      "nurse"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“teacher” nghĩa là “giáo viên”."
-    },
-    {
      "cauHoi": "Xếp chữ: “giáo viên” tiếng Anh viết thế nào?",
      "luaChon": [
       "teacher"
@@ -494,16 +404,6 @@
       "giáo viên"
      ],
      "tu": "farmer",
-     "dapAn": 0,
-     "giaiThich": "“farmer” nghĩa là “nông dân”."
-    },
-    {
-     "cauHoi": "“nông dân” tiếng Anh là từ nào?",
-     "luaChon": [
-      "farmer",
-      "worker",
-      "teacher"
-     ],
      "dapAn": 0,
      "giaiThich": "“farmer” nghĩa là “nông dân”."
     },
@@ -528,16 +428,6 @@
      "giaiThich": "“driver” nghĩa là “tài xế”."
     },
     {
-     "cauHoi": "“tài xế” tiếng Anh là từ nào?",
-     "luaChon": [
-      "driver",
-      "doctor",
-      "farmer"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“driver” nghĩa là “tài xế”."
-    },
-    {
      "cauHoi": "Xếp chữ: “tài xế” tiếng Anh viết thế nào?",
      "luaChon": [
       "driver"
@@ -554,16 +444,6 @@
       "tài xế"
      ],
      "tu": "worker",
-     "dapAn": 0,
-     "giaiThich": "“worker” nghĩa là “công nhân”."
-    },
-    {
-     "cauHoi": "“công nhân” tiếng Anh là từ nào?",
-     "luaChon": [
-      "worker",
-      "nurse",
-      "driver"
-     ],
      "dapAn": 0,
      "giaiThich": "“worker” nghĩa là “công nhân”."
     },
@@ -723,16 +603,6 @@
      "giaiThich": "“sunny” nghĩa là “trời nắng”."
     },
     {
-     "cauHoi": "“trời nắng” tiếng Anh là từ nào?",
-     "luaChon": [
-      "sunny",
-      "cloudy",
-      "cold"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“sunny” nghĩa là “trời nắng”."
-    },
-    {
      "cauHoi": "Xếp chữ: “trời nắng” tiếng Anh viết thế nào?",
      "luaChon": [
       "sunny"
@@ -749,16 +619,6 @@
       "trời nắng"
      ],
      "tu": "rainy",
-     "dapAn": 0,
-     "giaiThich": "“rainy” nghĩa là “trời mưa”."
-    },
-    {
-     "cauHoi": "“trời mưa” tiếng Anh là từ nào?",
-     "luaChon": [
-      "rainy",
-      "windy",
-      "sunny"
-     ],
      "dapAn": 0,
      "giaiThich": "“rainy” nghĩa là “trời mưa”."
     },
@@ -783,16 +643,6 @@
      "giaiThich": "“cloudy” nghĩa là “nhiều mây”."
     },
     {
-     "cauHoi": "“nhiều mây” tiếng Anh là từ nào?",
-     "luaChon": [
-      "cloudy",
-      "hot",
-      "rainy"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“cloudy” nghĩa là “nhiều mây”."
-    },
-    {
      "cauHoi": "Xếp chữ: “nhiều mây” tiếng Anh viết thế nào?",
      "luaChon": [
       "cloudy"
@@ -809,16 +659,6 @@
       "nhiều mây"
      ],
      "tu": "windy",
-     "dapAn": 0,
-     "giaiThich": "“windy” nghĩa là “nhiều gió”."
-    },
-    {
-     "cauHoi": "“nhiều gió” tiếng Anh là từ nào?",
-     "luaChon": [
-      "windy",
-      "cold",
-      "cloudy"
-     ],
      "dapAn": 0,
      "giaiThich": "“windy” nghĩa là “nhiều gió”."
     },
@@ -843,16 +683,6 @@
      "giaiThich": "“hot” nghĩa là “nóng”."
     },
     {
-     "cauHoi": "“nóng” tiếng Anh là từ nào?",
-     "luaChon": [
-      "hot",
-      "sunny",
-      "windy"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“hot” nghĩa là “nóng”."
-    },
-    {
      "cauHoi": "Xếp chữ: “nóng” tiếng Anh viết thế nào?",
      "luaChon": [
       "hot"
@@ -869,16 +699,6 @@
       "nóng"
      ],
      "tu": "cold",
-     "dapAn": 0,
-     "giaiThich": "“cold” nghĩa là “lạnh”."
-    },
-    {
-     "cauHoi": "“lạnh” tiếng Anh là từ nào?",
-     "luaChon": [
-      "cold",
-      "rainy",
-      "hot"
-     ],
      "dapAn": 0,
      "giaiThich": "“cold” nghĩa là “lạnh”."
     },
@@ -1038,16 +858,6 @@
      "giaiThich": "“tall” nghĩa là “cao”."
     },
     {
-     "cauHoi": "“cao” tiếng Anh là từ nào?",
-     "luaChon": [
-      "tall",
-      "slim",
-      "strong"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“tall” nghĩa là “cao”."
-    },
-    {
      "cauHoi": "Xếp chữ: “cao” tiếng Anh viết thế nào?",
      "luaChon": [
       "tall"
@@ -1064,16 +874,6 @@
       "cao"
      ],
      "tu": "short",
-     "dapAn": 0,
-     "giaiThich": "“short” nghĩa là “thấp”."
-    },
-    {
-     "cauHoi": "“thấp” tiếng Anh là từ nào?",
-     "luaChon": [
-      "short",
-      "young",
-      "tall"
-     ],
      "dapAn": 0,
      "giaiThich": "“short” nghĩa là “thấp”."
     },
@@ -1098,16 +898,6 @@
      "giaiThich": "“slim” nghĩa là “mảnh khảnh”."
     },
     {
-     "cauHoi": "“mảnh khảnh” tiếng Anh là từ nào?",
-     "luaChon": [
-      "slim",
-      "old",
-      "short"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“slim” nghĩa là “mảnh khảnh”."
-    },
-    {
      "cauHoi": "Xếp chữ: “mảnh khảnh” tiếng Anh viết thế nào?",
      "luaChon": [
       "slim"
@@ -1124,16 +914,6 @@
       "mảnh khảnh"
      ],
      "tu": "young",
-     "dapAn": 0,
-     "giaiThich": "“young” nghĩa là “trẻ”."
-    },
-    {
-     "cauHoi": "“trẻ” tiếng Anh là từ nào?",
-     "luaChon": [
-      "young",
-      "strong",
-      "slim"
-     ],
      "dapAn": 0,
      "giaiThich": "“young” nghĩa là “trẻ”."
     },
@@ -1158,16 +938,6 @@
      "giaiThich": "“old” nghĩa là “già”."
     },
     {
-     "cauHoi": "“già” tiếng Anh là từ nào?",
-     "luaChon": [
-      "old",
-      "tall",
-      "young"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“old” nghĩa là “già”."
-    },
-    {
      "cauHoi": "Xếp chữ: “già” tiếng Anh viết thế nào?",
      "luaChon": [
       "old"
@@ -1184,16 +954,6 @@
       "già"
      ],
      "tu": "strong",
-     "dapAn": 0,
-     "giaiThich": "“strong” nghĩa là “khỏe mạnh”."
-    },
-    {
-     "cauHoi": "“khỏe mạnh” tiếng Anh là từ nào?",
-     "luaChon": [
-      "strong",
-      "short",
-      "old"
-     ],
      "dapAn": 0,
      "giaiThich": "“strong” nghĩa là “khỏe mạnh”."
     },
@@ -1353,16 +1113,6 @@
      "giaiThich": "“library” nghĩa là “thư viện”."
     },
     {
-     "cauHoi": "“thư viện” tiếng Anh là từ nào?",
-     "luaChon": [
-      "library",
-      "hospital",
-      "turn right"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“library” nghĩa là “thư viện”."
-    },
-    {
      "cauHoi": "Xếp chữ: “thư viện” tiếng Anh viết thế nào?",
      "luaChon": [
       "library"
@@ -1379,16 +1129,6 @@
       "thư viện"
      ],
      "tu": "bookshop",
-     "dapAn": 0,
-     "giaiThich": "“bookshop” nghĩa là “hiệu sách”."
-    },
-    {
-     "cauHoi": "“hiệu sách” tiếng Anh là từ nào?",
-     "luaChon": [
-      "bookshop",
-      "park",
-      "library"
-     ],
      "dapAn": 0,
      "giaiThich": "“bookshop” nghĩa là “hiệu sách”."
     },
@@ -1413,16 +1153,6 @@
      "giaiThich": "“hospital” nghĩa là “bệnh viện”."
     },
     {
-     "cauHoi": "“bệnh viện” tiếng Anh là từ nào?",
-     "luaChon": [
-      "hospital",
-      "turn left",
-      "bookshop"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“hospital” nghĩa là “bệnh viện”."
-    },
-    {
      "cauHoi": "Xếp chữ: “bệnh viện” tiếng Anh viết thế nào?",
      "luaChon": [
       "hospital"
@@ -1439,16 +1169,6 @@
       "bệnh viện"
      ],
      "tu": "park",
-     "dapAn": 0,
-     "giaiThich": "“park” nghĩa là “công viên”."
-    },
-    {
-     "cauHoi": "“công viên” tiếng Anh là từ nào?",
-     "luaChon": [
-      "park",
-      "turn right",
-      "hospital"
-     ],
      "dapAn": 0,
      "giaiThich": "“park” nghĩa là “công viên”."
     },
@@ -1473,16 +1193,6 @@
      "giaiThich": "“turn left” nghĩa là “rẽ trái”."
     },
     {
-     "cauHoi": "“rẽ trái” tiếng Anh là từ nào?",
-     "luaChon": [
-      "turn left",
-      "library",
-      "park"
-     ],
-     "dapAn": 0,
-     "giaiThich": "“turn left” nghĩa là “rẽ trái”."
-    },
-    {
      "cauHoi": "Đọc từ “turn right”. Từ này nghĩa là gì?",
      "luaChon": [
       "rẽ phải",
@@ -1490,16 +1200,6 @@
       "rẽ trái"
      ],
      "tu": "turn right",
-     "dapAn": 0,
-     "giaiThich": "“turn right” nghĩa là “rẽ phải”."
-    },
-    {
-     "cauHoi": "“rẽ phải” tiếng Anh là từ nào?",
-     "luaChon": [
-      "turn right",
-      "bookshop",
-      "turn left"
-     ],
      "dapAn": 0,
      "giaiThich": "“turn right” nghĩa là “rẽ phải”."
     }
@@ -1698,7 +1398,7 @@
       "Ten"
      ],
      "dapAn": 0,
-     "giaiThich": "Câu thứ hai: “I am nine years old.”",
+     "giaiThich": "Trong bài có câu: “I am nine years old.”",
      "bai": "My name is Linh. I am nine years old. I get up at six o’clock. I go to school by bike with my brother. After school, I do my homework and help my mum in the kitchen."
     },
     {
@@ -1709,7 +1409,7 @@
       "On foot"
      ],
      "dapAn": 0,
-     "giaiThich": "Câu: “I go to school by bike”.",
+     "giaiThich": "Trong bài có câu: “I go to school by bike with my brother.”",
      "bai": "My name is Linh. I am nine years old. I get up at six o’clock. I go to school by bike with my brother. After school, I do my homework and help my mum in the kitchen."
     },
     {
@@ -1720,7 +1420,7 @@
       "Her teacher"
      ],
      "dapAn": 0,
-     "giaiThich": "Câu cuối: “help my mum in the kitchen”.",
+     "giaiThich": "Trong bài có câu: “After school, I do my homework and help my mum in the kitchen.”",
      "bai": "My name is Linh. I am nine years old. I get up at six o’clock. I go to school by bike with my brother. After school, I do my homework and help my mum in the kitchen."
     },
     {
@@ -1731,7 +1431,7 @@
       "Cloudy"
      ],
      "dapAn": 0,
-     "giaiThich": "Câu thứ hai.",
+     "giaiThich": "Trong bài có câu: “The weather is sunny and warm.”",
      "bai": "It is Sunday today. The weather is sunny and warm. Nam and his father are in the park. Nam is flying a kite. His father is reading a newspaper under a big tree."
     },
     {
@@ -1742,7 +1442,7 @@
       "Swimming"
      ],
      "dapAn": 0,
-     "giaiThich": "“Nam is flying a kite.”",
+     "giaiThich": "Trong bài có câu: “Nam is flying a kite.”",
      "bai": "It is Sunday today. The weather is sunny and warm. Nam and his father are in the park. Nam is flying a kite. His father is reading a newspaper under a big tree."
     },
     {
@@ -1753,7 +1453,7 @@
       "At the library"
      ],
      "dapAn": 0,
-     "giaiThich": "Câu cuối.",
+     "giaiThich": "Trong bài có câu: “His father is reading a newspaper under a big tree.”",
      "bai": "It is Sunday today. The weather is sunny and warm. Nam and his father are in the park. Nam is flying a kite. His father is reading a newspaper under a big tree."
     }
    ]

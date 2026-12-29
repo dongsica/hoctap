@@ -72,7 +72,7 @@ export const tiengAnh = [
   D('ta5-mauCau', 'Hỏi đáp', 'Hỏi đáp về nơi ở, ước mơ, sức khỏe, dự định, quá khứ.', 'Cho con hỏi lại bố mẹ cùng mẫu câu.', bang(`
 What would you like to be in the future?|I’d like to be a pilot.|I’m ten years old.|I like Maths.|Hỏi ước mơ nghề nghiệp.
 What’s the matter with you?|I have a headache.|I have a new bike.|I’m from Vietnam.|“What’s the matter?” là hỏi bị sao.
-You should … .|see a dentist|seeing a dentist|saw a dentist|Sau “should” dùng động từ nguyên mẫu.
+You have a toothache. You should … .|see a dentist|seeing a dentist|saw a dentist|Sau “should” dùng động từ nguyên mẫu.
 Where will you go this summer?|I’ll go to the beach.|I went to the beach.|I go there yesterday.|Hỏi tương lai thì đáp bằng “will”.
 Where were you last weekend?|I was in my hometown.|I will be at home.|I am at school.|Hỏi quá khứ dùng “was, were”.
 How often do you play sports?|Twice a week.|In the yard.|With my friends.|“How often” là hỏi tần suất.
