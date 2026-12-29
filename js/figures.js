@@ -11,6 +11,21 @@ const net = 'stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="
 const cham = (x, y, r = 5) => `<circle cx="${x}" cy="${y}" r="${r}" fill="currentColor"/>`;
 
 const VE = {
+  // Sơ đồ tách – gộp như trong sách: số ở trên, hai phần ở dưới, một phần để trống.
+  tachGop({ tong, a }) {
+    const o = (x, y, t) => `<circle cx="${x}" cy="${y}" r="34" fill="none" ${t === null ? 'stroke="#ff8a2a" stroke-width="4" stroke-dasharray="9 7"' : 'stroke="#2f7fd1" stroke-width="4"'}/>` + chu(x, y + 12, t ?? '?', 34);
+    return svg(260, 180, `<path ${net} d="M112 68 82 108M148 68l30 40"/>` + o(130, 40, n(tong)) + o(62, 138, n(a)) + o(198, 138, null), `Sơ đồ: ${n(tong)} tách thành ${n(a)} và ô trống`);
+  },
+  // Mỗi chục là một bó 10 ô, đơn vị là ô rời.
+  chucDonVi({ chuc, donVi }) {
+    const c = Math.min(n(chuc), 9), d = Math.min(n(donVi), 9);
+    const o = (x, y, mau) => `<rect x="${x}" y="${y}" width="14" height="11" rx="2" fill="${mau}"/>`;
+    let s = '';
+    for (let i = 0; i < c; i++) for (let j = 0; j < 10; j++) s += o(8 + i * 20, 10 + j * 12, '#2f7fd1');
+    for (let i = 0; i < d; i++) s += o(212 + (i % 3) * 22, 94 + Math.floor(i / 3) * 18, '#ff8a2a');
+    s += `<path ${net} opacity=".25" d="M196 10v150"/>` + chu(96, 156, `${c} chục`, 18) + chu(245, 156, `${d} đơn vị`, 18);
+    return svg(290, 166, s, `${c} bó chục và ${d} ô đơn vị`);
+  },
   tiaSo({ dau, buoc, an }) {
     let s = `<path ${net} d="M10 40H310m-10-6 10 6-10 6"/>`;
     for (let i = 0; i < 6; i++) {

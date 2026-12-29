@@ -44,7 +44,7 @@
   },
   {
    "id": "t1-tachGop",
-   "ten": "Trừ để tìm phần còn lại",
+   "ten": "Tách và gộp số",
    "mach": "Số và phép tính",
    "hocKi": 1,
    "hamSinh": "tachGop",

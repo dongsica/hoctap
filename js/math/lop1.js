@@ -27,7 +27,7 @@ export const hamSinh = {
   },
   tachGop(r) {
     const tong = r.so(3, 10), a = r.so(1, tong - 1);
-    return { cauHoi: `${tong} − ${a} = ?`, ...nhap(tong - a), giaiThich: `Có ${tong}, bớt ${a} còn ${tong - a}. Thử lại: ${tong - a} + ${a} = ${tong}.` };
+    return { cauHoi: `${tong} gồm ${a} và mấy?`, hinh: { loai: 'tachGop', tong, a }, ...nhap(tong - a), giaiThich: `Gộp ${a} và ${tong - a} được ${tong}.` };
   },
   lonBe10(r) {
     const ds = r.khacNhau(4, 0, 10), lon = r() < 0.5, kq = lon ? Math.max(...ds) : Math.min(...ds);
@@ -62,7 +62,7 @@ export const hamSinh = {
   },
   chucDonVi(r) {
     const c = r.so(1, 9), d = r.so(0, 9), n = c * 10 + d;
-    return { cauHoi: `${c * 10} + ${d} = ?`, ...nhap(n), giaiThich: `${c} chục là ${c * 10}, thêm ${d} đơn vị được ${n}.` };
+    return { cauHoi: `${c} chục và ${d} đơn vị là số mấy?`, hinh: { loai: 'chucDonVi', chuc: c, donVi: d }, ...nhap(n), giaiThich: `${c} chục là ${c * 10}, thêm ${d} đơn vị được ${n}.` };
   },
   docSo100(r) {
     const n = r.so(11, 99);
