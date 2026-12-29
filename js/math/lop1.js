@@ -62,7 +62,7 @@ export const hamSinh = {
   },
   chucDonVi(r) {
     const c = r.so(1, 9), d = r.so(0, 9), n = c * 10 + d;
-    return { cauHoi: `Số gồm ${c} chục và ${d} đơn vị là số nào?`, ...nhap(n), giaiThich: `${c} chục là ${c * 10}, thêm ${d} đơn vị được ${n}.` };
+    return { cauHoi: `${c * 10} + ${d} = ?`, ...nhap(n), giaiThich: `${c} chục là ${c * 10}, thêm ${d} đơn vị được ${n}.` };
   },
   docSo100(r) {
     const n = r.so(11, 99);

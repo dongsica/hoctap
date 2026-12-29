@@ -9,6 +9,9 @@ export function tachDe(cau) {
   const dau = cau.match(/^([^\d?]+?):\s+(.+)$/);
   if (dau && laPhep(dau[2])) return { loi: dau[1], phep: dau[2].replace(/\.$/, '') };
   if (laPhep(cau)) return { loi: cau.includes('…') ? 'Điền số vào ô trống' : 'Tính', phep: cau };
+  // Một câu nhắc rồi đến phép tính: phép tính vẫn vào khung riêng.
+  const sau = cau.match(/^(.*\.)\s+(\d[^.]*= \?)$/);
+  if (sau && laPhep(sau[2])) return { loi: sau[1], phep: sau[2] };
   // Bài có lời: phần cho biết ở trên, câu hỏi ở dòng riêng.
   const y = cau.split(/(?<=[.?])\s+(?=[\p{Lu}])/u);
   const k = y.findLastIndex(x => x.includes('?'));

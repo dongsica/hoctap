@@ -60,7 +60,7 @@ const KIEM = {
       assert.equal(dung(c), { '🐱': 'Con mèo', '🐶': 'Con chó', '🐰': 'Con thỏ', '🐷': 'Con lợn', '🦆': 'Con vịt' }[c.hinh.ds[i]]);
     },
     daiNgan: c => assert.equal(dung(c), (c.hinh.a > c.hinh.b) === c.cauHoi.includes('dài') ? 'Băng màu tím' : 'Băng màu cam'),
-    chucDonVi: c => { const [a, b] = so(c); bang(c, a * 10 + b); },
+    chucDonVi: c => { const [a, b] = so(c); bang(c, a + b); },
     docSo100(c) {
       if (c.kieu === 'so') assert.equal(docSo(c.dapAn), c.cauHoi.match(/“(.+)”/)[1]);
       else assert.equal(dung(c), docSo(so(c)[0]));
@@ -81,7 +81,7 @@ const KIEM = {
       const [ve, kq] = c.cauHoi.replace('Tìm số thích hợp: ', '').split('=');
       assert.equal(tinh(ve.replace('?', c.dapAn)), Number(kq));
     },
-    gapGiam: c => { const [a, k] = so(c); bang(c, c.cauHoi.startsWith('Gấp') ? a * k : a / k); },
+    gapGiam: c => { const [a, k] = so(c).slice(-2); bang(c, c.cauHoi.startsWith('Gấp') ? a * k : a / k); },
     motPhan: c => { const [, n, t] = so(c); bang(c, t / n); },
     hinhPhanSo: c => bang(c, c.hinh.tu / c.hinh.mau),
     doiDoLuong: doi,
