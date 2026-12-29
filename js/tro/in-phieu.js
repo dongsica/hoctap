@@ -9,7 +9,7 @@ import { taoPhien, MON } from '../session.js';
 const CHU_CAI = 'ABCDEFGH';
 const SO_CHON = [10, 20, 30];
 const laySeed = () => Math.floor(Math.random() * 0x7fffffff);
-const laChon = c => Array.isArray(c.luaChon) && c.luaChon.length > 0;
+const laChon = c => !c.xep && Array.isArray(c.luaChon) && c.luaChon.length > 0;
 const chuCai = i => CHU_CAI[i] || String(i + 1);
 
 function ngayHomNay() {

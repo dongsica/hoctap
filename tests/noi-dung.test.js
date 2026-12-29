@@ -15,7 +15,7 @@ test('câu soạn sẵn: đủ trường, không trùng lựa chọn, trộn v�
     assert.ok(d.ten && d.yeuCauCanDat && d.goiYPhuHuynh && d.trangThai, d.id);
     for (const [i, c] of d.cau.entries()) {
       const o = d.id + ':' + i + ' ' + JSON.stringify(c);
-      assert.ok(c.cauHoi && c.giaiThich && c.luaChon.length >= 2, o);
+      assert.ok(c.cauHoi && c.giaiThich && (c.xep ? c.luaChon.length === 1 : c.luaChon.length >= 2), o);
       assert.equal(new Set(c.luaChon).size, c.luaChon.length, o);
       for (let seed = i; seed < i + 50 * d.cau.length; seed += d.cau.length) {
         const q = taoCau(d, seed);

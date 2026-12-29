@@ -146,6 +146,100 @@
      "dapAn": 0,
      "giaiThich": "Màu trắng là “white”.",
      "emoji": "⚪"
+    },
+    {
+     "cauHoi": "Đọc từ “red” rồi chọn hình.",
+     "luaChon": [
+      "🔴",
+      "🟢",
+      "⚪"
+     ],
+     "tu": "red",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“red” là màu đỏ."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "red"
+     ],
+     "xep": true,
+     "emoji": "🔴",
+     "mau": "red",
+     "dapAn": 0,
+     "giaiThich": "“red” là màu đỏ."
+    },
+    {
+     "cauHoi": "Đọc từ “blue” rồi chọn hình.",
+     "luaChon": [
+      "🔵",
+      "🟡",
+      "🔴"
+     ],
+     "tu": "blue",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“blue” là màu xanh da trời."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "blue"
+     ],
+     "xep": true,
+     "emoji": "🔵",
+     "mau": "blue",
+     "dapAn": 0,
+     "giaiThich": "“blue” là màu xanh da trời."
+    },
+    {
+     "cauHoi": "Đọc từ “green” rồi chọn hình.",
+     "luaChon": [
+      "🟢",
+      "⚫",
+      "🔵"
+     ],
+     "tu": "green",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“green” là màu xanh lá."
+    },
+    {
+     "cauHoi": "Đọc từ “yellow” rồi chọn hình.",
+     "luaChon": [
+      "🟡",
+      "⚪",
+      "🟢"
+     ],
+     "tu": "yellow",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“yellow” là màu vàng."
+    },
+    {
+     "cauHoi": "Đọc từ “black” rồi chọn hình.",
+     "luaChon": [
+      "⚫",
+      "🔴",
+      "🟡"
+     ],
+     "tu": "black",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“black” là màu đen."
+    },
+    {
+     "cauHoi": "Đọc từ “white” rồi chọn hình.",
+     "luaChon": [
+      "⚪",
+      "🔵",
+      "⚫"
+     ],
+     "tu": "white",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“white” là màu trắng."
     }
    ]
   },
@@ -293,6 +387,144 @@
      "dapAn": 0,
      "giaiThich": "Con lợn là “pig”.",
      "emoji": "🐷"
+    },
+    {
+     "cauHoi": "Đọc từ “cat” rồi chọn hình.",
+     "luaChon": [
+      "🐱",
+      "🐟",
+      "🐷"
+     ],
+     "tu": "cat",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“cat” là con mèo."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "cat"
+     ],
+     "xep": true,
+     "emoji": "🐱",
+     "mau": "cat",
+     "dapAn": 0,
+     "giaiThich": "“cat” là con mèo."
+    },
+    {
+     "cauHoi": "Đọc từ “dog” rồi chọn hình.",
+     "luaChon": [
+      "🐶",
+      "🦆",
+      "🐱"
+     ],
+     "tu": "dog",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“dog” là con chó."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "dog"
+     ],
+     "xep": true,
+     "emoji": "🐶",
+     "mau": "dog",
+     "dapAn": 0,
+     "giaiThich": "“dog” là con chó."
+    },
+    {
+     "cauHoi": "Đọc từ “fish” rồi chọn hình.",
+     "luaChon": [
+      "🐟",
+      "🐦",
+      "🐶"
+     ],
+     "tu": "fish",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“fish” là con cá."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "fish"
+     ],
+     "xep": true,
+     "emoji": "🐟",
+     "mau": "fish",
+     "dapAn": 0,
+     "giaiThich": "“fish” là con cá."
+    },
+    {
+     "cauHoi": "Đọc từ “duck” rồi chọn hình.",
+     "luaChon": [
+      "🦆",
+      "🐷",
+      "🐟"
+     ],
+     "tu": "duck",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“duck” là con vịt."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "duck"
+     ],
+     "xep": true,
+     "emoji": "🦆",
+     "mau": "duck",
+     "dapAn": 0,
+     "giaiThich": "“duck” là con vịt."
+    },
+    {
+     "cauHoi": "Đọc từ “bird” rồi chọn hình.",
+     "luaChon": [
+      "🐦",
+      "🐱",
+      "🦆"
+     ],
+     "tu": "bird",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“bird” là con chim."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "bird"
+     ],
+     "xep": true,
+     "emoji": "🐦",
+     "mau": "bird",
+     "dapAn": 0,
+     "giaiThich": "“bird” là con chim."
+    },
+    {
+     "cauHoi": "Đọc từ “pig” rồi chọn hình.",
+     "luaChon": [
+      "🐷",
+      "🐶",
+      "🐦"
+     ],
+     "tu": "pig",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“pig” là con lợn."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "pig"
+     ],
+     "xep": true,
+     "emoji": "🐷",
+     "mau": "pig",
+     "dapAn": 0,
+     "giaiThich": "“pig” là con lợn."
     }
    ]
   },
@@ -440,6 +672,100 @@
      "dapAn": 0,
      "giaiThich": "Cái kéo là “scissors”.",
      "emoji": "✂️"
+    },
+    {
+     "cauHoi": "Đọc từ “book” rồi chọn hình.",
+     "luaChon": [
+      "📕",
+      "🎒",
+      "✂️"
+     ],
+     "tu": "book",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“book” là quyển sách."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "book"
+     ],
+     "xep": true,
+     "emoji": "📕",
+     "mau": "book",
+     "dapAn": 0,
+     "giaiThich": "“book” là quyển sách."
+    },
+    {
+     "cauHoi": "Đọc từ “pencil” rồi chọn hình.",
+     "luaChon": [
+      "✏️",
+      "📏",
+      "📕"
+     ],
+     "tu": "pencil",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“pencil” là bút chì."
+    },
+    {
+     "cauHoi": "Đọc từ “bag” rồi chọn hình.",
+     "luaChon": [
+      "🎒",
+      "🖍️",
+      "✏️"
+     ],
+     "tu": "bag",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“bag” là cái cặp."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "bag"
+     ],
+     "xep": true,
+     "emoji": "🎒",
+     "mau": "bag",
+     "dapAn": 0,
+     "giaiThich": "“bag” là cái cặp."
+    },
+    {
+     "cauHoi": "Đọc từ “ruler” rồi chọn hình.",
+     "luaChon": [
+      "📏",
+      "✂️",
+      "🎒"
+     ],
+     "tu": "ruler",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“ruler” là thước kẻ."
+    },
+    {
+     "cauHoi": "Đọc từ “crayon” rồi chọn hình.",
+     "luaChon": [
+      "🖍️",
+      "📕",
+      "📏"
+     ],
+     "tu": "crayon",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“crayon” là bút sáp."
+    },
+    {
+     "cauHoi": "Đọc từ “scissors” rồi chọn hình.",
+     "luaChon": [
+      "✂️",
+      "✏️",
+      "🖍️"
+     ],
+     "tu": "scissors",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“scissors” là cái kéo."
     }
    ]
   },
@@ -587,6 +913,122 @@
      "dapAn": 0,
      "giaiThich": "Rô bốt là “robot”.",
      "emoji": "🤖"
+    },
+    {
+     "cauHoi": "Đọc từ “ball” rồi chọn hình.",
+     "luaChon": [
+      "⚽",
+      "🪁",
+      "🤖"
+     ],
+     "tu": "ball",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“ball” là quả bóng."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "ball"
+     ],
+     "xep": true,
+     "emoji": "⚽",
+     "mau": "ball",
+     "dapAn": 0,
+     "giaiThich": "“ball” là quả bóng."
+    },
+    {
+     "cauHoi": "Đọc từ “doll” rồi chọn hình.",
+     "luaChon": [
+      "🪆",
+      "🚗",
+      "⚽"
+     ],
+     "tu": "doll",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“doll” là búp bê."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "doll"
+     ],
+     "xep": true,
+     "emoji": "🪆",
+     "mau": "doll",
+     "dapAn": 0,
+     "giaiThich": "“doll” là búp bê."
+    },
+    {
+     "cauHoi": "Đọc từ “kite” rồi chọn hình.",
+     "luaChon": [
+      "🪁",
+      "🧸",
+      "🪆"
+     ],
+     "tu": "kite",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“kite” là cái diều."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "kite"
+     ],
+     "xep": true,
+     "emoji": "🪁",
+     "mau": "kite",
+     "dapAn": 0,
+     "giaiThich": "“kite” là cái diều."
+    },
+    {
+     "cauHoi": "Đọc từ “car” rồi chọn hình.",
+     "luaChon": [
+      "🚗",
+      "🤖",
+      "🪁"
+     ],
+     "tu": "car",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“car” là ô tô."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "car"
+     ],
+     "xep": true,
+     "emoji": "🚗",
+     "mau": "car",
+     "dapAn": 0,
+     "giaiThich": "“car” là ô tô."
+    },
+    {
+     "cauHoi": "Đọc từ “teddy bear” rồi chọn hình.",
+     "luaChon": [
+      "🧸",
+      "⚽",
+      "🚗"
+     ],
+     "tu": "teddy bear",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“teddy bear” là gấu bông."
+    },
+    {
+     "cauHoi": "Đọc từ “robot” rồi chọn hình.",
+     "luaChon": [
+      "🤖",
+      "🪆",
+      "🧸"
+     ],
+     "tu": "robot",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“robot” là rô bốt."
     }
    ]
   },
@@ -734,6 +1176,133 @@
      "dapAn": 0,
      "giaiThich": "Bàn chân là “foot”.",
      "emoji": "🦶"
+    },
+    {
+     "cauHoi": "Đọc từ “eye” rồi chọn hình.",
+     "luaChon": [
+      "👁️",
+      "👃",
+      "🦶"
+     ],
+     "tu": "eye",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“eye” là mắt."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "eye"
+     ],
+     "xep": true,
+     "emoji": "👁️",
+     "mau": "eye",
+     "dapAn": 0,
+     "giaiThich": "“eye” là mắt."
+    },
+    {
+     "cauHoi": "Đọc từ “ear” rồi chọn hình.",
+     "luaChon": [
+      "👂",
+      "👄",
+      "👁️"
+     ],
+     "tu": "ear",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“ear” là tai."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "ear"
+     ],
+     "xep": true,
+     "emoji": "👂",
+     "mau": "ear",
+     "dapAn": 0,
+     "giaiThich": "“ear” là tai."
+    },
+    {
+     "cauHoi": "Đọc từ “nose” rồi chọn hình.",
+     "luaChon": [
+      "👃",
+      "✋",
+      "👂"
+     ],
+     "tu": "nose",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“nose” là mũi."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "nose"
+     ],
+     "xep": true,
+     "emoji": "👃",
+     "mau": "nose",
+     "dapAn": 0,
+     "giaiThich": "“nose” là mũi."
+    },
+    {
+     "cauHoi": "Đọc từ “mouth” rồi chọn hình.",
+     "luaChon": [
+      "👄",
+      "🦶",
+      "👃"
+     ],
+     "tu": "mouth",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“mouth” là miệng."
+    },
+    {
+     "cauHoi": "Đọc từ “hand” rồi chọn hình.",
+     "luaChon": [
+      "✋",
+      "👁️",
+      "👄"
+     ],
+     "tu": "hand",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“hand” là bàn tay."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "hand"
+     ],
+     "xep": true,
+     "emoji": "✋",
+     "mau": "hand",
+     "dapAn": 0,
+     "giaiThich": "“hand” là bàn tay."
+    },
+    {
+     "cauHoi": "Đọc từ “foot” rồi chọn hình.",
+     "luaChon": [
+      "🦶",
+      "👂",
+      "✋"
+     ],
+     "tu": "foot",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“foot” là bàn chân."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "foot"
+     ],
+     "xep": true,
+     "emoji": "🦶",
+     "mau": "foot",
+     "dapAn": 0,
+     "giaiThich": "“foot” là bàn chân."
     }
    ]
   },
@@ -881,6 +1450,89 @@
      "dapAn": 0,
      "giaiThich": "Quả nho là “grapes”.",
      "emoji": "🍇"
+    },
+    {
+     "cauHoi": "Đọc từ “apple” rồi chọn hình.",
+     "luaChon": [
+      "🍎",
+      "🍊",
+      "🍇"
+     ],
+     "tu": "apple",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“apple” là quả táo."
+    },
+    {
+     "cauHoi": "Đọc từ “banana” rồi chọn hình.",
+     "luaChon": [
+      "🍌",
+      "🥭",
+      "🍎"
+     ],
+     "tu": "banana",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“banana” là quả chuối."
+    },
+    {
+     "cauHoi": "Đọc từ “orange” rồi chọn hình.",
+     "luaChon": [
+      "🍊",
+      "🍐",
+      "🍌"
+     ],
+     "tu": "orange",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“orange” là quả cam."
+    },
+    {
+     "cauHoi": "Đọc từ “mango” rồi chọn hình.",
+     "luaChon": [
+      "🥭",
+      "🍇",
+      "🍊"
+     ],
+     "tu": "mango",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“mango” là quả xoài."
+    },
+    {
+     "cauHoi": "Đọc từ “pear” rồi chọn hình.",
+     "luaChon": [
+      "🍐",
+      "🍎",
+      "🥭"
+     ],
+     "tu": "pear",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“pear” là quả lê."
+    },
+    {
+     "cauHoi": "Xếp chữ thành tên tiếng Anh của hình.",
+     "luaChon": [
+      "pear"
+     ],
+     "xep": true,
+     "emoji": "🍐",
+     "mau": "pear",
+     "dapAn": 0,
+     "giaiThich": "“pear” là quả lê."
+    },
+    {
+     "cauHoi": "Đọc từ “grapes” rồi chọn hình.",
+     "luaChon": [
+      "🍇",
+      "🍌",
+      "🍐"
+     ],
+     "tu": "grapes",
+     "to": true,
+     "dapAn": 0,
+     "giaiThich": "“grapes” là quả nho."
     }
    ]
   },

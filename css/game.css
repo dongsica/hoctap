@@ -125,3 +125,14 @@ html[data-theme="dark"] .de-phep { background: #223255; color: #eaf2ff; }
 .u480 .u480-pad { grid-auto-rows: 64px; }
 .de-so { color: #d61f45; font-size: 1.35em; font-weight: 900; white-space: nowrap; }
 html[data-theme="dark"] .de-so { color: #ff7d92; }
+
+/* Xếp chữ tiếng Anh */
+.xep { text-align: center; }
+.xep-o, .xep-chu { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 12px 0; }
+.xep-o span { display: grid; place-items: center; width: 40px; height: 52px; border-bottom: 5px solid #2f7fd1; font-size: 32px; font-weight: 900; }
+.xep-o.dung span { border-color: #1fa971; color: #1fa971; }
+.xep-o.sai span { border-color: #d61f45; color: #d61f45; }
+.xep-chu button { width: 58px; height: 62px; border: 0; border-radius: 16px; background: var(--ux-surface); box-shadow: 0 0 0 2px var(--ux-line-2), 0 5px 0 var(--ux-line-2); color: var(--ux-ink); font-size: 32px; font-weight: 900; }
+.xep-chu button:disabled { opacity: .25; }
+.xep-mau { margin: 8px 0 0; font-size: 20px; }
+.xep-mau b { font-size: 30px; color: #2f7fd1; letter-spacing: .08em; }

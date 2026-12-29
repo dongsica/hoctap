@@ -43,7 +43,8 @@ export function loiTiengAnh(c) {
   const truoc = c.noi || c.bai || '';
   const dung = c.kieu === 'chon' ? c.luaChon[c.dapAn] : '';
   let sau = truoc;
-  if (!c.noi) {
+  if (c.tu) sau = c.tu;
+  else if (!c.noi) {
     if (/-dienTu$/.test(c.dang)) sau = c.cauHoi.replace('…', dung);
     else if (/-docHieu$/.test(c.dang)) sau = `${c.cauHoi} ${dung}`;
     else if (/tiếng Anh/.test(c.cauHoi) && /^[a-z]/i.test(dung)) sau = dung;

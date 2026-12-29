@@ -29,7 +29,7 @@ export function trangHoc(app, mon) {
   const phien = (doTrinhDo ? taoPhienDo : taoPhien)(dsDang, tienDo, ngay(), Date.now() % 2147483647, mon);
   // Lớp 1 mặc định tự đọc đề; bố mẹ bật tắt được cho mọi lớp.
   const tuDoc = tienDo.tuDocDe ?? tienDo.lop === 1;
-  const loiDoc = c => [c.bai, c.cauHoi.replace(/…/g, ' chỗ trống '), ...(c.kieu === 'chon' && !c.noi ? c.luaChon.filter(x => /\p{L}|\d/u.test(x)) : [])].filter(Boolean).join('. ');
+  const loiDoc = c => [c.bai, c.cauHoi.replace(/…/g, ' chỗ trống ')].filter(Boolean).join('. ');
   const theoId = new Map(dsDang.map(d => [d.id, d]));
   const kq = [];
   let i = 0, soDung = 0;
@@ -54,8 +54,9 @@ export function trangHoc(app, mon) {
           ${c.noi ? accordion([{ hoi: 'Bố mẹ đọc giúp', dap: `<strong lang="en">${esc(c.noi)}</strong>` }]) : ''}
           ${c.emoji ? `<div class="hinhlon">${esc(c.emoji)}</div>` : ''}
           ${veHinh(c.hinh)}
+          ${c.mau ? `<p class="xep-mau">Nhìn mẫu: <b lang="en">${esc(c.mau)}</b></p>` : ''}
         </section>
-        ${c.kieu === 'chon'
+        ${c.xep ? veXep(c) : c.kieu === 'chon'
           ? `<div class="u015 luachon n${c.luaChon.length} ${c.to ? 'to' : ''} ${c.luaChon.every(x => /^[<>=]$/.test(x)) ? 'dau' : ''}"><div class="u015-grp" role="group" aria-label="Các đáp án"><span class="u015-frame" aria-hidden="true"></span>
               ${c.luaChon.map((x, k) => `<button type="button" class="u015-opt" data-k="${k}"><span class="u015-dot" aria-hidden="true"></span><span>${esc(x)}</span></button>`).join('')}</div></div>`
           : `<div class="u480 ${tienDo.vietTay ? 'viet' : ''}"><section class="u480-c">
@@ -76,7 +77,8 @@ export function trangHoc(app, mon) {
     if (tuDoc && !c.noi && coGiongViet()) docTiengViet(loiDoc(c));
     const { truoc } = loiTiengAnh(c);
     if (truoc || c.noi) ganNghe(truoc || c.noi)();
-    if (c.kieu === 'chon') ganLuaChon(c);
+    if (c.xep) ganXep(c);
+    else if (c.kieu === 'chon') ganLuaChon(c);
     else ganBanPhim(c);
   }
 
@@ -93,6 +95,32 @@ export function trangHoc(app, mon) {
     goc.querySelector('#nghe').onclick = doc(false);
     goc.querySelector('#nghe-cham').onclick = doc(true);
     return doc(false);
+  }
+
+  // Xếp chữ: bấm lần lượt các chữ cái để viết từ.
+  function veXep(c) {
+    const tu = c.luaChon[0];
+    let chu = [...tu];
+    for (let k = 0; k < 9 && chu.join('') === tu; k++) chu = chu.sort(() => Math.random() - 0.5);
+    return `<div class="xep"><p class="xep-o" aria-live="polite">${'<span></span>'.repeat(tu.length)}</p>
+      <div class="xep-chu">${chu.map(x => `<button type="button" lang="en">${esc(x)}</button>`).join('')}</div>
+      <button type="button" class="nut nho" data-lui>${ICON.xoa} Xoá chữ</button></div>`;
+  }
+  function ganXep(c) {
+    const o = [...goc.querySelectorAll('.xep-o span')], da = [];
+    const lui = goc.querySelector('[data-lui]');
+    const ve = () => o.forEach((x, k) => (x.textContent = da[k]?.textContent || ''));
+    goc.querySelectorAll('.xep-chu button').forEach(b => (b.onclick = () => {
+      da.push(b);
+      b.disabled = true;
+      ve();
+      if (da.length < o.length) return;
+      const dung = da.map(x => x.textContent).join('') === c.luaChon[0];
+      lui.disabled = true;
+      goc.querySelector('.xep-o').classList.add(dung ? 'dung' : 'sai');
+      cham(dung);
+    }));
+    lui.onclick = () => { const b = da.pop(); if (b) b.disabled = false; ve(); };
   }
 
   function ganLuaChon(c) {

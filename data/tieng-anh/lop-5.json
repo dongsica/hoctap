@@ -134,6 +134,132 @@
      ],
      "dapAn": 0,
      "giaiThich": "“môn Mĩ thuật” là “Art”."
+    },
+    {
+     "cauHoi": "Đọc từ “Maths”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "môn Toán",
+      "môn Lịch sử",
+      "môn Mĩ thuật"
+     ],
+     "tu": "Maths",
+     "dapAn": 0,
+     "giaiThich": "“Maths” nghĩa là “môn Toán”."
+    },
+    {
+     "cauHoi": "“môn Toán” tiếng Anh là từ nào?",
+     "luaChon": [
+      "Maths",
+      "History",
+      "Art"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Maths” nghĩa là “môn Toán”."
+    },
+    {
+     "cauHoi": "Đọc từ “Science”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "môn Khoa học",
+      "môn Địa lí",
+      "môn Toán"
+     ],
+     "tu": "Science",
+     "dapAn": 0,
+     "giaiThich": "“Science” nghĩa là “môn Khoa học”."
+    },
+    {
+     "cauHoi": "“môn Khoa học” tiếng Anh là từ nào?",
+     "luaChon": [
+      "Science",
+      "Geography",
+      "Maths"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Science” nghĩa là “môn Khoa học”."
+    },
+    {
+     "cauHoi": "Đọc từ “History”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "môn Lịch sử",
+      "môn Âm nhạc",
+      "môn Khoa học"
+     ],
+     "tu": "History",
+     "dapAn": 0,
+     "giaiThich": "“History” nghĩa là “môn Lịch sử”."
+    },
+    {
+     "cauHoi": "“môn Lịch sử” tiếng Anh là từ nào?",
+     "luaChon": [
+      "History",
+      "Music",
+      "Science"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“History” nghĩa là “môn Lịch sử”."
+    },
+    {
+     "cauHoi": "Đọc từ “Geography”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "môn Địa lí",
+      "môn Mĩ thuật",
+      "môn Lịch sử"
+     ],
+     "tu": "Geography",
+     "dapAn": 0,
+     "giaiThich": "“Geography” nghĩa là “môn Địa lí”."
+    },
+    {
+     "cauHoi": "“môn Địa lí” tiếng Anh là từ nào?",
+     "luaChon": [
+      "Geography",
+      "Art",
+      "History"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Geography” nghĩa là “môn Địa lí”."
+    },
+    {
+     "cauHoi": "Đọc từ “Music”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "môn Âm nhạc",
+      "môn Toán",
+      "môn Địa lí"
+     ],
+     "tu": "Music",
+     "dapAn": 0,
+     "giaiThich": "“Music” nghĩa là “môn Âm nhạc”."
+    },
+    {
+     "cauHoi": "“môn Âm nhạc” tiếng Anh là từ nào?",
+     "luaChon": [
+      "Music",
+      "Maths",
+      "Geography"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Music” nghĩa là “môn Âm nhạc”."
+    },
+    {
+     "cauHoi": "Đọc từ “Art”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "môn Mĩ thuật",
+      "môn Khoa học",
+      "môn Âm nhạc"
+     ],
+     "tu": "Art",
+     "dapAn": 0,
+     "giaiThich": "“Art” nghĩa là “môn Mĩ thuật”."
+    },
+    {
+     "cauHoi": "“môn Mĩ thuật” tiếng Anh là từ nào?",
+     "luaChon": [
+      "Art",
+      "Science",
+      "Music"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Art” nghĩa là “môn Mĩ thuật”."
     }
    ]
   },
@@ -269,6 +395,159 @@
      ],
      "dapAn": 0,
      "giaiThich": "“đau bụng” là “stomach ache”."
+    },
+    {
+     "cauHoi": "Đọc từ “headache”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "đau đầu",
+      "sốt",
+      "đau bụng"
+     ],
+     "tu": "headache",
+     "dapAn": 0,
+     "giaiThich": "“headache” nghĩa là “đau đầu”."
+    },
+    {
+     "cauHoi": "“đau đầu” tiếng Anh là từ nào?",
+     "luaChon": [
+      "headache",
+      "fever",
+      "stomach ache"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“headache” nghĩa là “đau đầu”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “đau đầu” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "headache"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“headache” nghĩa là “đau đầu”."
+    },
+    {
+     "cauHoi": "Đọc từ “toothache”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "đau răng",
+      "ho",
+      "đau đầu"
+     ],
+     "tu": "toothache",
+     "dapAn": 0,
+     "giaiThich": "“toothache” nghĩa là “đau răng”."
+    },
+    {
+     "cauHoi": "“đau răng” tiếng Anh là từ nào?",
+     "luaChon": [
+      "toothache",
+      "cough",
+      "headache"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“toothache” nghĩa là “đau răng”."
+    },
+    {
+     "cauHoi": "Đọc từ “fever”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "sốt",
+      "đau họng",
+      "đau răng"
+     ],
+     "tu": "fever",
+     "dapAn": 0,
+     "giaiThich": "“fever” nghĩa là “sốt”."
+    },
+    {
+     "cauHoi": "“sốt” tiếng Anh là từ nào?",
+     "luaChon": [
+      "fever",
+      "sore throat",
+      "toothache"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“fever” nghĩa là “sốt”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “sốt” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "fever"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“fever” nghĩa là “sốt”."
+    },
+    {
+     "cauHoi": "Đọc từ “cough”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "ho",
+      "đau bụng",
+      "sốt"
+     ],
+     "tu": "cough",
+     "dapAn": 0,
+     "giaiThich": "“cough” nghĩa là “ho”."
+    },
+    {
+     "cauHoi": "“ho” tiếng Anh là từ nào?",
+     "luaChon": [
+      "cough",
+      "stomach ache",
+      "fever"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“cough” nghĩa là “ho”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “ho” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "cough"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“cough” nghĩa là “ho”."
+    },
+    {
+     "cauHoi": "Đọc từ “sore throat”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "đau họng",
+      "đau đầu",
+      "ho"
+     ],
+     "tu": "sore throat",
+     "dapAn": 0,
+     "giaiThich": "“sore throat” nghĩa là “đau họng”."
+    },
+    {
+     "cauHoi": "“đau họng” tiếng Anh là từ nào?",
+     "luaChon": [
+      "sore throat",
+      "headache",
+      "cough"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“sore throat” nghĩa là “đau họng”."
+    },
+    {
+     "cauHoi": "Đọc từ “stomach ache”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "đau bụng",
+      "đau răng",
+      "đau họng"
+     ],
+     "tu": "stomach ache",
+     "dapAn": 0,
+     "giaiThich": "“stomach ache” nghĩa là “đau bụng”."
+    },
+    {
+     "cauHoi": "“đau bụng” tiếng Anh là từ nào?",
+     "luaChon": [
+      "stomach ache",
+      "toothache",
+      "sore throat"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“stomach ache” nghĩa là “đau bụng”."
     }
    ]
   },
@@ -404,6 +683,168 @@
      ],
      "dapAn": 0,
      "giaiThich": "“pháo hoa” là “fireworks”."
+    },
+    {
+     "cauHoi": "Đọc từ “beach”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "bãi biển",
+      "hòn đảo",
+      "pháo hoa"
+     ],
+     "tu": "beach",
+     "dapAn": 0,
+     "giaiThich": "“beach” nghĩa là “bãi biển”."
+    },
+    {
+     "cauHoi": "“bãi biển” tiếng Anh là từ nào?",
+     "luaChon": [
+      "beach",
+      "island",
+      "fireworks"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“beach” nghĩa là “bãi biển”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “bãi biển” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "beach"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“beach” nghĩa là “bãi biển”."
+    },
+    {
+     "cauHoi": "Đọc từ “mountain”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "ngọn núi",
+      "lễ hội",
+      "bãi biển"
+     ],
+     "tu": "mountain",
+     "dapAn": 0,
+     "giaiThich": "“mountain” nghĩa là “ngọn núi”."
+    },
+    {
+     "cauHoi": "“ngọn núi” tiếng Anh là từ nào?",
+     "luaChon": [
+      "mountain",
+      "festival",
+      "beach"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“mountain” nghĩa là “ngọn núi”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “ngọn núi” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "mountain"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“mountain” nghĩa là “ngọn núi”."
+    },
+    {
+     "cauHoi": "Đọc từ “island”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "hòn đảo",
+      "Năm mới",
+      "ngọn núi"
+     ],
+     "tu": "island",
+     "dapAn": 0,
+     "giaiThich": "“island” nghĩa là “hòn đảo”."
+    },
+    {
+     "cauHoi": "“hòn đảo” tiếng Anh là từ nào?",
+     "luaChon": [
+      "island",
+      "New Year",
+      "mountain"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“island” nghĩa là “hòn đảo”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “hòn đảo” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "island"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“island” nghĩa là “hòn đảo”."
+    },
+    {
+     "cauHoi": "Đọc từ “festival”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "lễ hội",
+      "pháo hoa",
+      "hòn đảo"
+     ],
+     "tu": "festival",
+     "dapAn": 0,
+     "giaiThich": "“festival” nghĩa là “lễ hội”."
+    },
+    {
+     "cauHoi": "“lễ hội” tiếng Anh là từ nào?",
+     "luaChon": [
+      "festival",
+      "fireworks",
+      "island"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“festival” nghĩa là “lễ hội”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “lễ hội” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "festival"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“festival” nghĩa là “lễ hội”."
+    },
+    {
+     "cauHoi": "Đọc từ “New Year”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "Năm mới",
+      "bãi biển",
+      "lễ hội"
+     ],
+     "tu": "New Year",
+     "dapAn": 0,
+     "giaiThich": "“New Year” nghĩa là “Năm mới”."
+    },
+    {
+     "cauHoi": "“Năm mới” tiếng Anh là từ nào?",
+     "luaChon": [
+      "New Year",
+      "beach",
+      "festival"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“New Year” nghĩa là “Năm mới”."
+    },
+    {
+     "cauHoi": "Đọc từ “fireworks”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "pháo hoa",
+      "ngọn núi",
+      "Năm mới"
+     ],
+     "tu": "fireworks",
+     "dapAn": 0,
+     "giaiThich": "“fireworks” nghĩa là “pháo hoa”."
+    },
+    {
+     "cauHoi": "“pháo hoa” tiếng Anh là từ nào?",
+     "luaChon": [
+      "fireworks",
+      "mountain",
+      "New Year"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“fireworks” nghĩa là “pháo hoa”."
     }
    ]
   },
@@ -539,6 +980,168 @@
      ],
      "dapAn": 0,
      "giaiThich": "“nước lọc” là “water”."
+    },
+    {
+     "cauHoi": "Đọc từ “rice”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "cơm, gạo",
+      "rau củ",
+      "nước lọc"
+     ],
+     "tu": "rice",
+     "dapAn": 0,
+     "giaiThich": "“rice” nghĩa là “cơm, gạo”."
+    },
+    {
+     "cauHoi": "“cơm, gạo” tiếng Anh là từ nào?",
+     "luaChon": [
+      "rice",
+      "vegetables",
+      "water"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“rice” nghĩa là “cơm, gạo”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “cơm, gạo” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "rice"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“rice” nghĩa là “cơm, gạo”."
+    },
+    {
+     "cauHoi": "Đọc từ “noodles”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "mì, phở sợi",
+      "thịt bò",
+      "cơm, gạo"
+     ],
+     "tu": "noodles",
+     "dapAn": 0,
+     "giaiThich": "“noodles” nghĩa là “mì, phở sợi”."
+    },
+    {
+     "cauHoi": "“mì, phở sợi” tiếng Anh là từ nào?",
+     "luaChon": [
+      "noodles",
+      "beef",
+      "rice"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“noodles” nghĩa là “mì, phở sợi”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “mì, phở sợi” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "noodles"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“noodles” nghĩa là “mì, phở sợi”."
+    },
+    {
+     "cauHoi": "Đọc từ “vegetables”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "rau củ",
+      "nước cam",
+      "mì, phở sợi"
+     ],
+     "tu": "vegetables",
+     "dapAn": 0,
+     "giaiThich": "“vegetables” nghĩa là “rau củ”."
+    },
+    {
+     "cauHoi": "“rau củ” tiếng Anh là từ nào?",
+     "luaChon": [
+      "vegetables",
+      "orange juice",
+      "noodles"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“vegetables” nghĩa là “rau củ”."
+    },
+    {
+     "cauHoi": "Đọc từ “beef”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "thịt bò",
+      "nước lọc",
+      "rau củ"
+     ],
+     "tu": "beef",
+     "dapAn": 0,
+     "giaiThich": "“beef” nghĩa là “thịt bò”."
+    },
+    {
+     "cauHoi": "“thịt bò” tiếng Anh là từ nào?",
+     "luaChon": [
+      "beef",
+      "water",
+      "vegetables"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“beef” nghĩa là “thịt bò”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “thịt bò” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "beef"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“beef” nghĩa là “thịt bò”."
+    },
+    {
+     "cauHoi": "Đọc từ “orange juice”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "nước cam",
+      "cơm, gạo",
+      "thịt bò"
+     ],
+     "tu": "orange juice",
+     "dapAn": 0,
+     "giaiThich": "“orange juice” nghĩa là “nước cam”."
+    },
+    {
+     "cauHoi": "“nước cam” tiếng Anh là từ nào?",
+     "luaChon": [
+      "orange juice",
+      "rice",
+      "beef"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“orange juice” nghĩa là “nước cam”."
+    },
+    {
+     "cauHoi": "Đọc từ “water”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "nước lọc",
+      "mì, phở sợi",
+      "nước cam"
+     ],
+     "tu": "water",
+     "dapAn": 0,
+     "giaiThich": "“water” nghĩa là “nước lọc”."
+    },
+    {
+     "cauHoi": "“nước lọc” tiếng Anh là từ nào?",
+     "luaChon": [
+      "water",
+      "noodles",
+      "orange juice"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“water” nghĩa là “nước lọc”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “nước lọc” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "water"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“water” nghĩa là “nước lọc”."
     }
    ]
   },
@@ -674,6 +1277,168 @@
      ],
      "dapAn": 0,
      "giaiThich": "“lính cứu hỏa” là “firefighter”."
+    },
+    {
+     "cauHoi": "Đọc từ “pilot”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "phi công",
+      "kiến trúc sư",
+      "lính cứu hỏa"
+     ],
+     "tu": "pilot",
+     "dapAn": 0,
+     "giaiThich": "“pilot” nghĩa là “phi công”."
+    },
+    {
+     "cauHoi": "“phi công” tiếng Anh là từ nào?",
+     "luaChon": [
+      "pilot",
+      "architect",
+      "firefighter"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“pilot” nghĩa là “phi công”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “phi công” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "pilot"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“pilot” nghĩa là “phi công”."
+    },
+    {
+     "cauHoi": "Đọc từ “writer”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "nhà văn",
+      "kĩ sư",
+      "phi công"
+     ],
+     "tu": "writer",
+     "dapAn": 0,
+     "giaiThich": "“writer” nghĩa là “nhà văn”."
+    },
+    {
+     "cauHoi": "“nhà văn” tiếng Anh là từ nào?",
+     "luaChon": [
+      "writer",
+      "engineer",
+      "pilot"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“writer” nghĩa là “nhà văn”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “nhà văn” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "writer"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“writer” nghĩa là “nhà văn”."
+    },
+    {
+     "cauHoi": "Đọc từ “architect”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "kiến trúc sư",
+      "họa sĩ",
+      "nhà văn"
+     ],
+     "tu": "architect",
+     "dapAn": 0,
+     "giaiThich": "“architect” nghĩa là “kiến trúc sư”."
+    },
+    {
+     "cauHoi": "“kiến trúc sư” tiếng Anh là từ nào?",
+     "luaChon": [
+      "architect",
+      "artist",
+      "writer"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“architect” nghĩa là “kiến trúc sư”."
+    },
+    {
+     "cauHoi": "Đọc từ “engineer”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "kĩ sư",
+      "lính cứu hỏa",
+      "kiến trúc sư"
+     ],
+     "tu": "engineer",
+     "dapAn": 0,
+     "giaiThich": "“engineer” nghĩa là “kĩ sư”."
+    },
+    {
+     "cauHoi": "“kĩ sư” tiếng Anh là từ nào?",
+     "luaChon": [
+      "engineer",
+      "firefighter",
+      "architect"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“engineer” nghĩa là “kĩ sư”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “kĩ sư” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "engineer"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“engineer” nghĩa là “kĩ sư”."
+    },
+    {
+     "cauHoi": "Đọc từ “artist”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "họa sĩ",
+      "phi công",
+      "kĩ sư"
+     ],
+     "tu": "artist",
+     "dapAn": 0,
+     "giaiThich": "“artist” nghĩa là “họa sĩ”."
+    },
+    {
+     "cauHoi": "“họa sĩ” tiếng Anh là từ nào?",
+     "luaChon": [
+      "artist",
+      "pilot",
+      "engineer"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“artist” nghĩa là “họa sĩ”."
+    },
+    {
+     "cauHoi": "Xếp chữ: “họa sĩ” tiếng Anh viết thế nào?",
+     "luaChon": [
+      "artist"
+     ],
+     "xep": true,
+     "dapAn": 0,
+     "giaiThich": "“artist” nghĩa là “họa sĩ”."
+    },
+    {
+     "cauHoi": "Đọc từ “firefighter”. Từ này nghĩa là gì?",
+     "luaChon": [
+      "lính cứu hỏa",
+      "nhà văn",
+      "họa sĩ"
+     ],
+     "tu": "firefighter",
+     "dapAn": 0,
+     "giaiThich": "“firefighter” nghĩa là “lính cứu hỏa”."
+    },
+    {
+     "cauHoi": "“lính cứu hỏa” tiếng Anh là từ nào?",
+     "luaChon": [
+      "firefighter",
+      "writer",
+      "artist"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“firefighter” nghĩa là “lính cứu hỏa”."
     }
    ]
   },
