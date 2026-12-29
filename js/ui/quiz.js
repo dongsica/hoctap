@@ -2,6 +2,7 @@
 // Lucian UX/UI Prompt #015, #480, #093 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/
 import { bao, LOI } from './bao.js';
 import { esc } from './dom.js';
+import { veDe } from './de.js';
 import { mam, STICKER } from './mascot.js';
 import { ICON } from './icons.js';
 import { phaoGiay } from './lucian.js';
@@ -47,7 +48,7 @@ export function trangHoc(app, mon) {
         <section class="the de">
           <p class="mo">${c.laOnLai ? '🔁 Ôn lại · ' : ''}${esc(d?.ten || 'Câu bố mẹ thêm')} ${chuaKiemTra ? '<span class="nhan">chưa kiểm tra</span>' : ''}</p>
           ${c.bai ? `<p class="doan">${esc(c.bai)}</p>` : ''}
-          <p class="cauhoi">${esc(c.cauHoi)}</p>
+          ${veDe(c.cauHoi)}
           ${coGiongViet() ? `<button class="nut nho" id="docde" type="button">${ICON.tai} Đọc đề</button>` : ''}
           ${/^ta\d/.test(c.dang) || c.noi ? nutNghe(!loiTiengAnh(c).truoc) : ''}
           ${c.noi ? accordion([{ hoi: 'Bố mẹ đọc giúp', dap: `<strong lang="en">${esc(c.noi)}</strong>` }]) : ''}
@@ -55,7 +56,7 @@ export function trangHoc(app, mon) {
           ${veHinh(c.hinh)}
         </section>
         ${c.kieu === 'chon'
-          ? `<div class="u015 luachon n${c.luaChon.length} ${c.to ? 'to' : ''}"><div class="u015-grp" role="group" aria-label="Các đáp án"><span class="u015-frame" aria-hidden="true"></span>
+          ? `<div class="u015 luachon n${c.luaChon.length} ${c.to ? 'to' : ''} ${c.luaChon.every(x => /^[<>=]$/.test(x)) ? 'dau' : ''}"><div class="u015-grp" role="group" aria-label="Các đáp án"><span class="u015-frame" aria-hidden="true"></span>
               ${c.luaChon.map((x, k) => `<button type="button" class="u015-opt" data-k="${k}"><span class="u015-dot" aria-hidden="true"></span><span>${esc(x)}</span></button>`).join('')}</div></div>`
           : `<div class="u480 ${tienDo.bamSo ? '' : 'viet'}"><section class="u480-c">
               <div class="cach-nhap" role="group" aria-label="Cách trả lời">

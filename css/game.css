@@ -105,3 +105,12 @@ html[data-theme="dark"] body.chon-be { background: #161a35; }
 .ds-be .be:hover .be-ava, .ds-be .be:focus-visible .be-ava { border-color: #ffc22e; }
 .ds-be .them .be-ava { background: #2fbf71; }
 .quan-ly, .quan-ly:hover, .quan-ly:focus-visible { border: 0; border-radius: 99px; background: var(--ux-surface); color: var(--ux-ink); font-weight: 800; letter-spacing: 0; box-shadow: 0 4px 0 rgba(40,30,80,.14); }
+/* Đề bài: lời dặn một dòng, phép tính một khung riêng */
+.de-cho { margin: 4px 0 10px; font-size: 20px; font-weight: 600; line-height: 1.5; }
+.de-phep { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .1em .35em; margin: 12px 0 4px; padding: 18px 10px; border-radius: 20px; background: #eaf5ff; color: #12365f; font-size: clamp(34px, 10vw, 52px); font-weight: 900; white-space: pre-wrap; }
+html[data-theme="dark"] .de-phep { background: #223255; color: #eaf2ff; }
+.o-trong { display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .25em; vertical-align: -.2em; border: 4px dashed #ff8a2a; border-radius: 14px; background: #fff; }
+.de .de-phep ~ * { margin-top: 8px; }
+.u015.dau .u015-grp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.u015.dau .u015-opt { justify-content: center; min-height: 92px; font-size: 48px; font-weight: 900; }
+.u015.dau .u015-dot { display: none; }

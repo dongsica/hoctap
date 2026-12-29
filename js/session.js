@@ -32,13 +32,32 @@ export function cauTuThem(r, c) {
   return { id: c.id, dang: 'tu-them', mon: c.mon || 'toan', lop: c.lop || 2, cauHoi: c.cauHoi, kieu: 'chon', luaChon: ds, dapAn: ds.indexOf(c.dapAn), giaiThich: c.giaiThich };
 }
 
-// Mức dễ: sinh vài đề rồi lấy đề có số nhỏ nhất; câu 4 đáp án bớt còn 3.
+// Mức dễ: lấy đề có số nhỏ hơn trong vài lần sinh, nhưng bỏ những đề quá hiển nhiên.
 const DO_LON = c => Math.max(0, ...(`${c.cauHoi} ${c.kieu === 'so' ? c.dapAn : c.luaChon[c.dapAn]}`.replace(/\u00a0/g, '').match(/\d+/g) || []).map(Number));
 
+// 2 − 1, 5 × 1, 4 : 4, 20 − 20, điền dấu hai số bằng nhau: bé không phải nghĩ gì.
+export function quaDe(cau) {
+  const s = cau.replace(/(\d)[\u00a0 ](?=\d{3}(?!\d))/g, '$1').replace(/^(Nhẩm|Tính|Tính nhẩm): /, '');
+  const bang = s.match(/^([\d,/]+) … ([\d,/]+)$/) || cau.match(/: ([\d ,/]+) … ([\d ,/]+)$/);
+  if (bang) return bang[1] === bang[2];
+  const m = s.match(/^(\d+) ([+−×:]) (\d+) = \?$/);
+  if (!m) return false;
+  const [a, b] = [Number(m[1]), Number(m[3])], dau = m[2];
+  if (a < 2 || b < 2) return true;
+  if (dau === '−') return a === b || a < 4;
+  return dau === ':' && a === b;
+}
+
 function taoTheoMuc(dang, r, max, muc) {
-  const moi = () => taoCau(dang, r.so(1, 2 ** 31 - 1), max);
+  const moi = () => {
+    let c = taoCau(dang, r.so(1, 2 ** 31 - 1), max);
+    // Đôi khi vẫn để hai số bằng nhau cho bé nhận ra dấu =.
+    for (let i = 0; !dang.cau && i < 30 && quaDe(c.cauHoi) && !(c.cauHoi.includes('…') && i === 0 && r() < 0.1); i++) c = taoCau(dang, r.so(1, 2 ** 31 - 1), max);
+    return c;
+  };
   let c = moi();
-  if (!dang.cau) for (let i = 1; i < ({ 1: 6, 2: 2 }[muc] || 1); i++) {
+  // Chỉ ép số nhỏ khi đề đang có số lớn; đề số nhỏ thì để ngẫu nhiên cho đa dạng.
+  for (let i = 1; !dang.cau && i < ({ 1: 6, 2: 2 }[muc] || 1) && DO_LON(c) > 20; i++) {
     const khac = moi();
     if (DO_LON(khac) < DO_LON(c)) c = khac;
   }
