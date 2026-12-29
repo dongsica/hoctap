@@ -1,0 +1,859 @@
+{
+ "mon": "tiengAnh",
+ "lop": 3,
+ "dang": [
+  {
+   "id": "ta3-family",
+   "ten": "Từ vựng: gia đình",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "bố",
+      "mẹ",
+      "chị hoặc em gái"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“father” nghĩa là “bố”.",
+     "noi": "father"
+    },
+    {
+     "cauHoi": "“bố” trong tiếng Anh là gì?",
+     "luaChon": [
+      "father",
+      "mother",
+      "sister"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bố” là “father”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "mẹ",
+      "anh hoặc em trai",
+      "ông"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“mother” nghĩa là “mẹ”.",
+     "noi": "mother"
+    },
+    {
+     "cauHoi": "“mẹ” trong tiếng Anh là gì?",
+     "luaChon": [
+      "mother",
+      "brother",
+      "grandfather"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“mẹ” là “mother”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "anh hoặc em trai",
+      "chị hoặc em gái",
+      "bà"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“brother” nghĩa là “anh hoặc em trai”.",
+     "noi": "brother"
+    },
+    {
+     "cauHoi": "“anh hoặc em trai” trong tiếng Anh là gì?",
+     "luaChon": [
+      "brother",
+      "sister",
+      "grandmother"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“anh hoặc em trai” là “brother”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "chị hoặc em gái",
+      "ông",
+      "bố"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“sister” nghĩa là “chị hoặc em gái”.",
+     "noi": "sister"
+    },
+    {
+     "cauHoi": "“chị hoặc em gái” trong tiếng Anh là gì?",
+     "luaChon": [
+      "sister",
+      "grandfather",
+      "father"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“chị hoặc em gái” là “sister”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "ông",
+      "bà",
+      "mẹ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“grandfather” nghĩa là “ông”.",
+     "noi": "grandfather"
+    },
+    {
+     "cauHoi": "“ông” trong tiếng Anh là gì?",
+     "luaChon": [
+      "grandfather",
+      "grandmother",
+      "mother"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“ông” là “grandfather”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "bà",
+      "bố",
+      "anh hoặc em trai"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“grandmother” nghĩa là “bà”.",
+     "noi": "grandmother"
+    },
+    {
+     "cauHoi": "“bà” trong tiếng Anh là gì?",
+     "luaChon": [
+      "grandmother",
+      "father",
+      "brother"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bà” là “grandmother”."
+    }
+   ]
+  },
+  {
+   "id": "ta3-school",
+   "ten": "Từ vựng: đồ dùng học tập",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "bút mực",
+      "bút chì",
+      "cục tẩy"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“pen” nghĩa là “bút mực”.",
+     "noi": "pen"
+    },
+    {
+     "cauHoi": "“bút mực” trong tiếng Anh là gì?",
+     "luaChon": [
+      "pen",
+      "pencil",
+      "eraser"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bút mực” là “pen”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "bút chì",
+      "thước kẻ",
+      "cặp sách"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“pencil” nghĩa là “bút chì”.",
+     "noi": "pencil"
+    },
+    {
+     "cauHoi": "“bút chì” trong tiếng Anh là gì?",
+     "luaChon": [
+      "pencil",
+      "ruler",
+      "schoolbag"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bút chì” là “pencil”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "thước kẻ",
+      "cục tẩy",
+      "quyển vở"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“ruler” nghĩa là “thước kẻ”.",
+     "noi": "ruler"
+    },
+    {
+     "cauHoi": "“thước kẻ” trong tiếng Anh là gì?",
+     "luaChon": [
+      "ruler",
+      "eraser",
+      "notebook"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“thước kẻ” là “ruler”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "cục tẩy",
+      "cặp sách",
+      "bút mực"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“eraser” nghĩa là “cục tẩy”.",
+     "noi": "eraser"
+    },
+    {
+     "cauHoi": "“cục tẩy” trong tiếng Anh là gì?",
+     "luaChon": [
+      "eraser",
+      "schoolbag",
+      "pen"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“cục tẩy” là “eraser”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "cặp sách",
+      "quyển vở",
+      "bút chì"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“schoolbag” nghĩa là “cặp sách”.",
+     "noi": "schoolbag"
+    },
+    {
+     "cauHoi": "“cặp sách” trong tiếng Anh là gì?",
+     "luaChon": [
+      "schoolbag",
+      "notebook",
+      "pencil"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“cặp sách” là “schoolbag”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "quyển vở",
+      "bút mực",
+      "thước kẻ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“notebook” nghĩa là “quyển vở”.",
+     "noi": "notebook"
+    },
+    {
+     "cauHoi": "“quyển vở” trong tiếng Anh là gì?",
+     "luaChon": [
+      "notebook",
+      "pen",
+      "ruler"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“quyển vở” là “notebook”."
+    }
+   ]
+  },
+  {
+   "id": "ta3-house",
+   "ten": "Từ vựng: ngôi nhà",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "phòng khách",
+      "phòng ngủ",
+      "phòng tắm"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“living room” nghĩa là “phòng khách”.",
+     "noi": "living room"
+    },
+    {
+     "cauHoi": "“phòng khách” trong tiếng Anh là gì?",
+     "luaChon": [
+      "living room",
+      "bedroom",
+      "bathroom"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“phòng khách” là “living room”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "phòng ngủ",
+      "nhà bếp",
+      "khu vườn"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bedroom” nghĩa là “phòng ngủ”.",
+     "noi": "bedroom"
+    },
+    {
+     "cauHoi": "“phòng ngủ” trong tiếng Anh là gì?",
+     "luaChon": [
+      "bedroom",
+      "kitchen",
+      "garden"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“phòng ngủ” là “bedroom”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "nhà bếp",
+      "phòng tắm",
+      "cửa ra vào"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“kitchen” nghĩa là “nhà bếp”.",
+     "noi": "kitchen"
+    },
+    {
+     "cauHoi": "“nhà bếp” trong tiếng Anh là gì?",
+     "luaChon": [
+      "kitchen",
+      "bathroom",
+      "door"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“nhà bếp” là “kitchen”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "phòng tắm",
+      "khu vườn",
+      "phòng khách"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bathroom” nghĩa là “phòng tắm”.",
+     "noi": "bathroom"
+    },
+    {
+     "cauHoi": "“phòng tắm” trong tiếng Anh là gì?",
+     "luaChon": [
+      "bathroom",
+      "garden",
+      "living room"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“phòng tắm” là “bathroom”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "khu vườn",
+      "cửa ra vào",
+      "phòng ngủ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“garden” nghĩa là “khu vườn”.",
+     "noi": "garden"
+    },
+    {
+     "cauHoi": "“khu vườn” trong tiếng Anh là gì?",
+     "luaChon": [
+      "garden",
+      "door",
+      "bedroom"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“khu vườn” là “garden”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "cửa ra vào",
+      "phòng khách",
+      "nhà bếp"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“door” nghĩa là “cửa ra vào”.",
+     "noi": "door"
+    },
+    {
+     "cauHoi": "“cửa ra vào” trong tiếng Anh là gì?",
+     "luaChon": [
+      "door",
+      "living room",
+      "kitchen"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“cửa ra vào” là “door”."
+    }
+   ]
+  },
+  {
+   "id": "ta3-hobby",
+   "ten": "Từ vựng: sở thích",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "vẽ",
+      "ca hát",
+      "đọc sách"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“drawing” nghĩa là “vẽ”.",
+     "noi": "drawing"
+    },
+    {
+     "cauHoi": "“vẽ” trong tiếng Anh là gì?",
+     "luaChon": [
+      "drawing",
+      "singing",
+      "reading"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“vẽ” là “drawing”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "ca hát",
+      "bơi lội",
+      "nấu ăn"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“singing” nghĩa là “ca hát”.",
+     "noi": "singing"
+    },
+    {
+     "cauHoi": "“ca hát” trong tiếng Anh là gì?",
+     "luaChon": [
+      "singing",
+      "swimming",
+      "cooking"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“ca hát” là “singing”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "bơi lội",
+      "đọc sách",
+      "nhảy múa"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“swimming” nghĩa là “bơi lội”.",
+     "noi": "swimming"
+    },
+    {
+     "cauHoi": "“bơi lội” trong tiếng Anh là gì?",
+     "luaChon": [
+      "swimming",
+      "reading",
+      "dancing"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bơi lội” là “swimming”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "đọc sách",
+      "nấu ăn",
+      "vẽ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“reading” nghĩa là “đọc sách”.",
+     "noi": "reading"
+    },
+    {
+     "cauHoi": "“đọc sách” trong tiếng Anh là gì?",
+     "luaChon": [
+      "reading",
+      "cooking",
+      "drawing"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“đọc sách” là “reading”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "nấu ăn",
+      "nhảy múa",
+      "ca hát"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“cooking” nghĩa là “nấu ăn”.",
+     "noi": "cooking"
+    },
+    {
+     "cauHoi": "“nấu ăn” trong tiếng Anh là gì?",
+     "luaChon": [
+      "cooking",
+      "dancing",
+      "singing"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“nấu ăn” là “cooking”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "nhảy múa",
+      "vẽ",
+      "bơi lội"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“dancing” nghĩa là “nhảy múa”.",
+     "noi": "dancing"
+    },
+    {
+     "cauHoi": "“nhảy múa” trong tiếng Anh là gì?",
+     "luaChon": [
+      "dancing",
+      "drawing",
+      "swimming"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“nhảy múa” là “dancing”."
+    }
+   ]
+  },
+  {
+   "id": "ta3-toys",
+   "ten": "Từ vựng: đồ chơi và vật nuôi",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "cái diều",
+      "búp bê",
+      "chó con"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“kite” nghĩa là “cái diều”.",
+     "noi": "kite"
+    },
+    {
+     "cauHoi": "“cái diều” trong tiếng Anh là gì?",
+     "luaChon": [
+      "kite",
+      "doll",
+      "puppy"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“cái diều” là “kite”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "búp bê",
+      "gấu bông",
+      "mèo con"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“doll” nghĩa là “búp bê”.",
+     "noi": "doll"
+    },
+    {
+     "cauHoi": "“búp bê” trong tiếng Anh là gì?",
+     "luaChon": [
+      "doll",
+      "teddy bear",
+      "kitten"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“búp bê” là “doll”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "gấu bông",
+      "chó con",
+      "con vẹt"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“teddy bear” nghĩa là “gấu bông”.",
+     "noi": "teddy bear"
+    },
+    {
+     "cauHoi": "“gấu bông” trong tiếng Anh là gì?",
+     "luaChon": [
+      "teddy bear",
+      "puppy",
+      "parrot"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“gấu bông” là “teddy bear”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "chó con",
+      "mèo con",
+      "cái diều"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“puppy” nghĩa là “chó con”.",
+     "noi": "puppy"
+    },
+    {
+     "cauHoi": "“chó con” trong tiếng Anh là gì?",
+     "luaChon": [
+      "puppy",
+      "kitten",
+      "kite"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“chó con” là “puppy”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "mèo con",
+      "con vẹt",
+      "búp bê"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“kitten” nghĩa là “mèo con”.",
+     "noi": "kitten"
+    },
+    {
+     "cauHoi": "“mèo con” trong tiếng Anh là gì?",
+     "luaChon": [
+      "kitten",
+      "parrot",
+      "doll"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“mèo con” là “kitten”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "con vẹt",
+      "cái diều",
+      "gấu bông"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“parrot” nghĩa là “con vẹt”.",
+     "noi": "parrot"
+    },
+    {
+     "cauHoi": "“con vẹt” trong tiếng Anh là gì?",
+     "luaChon": [
+      "parrot",
+      "kite",
+      "teddy bear"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“con vẹt” là “parrot”."
+    }
+   ]
+  },
+  {
+   "id": "ta3-mauCau",
+   "ten": "Hỏi đáp",
+   "yeuCauCanDat": "Hỏi và trả lời rất đơn giản về bản thân, gia đình, đồ vật.",
+   "goiYPhuHuynh": "Đóng vai phỏng vấn: bố mẹ hỏi, con đáp.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "What’s your name?",
+     "luaChon": [
+      "My name’s Mai.",
+      "I’m eight.",
+      "It’s a pen."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Hỏi tên thì trả lời “My name’s …”."
+    },
+    {
+     "cauHoi": "How old are you?",
+     "luaChon": [
+      "I’m eight years old.",
+      "I’m fine.",
+      "This is my mum."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“How old” là hỏi tuổi."
+    },
+    {
+     "cauHoi": "Who is this?",
+     "luaChon": [
+      "This is my father.",
+      "It’s red.",
+      "Yes, it is."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Who” là hỏi người."
+    },
+    {
+     "cauHoi": "Is this your ruler?",
+     "luaChon": [
+      "Yes, it is.",
+      "I’m nine.",
+      "At school."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu hỏi “Is this …?” trả lời Yes/No."
+    },
+    {
+     "cauHoi": "What’s your hobby?",
+     "luaChon": [
+      "It’s swimming.",
+      "She’s my sister.",
+      "I’m fine."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Hobby” là sở thích."
+    },
+    {
+     "cauHoi": "Where is the cat?",
+     "luaChon": [
+      "It’s in the kitchen.",
+      "It’s a cat.",
+      "It’s black."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Where” là hỏi ở đâu."
+    },
+    {
+     "cauHoi": "What colour is your bag?",
+     "luaChon": [
+      "It’s blue.",
+      "It’s big.",
+      "Yes, I do."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“What colour” là hỏi màu."
+    },
+    {
+     "cauHoi": "Do you have any pets?",
+     "luaChon": [
+      "Yes, I have a dog.",
+      "I’m at home.",
+      "It’s Monday."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Do you have …?” là hỏi con có gì."
+    }
+   ]
+  },
+  {
+   "id": "ta3-dienTu",
+   "ten": "Điền từ vào câu",
+   "yeuCauCanDat": "Dùng đúng mẫu câu rất đơn giản.",
+   "goiYPhuHuynh": "Cho con đọc to cả câu sau khi điền.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "I … a student.",
+     "luaChon": [
+      "am",
+      "is",
+      "are"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đi với “I” dùng “am”."
+    },
+    {
+     "cauHoi": "She … my sister.",
+     "luaChon": [
+      "is",
+      "am",
+      "are"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đi với “she” dùng “is”."
+    },
+    {
+     "cauHoi": "They … my friends.",
+     "luaChon": [
+      "are",
+      "is",
+      "am"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đi với “they” dùng “are”."
+    },
+    {
+     "cauHoi": "This is … umbrella.",
+     "luaChon": [
+      "an",
+      "a",
+      "two"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trước âm nguyên âm dùng “an”."
+    },
+    {
+     "cauHoi": "I have two … .",
+     "luaChon": [
+      "books",
+      "book",
+      "a book"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Nhiều hơn một thì thêm s."
+    },
+    {
+     "cauHoi": "There … a table in the room.",
+     "luaChon": [
+      "is",
+      "are",
+      "am"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Một vật thì dùng “there is”."
+    },
+    {
+     "cauHoi": "I like … .",
+     "luaChon": [
+      "drawing",
+      "draws",
+      "drew"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Sau “like” dùng động từ thêm -ing."
+    },
+    {
+     "cauHoi": "… your name, please?",
+     "luaChon": [
+      "What’s",
+      "Who",
+      "Where"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Hỏi tên dùng “What’s”."
+    }
+   ]
+  }
+ ]
+}

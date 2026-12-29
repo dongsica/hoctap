@@ -1,0 +1,606 @@
+{
+ "mon": "tiengViet",
+ "lop": 1,
+ "dang": [
+  {
+   "id": "tv1-amDau",
+   "ten": "Âm đầu",
+   "yeuCauCanDat": "Đọc đúng âm và chữ.",
+   "goiYPhuHuynh": "Cùng con đọc to tên hình, kéo dài âm đầu.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "c",
+      "d",
+      "ê"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“cá” bắt đầu bằng chữ “c”.",
+     "emoji": "🐟"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "b",
+      "l",
+      "t"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bò” bắt đầu bằng chữ “b”.",
+     "emoji": "🐄"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "d",
+      "k",
+      "o"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“dê” bắt đầu bằng chữ “d”.",
+     "emoji": "🐐"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "l",
+      "ê",
+      "ô"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“lê” bắt đầu bằng chữ “l”.",
+     "emoji": "🍐"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "k",
+      "t",
+      "m"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“kiến” bắt đầu bằng chữ “k”.",
+     "emoji": "🐜"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "ê",
+      "o",
+      "h"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“ếch” bắt đầu bằng chữ “ê”.",
+     "emoji": "🐸"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "t",
+      "ô",
+      "x"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“táo” bắt đầu bằng chữ “t”.",
+     "emoji": "🍎"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "o",
+      "m",
+      "r"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“ong” bắt đầu bằng chữ “o”.",
+     "emoji": "🐝"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "ô",
+      "h",
+      "n"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“ô tô” bắt đầu bằng chữ “ô”.",
+     "emoji": "🚗"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "m",
+      "x",
+      "s"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“mèo” bắt đầu bằng chữ “m”.",
+     "emoji": "🐱"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "h",
+      "r",
+      "b"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“hoa” bắt đầu bằng chữ “h”.",
+     "emoji": "🌹"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "x",
+      "n",
+      "c"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“xoài” bắt đầu bằng chữ “x”.",
+     "emoji": "🥭"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "r",
+      "s",
+      "b"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“rắn” bắt đầu bằng chữ “r”.",
+     "emoji": "🐍"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "n",
+      "b",
+      "d"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“nho” bắt đầu bằng chữ “n”.",
+     "emoji": "🍇"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "s",
+      "c",
+      "l"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“sao” bắt đầu bằng chữ “s”.",
+     "emoji": "⭐"
+    },
+    {
+     "cauHoi": "Tên của hình này bắt đầu bằng chữ cái nào?",
+     "luaChon": [
+      "b",
+      "v",
+      "k"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bóng” bắt đầu bằng chữ “b”.",
+     "emoji": "🎈"
+    }
+   ]
+  },
+  {
+   "id": "tv1-dauThanh",
+   "ten": "Dấu thanh",
+   "yeuCauCanDat": "Nhận biết vần, thanh và dấu thanh.",
+   "goiYPhuHuynh": "Đọc chậm từng từ cho con nghe sự khác nhau.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Chọn từ đúng với hình.",
+     "luaChon": [
+      "con cá",
+      "con ca",
+      "con cả"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đây là con cá. Đọc to để nghe đúng dấu thanh.",
+     "emoji": "🐟"
+    },
+    {
+     "cauHoi": "Chọn từ đúng với hình.",
+     "luaChon": [
+      "con bò",
+      "con bó",
+      "con bọ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đây là con bò. Đọc to để nghe đúng dấu thanh.",
+     "emoji": "🐄"
+    },
+    {
+     "cauHoi": "Chọn từ đúng với hình.",
+     "luaChon": [
+      "bông hoa",
+      "bông hóa",
+      "bông họa"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đây là bông hoa. Đọc to để nghe đúng dấu thanh.",
+     "emoji": "🌹"
+    },
+    {
+     "cauHoi": "Chọn từ đúng với hình.",
+     "luaChon": [
+      "ngôi nhà",
+      "ngôi nhả",
+      "ngôi nhạ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đây là ngôi nhà. Đọc to để nghe đúng dấu thanh.",
+     "emoji": "🏠"
+    },
+    {
+     "cauHoi": "Chọn từ đúng với hình.",
+     "luaChon": [
+      "mặt trăng",
+      "mặt trắng",
+      "mặt trặng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đây là mặt trăng. Đọc to để nghe đúng dấu thanh.",
+     "emoji": "🌙"
+    },
+    {
+     "cauHoi": "Chọn từ đúng với hình.",
+     "luaChon": [
+      "chiếc lá",
+      "chiếc la",
+      "chiếc lạ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đây là chiếc lá. Đọc to để nghe đúng dấu thanh.",
+     "emoji": "🍃"
+    },
+    {
+     "cauHoi": "Chọn từ đúng với hình.",
+     "luaChon": [
+      "con voi",
+      "con vòi",
+      "con vỏi"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đây là con voi. Đọc to để nghe đúng dấu thanh.",
+     "emoji": "🐘"
+    },
+    {
+     "cauHoi": "Chọn từ đúng với hình.",
+     "luaChon": [
+      "mặt trời",
+      "mặt trơi",
+      "mặt trới"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đây là mặt trời. Đọc to để nghe đúng dấu thanh.",
+     "emoji": "☀️"
+    },
+    {
+     "cauHoi": "Chọn từ đúng với hình.",
+     "luaChon": [
+      "con rùa",
+      "con rúa",
+      "con rủa"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đây là con rùa. Đọc to để nghe đúng dấu thanh.",
+     "emoji": "🐢"
+    },
+    {
+     "cauHoi": "Chọn từ đúng với hình.",
+     "luaChon": [
+      "quyển vở",
+      "quyển vỡ",
+      "quyển vớ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đây là quyển vở. Đọc to để nghe đúng dấu thanh.",
+     "emoji": "📖"
+    }
+   ]
+  },
+  {
+   "id": "tv1-chinhTa",
+   "ten": "Quy tắc c/k, g/gh, ng/ngh",
+   "yeuCauCanDat": "Viết đúng các tiếng mở đầu bằng c/k, g/gh, ng/ngh.",
+   "goiYPhuHuynh": "Nhắc: k, gh, ngh đứng trước i, e, ê.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "cá",
+      "ká"
+     ],
+     "dapAn": 0,
+     "giaiThich": "c đứng trước a."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "kẻ",
+      "cẻ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "k đứng trước e."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "kì đà",
+      "cì đà"
+     ],
+     "dapAn": 0,
+     "giaiThich": "k đứng trước i."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "cổ",
+      "kổ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "c đứng trước ô."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "gà",
+      "ghà"
+     ],
+     "dapAn": 0,
+     "giaiThich": "g đứng trước a."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "ghế",
+      "gế"
+     ],
+     "dapAn": 0,
+     "giaiThich": "gh đứng trước ê."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "ghi",
+      "gi"
+     ],
+     "dapAn": 0,
+     "giaiThich": "gh đứng trước i."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "ngô",
+      "nghô"
+     ],
+     "dapAn": 0,
+     "giaiThich": "ng đứng trước ô."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "nghé",
+      "ngé"
+     ],
+     "dapAn": 0,
+     "giaiThich": "ngh đứng trước e."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "nghỉ",
+      "ngỉ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "ngh đứng trước i."
+    }
+   ]
+  },
+  {
+   "id": "tv1-giaoTiep",
+   "ten": "Lời chào, cảm ơn, xin lỗi",
+   "yeuCauCanDat": "Biết nghi thức lời nói: chào hỏi, cảm ơn, xin lỗi, xin phép.",
+   "goiYPhuHuynh": "Đóng vai cùng con trong tình huống ở nhà.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Được bạn cho mượn bút, em nói gì?",
+     "luaChon": [
+      "Cảm ơn bạn!",
+      "Xin lỗi bạn!",
+      "Chào bạn!"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Được giúp thì nói cảm ơn."
+    },
+    {
+     "cauHoi": "Lỡ làm đổ nước của bạn, em nói gì?",
+     "luaChon": [
+      "Xin lỗi bạn!",
+      "Cảm ơn bạn!",
+      "Tạm biệt bạn!"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Làm sai thì xin lỗi."
+    },
+    {
+     "cauHoi": "Muốn ra ngoài lớp, em nói gì?",
+     "luaChon": [
+      "Thưa cô, cho em ra ngoài ạ.",
+      "Cô ơi, đi đây.",
+      "Cảm ơn cô ạ."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Xin phép thì nói lễ phép."
+    },
+    {
+     "cauHoi": "Đi học về, em nói gì với ông bà?",
+     "luaChon": [
+      "Cháu chào ông bà ạ!",
+      "Ông bà đâu rồi?",
+      "Cháu đi đây!"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Về đến nhà thì chào người lớn."
+    },
+    {
+     "cauHoi": "Bạn chúc mừng sinh nhật em, em nói gì?",
+     "luaChon": [
+      "Mình cảm ơn bạn!",
+      "Mình xin lỗi!",
+      "Không có gì!"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Được chúc thì cảm ơn."
+    }
+   ]
+  },
+  {
+   "id": "tv1-dauCau",
+   "ten": "Dấu chấm, dấu chấm hỏi",
+   "yeuCauCanDat": "Nhận biết công dụng của dấu chấm, dấu chấm hỏi.",
+   "goiYPhuHuynh": "Đọc câu, lên giọng ở câu hỏi cho con nghe.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Cuối câu “Bé đi học” đặt dấu gì?",
+     "luaChon": [
+      ".",
+      "?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu kể kết thúc bằng dấu chấm."
+    },
+    {
+     "cauHoi": "Cuối câu “Mẹ đâu rồi” đặt dấu gì?",
+     "luaChon": [
+      "?",
+      "."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu hỏi kết thúc bằng dấu chấm hỏi."
+    },
+    {
+     "cauHoi": "Cuối câu “Con mèo ngủ” đặt dấu gì?",
+     "luaChon": [
+      ".",
+      "?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu kể kết thúc bằng dấu chấm."
+    },
+    {
+     "cauHoi": "Cuối câu “Bạn tên là gì” đặt dấu gì?",
+     "luaChon": [
+      "?",
+      "."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đây là câu hỏi."
+    },
+    {
+     "cauHoi": "Cuối câu “Nhà em có ba người” đặt dấu gì?",
+     "luaChon": [
+      ".",
+      "?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu kể kết thúc bằng dấu chấm."
+    },
+    {
+     "cauHoi": "Cuối câu “Bạn có bút không” đặt dấu gì?",
+     "luaChon": [
+      "?",
+      "."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đây là câu hỏi."
+    }
+   ]
+  },
+  {
+   "id": "tv1-docHieu",
+   "ten": "Đọc hiểu",
+   "yeuCauCanDat": "Đọc đúng đoạn ngắn và trả lời câu hỏi đơn giản.",
+   "goiYPhuHuynh": "Cho con chỉ tay vào từng tiếng khi đọc.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Ai cho Na quả cam?",
+     "luaChon": [
+      "Bà",
+      "Mẹ",
+      "Bố"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu đầu nói bà cho.",
+     "bai": "Bà cho bé Na quả cam. Quả cam to và ngọt. Na mời bà ăn cùng."
+    },
+    {
+     "cauHoi": "Quả cam thế nào?",
+     "luaChon": [
+      "To và ngọt",
+      "Nhỏ và chua",
+      "Bị hỏng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu thứ hai.",
+     "bai": "Bà cho bé Na quả cam. Quả cam to và ngọt. Na mời bà ăn cùng."
+    },
+    {
+     "cauHoi": "Con gì gáy vang?",
+     "luaChon": [
+      "Gà trống",
+      "Con vịt",
+      "Con mèo"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu đầu tiên.",
+     "bai": "Sáng sớm, gà trống gáy vang. Bé Tí thức dậy. Bé đánh răng, rửa mặt rồi đi học."
+    },
+    {
+     "cauHoi": "Thức dậy, bé làm gì trước khi đi học?",
+     "luaChon": [
+      "Đánh răng, rửa mặt",
+      "Đi đá bóng",
+      "Ngủ tiếp"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu cuối.",
+     "bai": "Sáng sớm, gà trống gáy vang. Bé Tí thức dậy. Bé đánh răng, rửa mặt rồi đi học."
+    },
+    {
+     "cauHoi": "Con chó tên là gì?",
+     "luaChon": [
+      "Mực",
+      "Lan",
+      "Vàng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu đầu.",
+     "bai": "Nhà Lan có con chó tên là Mực. Mực có lông đen. Mực giữ nhà rất giỏi."
+    },
+    {
+     "cauHoi": "Lông của Mực màu gì?",
+     "luaChon": [
+      "Màu đen",
+      "Màu trắng",
+      "Màu nâu"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu thứ hai.",
+     "bai": "Nhà Lan có con chó tên là Mực. Mực có lông đen. Mực giữ nhà rất giỏi."
+    }
+   ]
+  }
+ ]
+}

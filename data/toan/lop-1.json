@@ -1,0 +1,216 @@
+{
+ "mon": "toan",
+ "lop": 1,
+ "dang": [
+  {
+   "id": "t1-dem10",
+   "ten": "Đếm đến 10",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "dem10",
+   "yeuCauCanDat": "Đếm, đọc, viết số trong phạm vi 10.",
+   "goiYPhuHuynh": "Đếm bát đũa, bậc cầu thang cùng con.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-soSanh10",
+   "ten": "So sánh số đến 10",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "soSanh10",
+   "yeuCauCanDat": "So sánh các số trong phạm vi 10.",
+   "goiYPhuHuynh": "Xếp hai nhóm kẹo rồi hỏi nhóm nào nhiều hơn.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-cong10",
+   "ten": "Cộng trong phạm vi 10",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "cong10",
+   "yeuCauCanDat": "Cộng nhẩm trong phạm vi 10.",
+   "goiYPhuHuynh": "Dùng ngón tay hoặc que tính.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-tru10",
+   "ten": "Trừ trong phạm vi 10",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "tru10",
+   "yeuCauCanDat": "Trừ nhẩm trong phạm vi 10.",
+   "goiYPhuHuynh": "Bày đồ vật rồi lấy bớt đi.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-tachGop",
+   "ten": "Tách và gộp số",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "tachGop",
+   "yeuCauCanDat": "Nhận biết ý nghĩa phép cộng, phép trừ.",
+   "goiYPhuHuynh": "Chia một nắm sỏi thành hai phần.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-lonBe10",
+   "ten": "Số lớn nhất, bé nhất",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "lonBe10",
+   "yeuCauCanDat": "Xếp thứ tự các số (nhóm không quá 4 số).",
+   "goiYPhuHuynh": "Viết số ra giấy để con xếp.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-hinhPhang",
+   "ten": "Hình vuông, tròn, tam giác, chữ nhật",
+   "mach": "Hình học và đo lường",
+   "hocKi": 1,
+   "hamSinh": "hinhPhang",
+   "yeuCauCanDat": "Nhận dạng hình vuông, tròn, tam giác, chữ nhật.",
+   "goiYPhuHuynh": "Tìm các hình quanh nhà.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-khoiHop",
+   "ten": "Khối lập phương, khối hộp",
+   "mach": "Hình học và đo lường",
+   "hocKi": 1,
+   "hamSinh": "khoiHop",
+   "yeuCauCanDat": "Nhận dạng khối lập phương, khối hộp chữ nhật.",
+   "goiYPhuHuynh": "So xúc xắc với hộp sữa.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-viTri",
+   "ten": "Trái, phải, ở giữa",
+   "mach": "Hình học và đo lường",
+   "hocKi": 1,
+   "hamSinh": "viTri",
+   "yeuCauCanDat": "Nhận biết vị trí, định hướng.",
+   "goiYPhuHuynh": "Đố con đồ vật nào bên trái, bên phải.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-daiNgan",
+   "ten": "Dài hơn, ngắn hơn",
+   "mach": "Hình học và đo lường",
+   "hocKi": 1,
+   "hamSinh": "daiNgan",
+   "yeuCauCanDat": "Nhận biết “dài hơn”, “ngắn hơn”.",
+   "goiYPhuHuynh": "So hai chiếc đũa, hai sợi dây.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-chucDonVi",
+   "ten": "Chục và đơn vị",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "chucDonVi",
+   "yeuCauCanDat": "Nhận biết chục, đơn vị.",
+   "goiYPhuHuynh": "Bó que tính thành từng chục.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-docSo100",
+   "ten": "Đọc, viết số đến 100",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "docSo100",
+   "yeuCauCanDat": "Đếm, đọc, viết số trong phạm vi 100.",
+   "goiYPhuHuynh": "Đọc số trang sách.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-soSanh100",
+   "ten": "So sánh số đến 100",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "soSanh100",
+   "yeuCauCanDat": "So sánh các số trong phạm vi 100.",
+   "goiYPhuHuynh": "Nhắc con so hàng chục trước.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-cong100",
+   "ten": "Cộng không nhớ đến 100",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "cong100",
+   "yeuCauCanDat": "Cộng không nhớ trong phạm vi 100.",
+   "goiYPhuHuynh": "Đặt tính thẳng cột cùng con.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-tru100",
+   "ten": "Trừ không nhớ đến 100",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "tru100",
+   "yeuCauCanDat": "Trừ không nhớ trong phạm vi 100.",
+   "goiYPhuHuynh": "Cho con thử lại bằng phép cộng.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-tronChuc",
+   "ten": "Cộng, trừ số tròn chục",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "tronChuc",
+   "yeuCauCanDat": "Cộng, trừ nhẩm số tròn chục.",
+   "goiYPhuHuynh": "Dùng các tờ 10 giả để đếm.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-haiDau",
+   "ten": "Tính hai dấu",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "haiDau",
+   "yeuCauCanDat": "Làm quen tính với hai dấu phép tính, từ trái sang phải.",
+   "goiYPhuHuynh": "Làm từng bước một.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-loiVan",
+   "ten": "Toán có lời văn",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "loiVan",
+   "yeuCauCanDat": "Viết và tính phép tính phù hợp với tình huống.",
+   "goiYPhuHuynh": "Diễn lại bằng đồ vật thật.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-doDaiCm",
+   "ten": "Đo độ dài cm",
+   "mach": "Hình học và đo lường",
+   "hocKi": 2,
+   "hamSinh": "doDaiCm",
+   "yeuCauCanDat": "Nhận biết đơn vị cm và đọc số đo.",
+   "goiYPhuHuynh": "Đo bút chì bằng thước.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-gioDung",
+   "ten": "Giờ đúng",
+   "mach": "Hình học và đo lường",
+   "hocKi": 2,
+   "hamSinh": "gioDung",
+   "yeuCauCanDat": "Nhận biết giờ đúng trên đồng hồ.",
+   "goiYPhuHuynh": "Hỏi giờ khi kim dài chỉ số 12.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t1-tuanLe",
+   "ten": "Các ngày trong tuần",
+   "mach": "Hình học và đo lường",
+   "hocKi": 2,
+   "hamSinh": "tuanLe",
+   "yeuCauCanDat": "Biết một tuần 7 ngày, tên và thứ tự các ngày.",
+   "goiYPhuHuynh": "Mỗi sáng hỏi hôm nay thứ mấy.",
+   "trangThai": "chua_kiem_tra"
+  }
+ ]
+}

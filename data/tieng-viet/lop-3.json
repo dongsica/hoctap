@@ -1,0 +1,623 @@
+{
+ "mon": "tiengViet",
+ "lop": 3,
+ "dang": [
+  {
+   "id": "tv3-chinhTa",
+   "ten": "Chính tả",
+   "yeuCauCanDat": "Viết đúng chính tả các tiếng dễ lẫn.",
+   "goiYPhuHuynh": "Cho con viết lại từ đúng và đặt câu.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "sạch sẽ",
+      "xạch xẽ",
+      "sạch xẽ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Sạch sẽ” viết hai tiếng đều bằng s."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "xinh xắn",
+      "sinh sắn",
+      "xinh sắn"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Xinh xắn” viết bằng x."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "chăm chỉ",
+      "trăm chỉ",
+      "chăm trỉ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Chăm chỉ” viết bằng ch."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "trong trẻo",
+      "chong chẻo",
+      "trong chẻo"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Trong trẻo” viết bằng tr."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "rộn ràng",
+      "dộn dàng",
+      "rộn giàng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Rộn ràng” viết bằng r."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "dịu dàng",
+      "dịu ràng",
+      "rịu dàng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Dịu dàng” viết bằng d."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "suy nghĩ",
+      "suy nghỉ",
+      "suy ngĩ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Nghĩ” (suy nghĩ) mang dấu ngã; “nghỉ” là nghỉ ngơi."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "nghỉ ngơi",
+      "nghĩ ngơi",
+      "ngỉ ngơi"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Nghỉ ngơi” mang dấu hỏi."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "giữ gìn",
+      "dữ gìn",
+      "giữ dìn"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Giữ gìn” viết bằng gi và g."
+    },
+    {
+     "cauHoi": "Từ nào viết đúng?",
+     "luaChon": [
+      "lo lắng",
+      "no nắng",
+      "lo nắng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Lo lắng” viết bằng l."
+    }
+   ]
+  },
+  {
+   "id": "tv3-viet-hoa",
+   "ten": "Viết hoa tên riêng",
+   "yeuCauCanDat": "Viết đúng tên người, tên địa lí Việt Nam.",
+   "goiYPhuHuynh": "Cùng con viết tên người thân và quê quán.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Tên nào viết đúng?",
+     "luaChon": [
+      "Trần Quốc Toản",
+      "Trần quốc Toản",
+      "trần Quốc Toản"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Tên người Việt Nam viết hoa chữ đầu của mỗi tiếng."
+    },
+    {
+     "cauHoi": "Tên nào viết đúng?",
+     "luaChon": [
+      "Hà Nội",
+      "Hà nội",
+      "hà Nội"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Tên địa lí viết hoa chữ đầu mỗi tiếng."
+    },
+    {
+     "cauHoi": "Tên nào viết đúng?",
+     "luaChon": [
+      "Nguyễn Thị Minh Khai",
+      "Nguyễn thị Minh Khai",
+      "Nguyễn Thị minh khai"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Mỗi tiếng trong tên riêng đều viết hoa."
+    },
+    {
+     "cauHoi": "Tên nào viết đúng?",
+     "luaChon": [
+      "sông Hồng",
+      "Sông hồng",
+      "sông hồng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Hồng” là tên riêng nên viết hoa; “sông” là danh từ chung."
+    },
+    {
+     "cauHoi": "Tên nào viết đúng?",
+     "luaChon": [
+      "Cần Thơ",
+      "Cần thơ",
+      "cần Thơ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Tên địa lí viết hoa cả hai tiếng."
+    },
+    {
+     "cauHoi": "Tên nào viết đúng?",
+     "luaChon": [
+      "núi Ba Vì",
+      "núi ba Vì",
+      "Núi Ba vì"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Tên riêng “Ba Vì” viết hoa cả hai tiếng."
+    }
+   ]
+  },
+  {
+   "id": "tv3-tuLoai",
+   "ten": "Danh từ, động từ, tính từ",
+   "yeuCauCanDat": "Nhận biết từ chỉ sự vật, hoạt động, đặc điểm (danh từ, động từ, tính từ).",
+   "goiYPhuHuynh": "Chỉ đồ vật, hành động quanh nhà để con gọi loại từ.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Từ nào là danh từ?",
+     "luaChon": [
+      "cánh đồng",
+      "gặt",
+      "vàng óng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Danh từ chỉ người, vật, hiện tượng."
+    },
+    {
+     "cauHoi": "Từ nào là danh từ?",
+     "luaChon": [
+      "cơn mưa",
+      "ào ào",
+      "chạy"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Cơn mưa” chỉ hiện tượng nên là danh từ."
+    },
+    {
+     "cauHoi": "Từ nào là động từ?",
+     "luaChon": [
+      "gieo",
+      "hạt giống",
+      "xanh mướt"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Động từ chỉ hoạt động, trạng thái."
+    },
+    {
+     "cauHoi": "Từ nào là động từ?",
+     "luaChon": [
+      "suy nghĩ",
+      "chăm chỉ",
+      "quyển vở"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Suy nghĩ” chỉ hoạt động của trí óc."
+    },
+    {
+     "cauHoi": "Từ nào là tính từ?",
+     "luaChon": [
+      "mát rượi",
+      "dòng suối",
+      "tắm"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Tính từ chỉ đặc điểm, tính chất."
+    },
+    {
+     "cauHoi": "Từ nào là tính từ?",
+     "luaChon": [
+      "cao vút",
+      "ngọn tre",
+      "đung đưa"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Cao vút” tả đặc điểm."
+    },
+    {
+     "cauHoi": "Trong câu “Đàn chim bay về tổ.”, từ nào chỉ hoạt động?",
+     "luaChon": [
+      "bay",
+      "đàn chim",
+      "tổ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Bay” là việc đàn chim làm."
+    },
+    {
+     "cauHoi": "Trong câu “Bầu trời xanh ngắt.”, từ nào chỉ đặc điểm?",
+     "luaChon": [
+      "xanh ngắt",
+      "bầu trời"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Xanh ngắt” tả bầu trời."
+    }
+   ]
+  },
+  {
+   "id": "tv3-nghia",
+   "ten": "Từ đồng nghĩa, trái nghĩa",
+   "yeuCauCanDat": "Nhận biết từ có nghĩa giống nhau, trái ngược nhau.",
+   "goiYPhuHuynh": "Chơi tìm từ: mỗi người nói một từ gần nghĩa.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Từ nào đồng nghĩa với “siêng năng”?",
+     "luaChon": [
+      "chăm chỉ",
+      "lười nhác",
+      "nhanh nhẹn"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Siêng năng” và “chăm chỉ” cùng nghĩa."
+    },
+    {
+     "cauHoi": "Từ nào đồng nghĩa với “bao la”?",
+     "luaChon": [
+      "mênh mông",
+      "chật hẹp",
+      "sâu thẳm"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Cả hai đều chỉ sự rộng lớn."
+    },
+    {
+     "cauHoi": "Từ nào đồng nghĩa với “nhi đồng”?",
+     "luaChon": [
+      "trẻ em",
+      "người lớn",
+      "cụ già"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Nhi đồng” là trẻ em."
+    },
+    {
+     "cauHoi": "Từ nào đồng nghĩa với “tổ quốc”?",
+     "luaChon": [
+      "đất nước",
+      "quê ngoại",
+      "thành phố"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Tổ quốc” là đất nước của mình."
+    },
+    {
+     "cauHoi": "Từ nào trái nghĩa với “đoàn kết”?",
+     "luaChon": [
+      "chia rẽ",
+      "gắn bó",
+      "giúp đỡ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Chia rẽ” ngược với “đoàn kết”."
+    },
+    {
+     "cauHoi": "Từ nào trái nghĩa với “thật thà”?",
+     "luaChon": [
+      "dối trá",
+      "hiền lành",
+      "ngay thẳng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Dối trá” ngược với “thật thà”."
+    },
+    {
+     "cauHoi": "Từ nào trái nghĩa với “rộng rãi”?",
+     "luaChon": [
+      "chật chội",
+      "thoáng đãng",
+      "mênh mông"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Chật chội” ngược với “rộng rãi”."
+    },
+    {
+     "cauHoi": "Từ nào trái nghĩa với “dũng cảm”?",
+     "luaChon": [
+      "nhút nhát",
+      "gan dạ",
+      "mạnh mẽ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Nhút nhát” ngược với “dũng cảm”."
+    }
+   ]
+  },
+  {
+   "id": "tv3-kieuCau",
+   "ten": "Câu kể, hỏi, khiến, cảm",
+   "yeuCauCanDat": "Nhận biết câu kể, câu hỏi, câu khiến, câu cảm.",
+   "goiYPhuHuynh": "Cùng con nói một ý theo bốn kiểu câu.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "“Con hãy đóng cửa lại nhé!” là câu gì?",
+     "luaChon": [
+      "Câu khiến",
+      "Câu hỏi",
+      "Câu kể"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu dùng để yêu cầu, đề nghị là câu khiến."
+    },
+    {
+     "cauHoi": "“Ôi, chiếc cầu vồng đẹp quá!” là câu gì?",
+     "luaChon": [
+      "Câu cảm",
+      "Câu khiến",
+      "Câu kể"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu bộc lộ cảm xúc là câu cảm."
+    },
+    {
+     "cauHoi": "“Bạn đã làm bài tập chưa?” là câu gì?",
+     "luaChon": [
+      "Câu hỏi",
+      "Câu cảm",
+      "Câu kể"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu dùng để hỏi, cuối có dấu chấm hỏi."
+    },
+    {
+     "cauHoi": "“Sáng nay, em cùng bố đi công viên.” là câu gì?",
+     "luaChon": [
+      "Câu kể",
+      "Câu hỏi",
+      "Câu khiến"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu dùng để kể lại sự việc."
+    },
+    {
+     "cauHoi": "Câu nào là câu khiến?",
+     "luaChon": [
+      "Chúng mình cùng ra sân đi!",
+      "Sân trường rất rộng.",
+      "Sân trường đẹp quá!"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu rủ, đề nghị là câu khiến."
+    },
+    {
+     "cauHoi": "Câu nào là câu cảm?",
+     "luaChon": [
+      "Chú chó này khôn thật!",
+      "Chú chó đang ngủ.",
+      "Chú chó của ai thế?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu khen, bộc lộ cảm xúc là câu cảm."
+    }
+   ]
+  },
+  {
+   "id": "tv3-dauCau",
+   "ten": "Dấu câu",
+   "yeuCauCanDat": "Công dụng của dấu hai chấm, ngoặc kép, gạch ngang, dấu phẩy.",
+   "goiYPhuHuynh": "Tìm các dấu câu trong truyện con đang đọc.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Dấu hai chấm trong câu “Nhà em có ba người: bố, mẹ và em.” dùng để làm gì?",
+     "luaChon": [
+      "Liệt kê",
+      "Kết thúc câu",
+      "Hỏi"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Sau dấu hai chấm là phần liệt kê."
+    },
+    {
+     "cauHoi": "Lời nói trực tiếp của nhân vật trong đoạn đối thoại thường bắt đầu bằng dấu gì?",
+     "luaChon": [
+      "Dấu gạch ngang",
+      "Dấu chấm than",
+      "Dấu chấm hỏi"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Dấu gạch ngang đặt đầu dòng lời thoại."
+    },
+    {
+     "cauHoi": "Tên một bài thơ được trích trong câu thường đặt trong dấu gì?",
+     "luaChon": [
+      "Dấu ngoặc kép",
+      "Dấu phẩy",
+      "Dấu chấm"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Ngoặc kép đánh dấu tên tác phẩm, lời trích."
+    },
+    {
+     "cauHoi": "Điền dấu vào chỗ trống: “Mẹ mua cam … táo và chuối.”",
+     "luaChon": [
+      "Dấu phẩy",
+      "Dấu chấm",
+      "Dấu chấm hỏi"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Dấu phẩy ngăn các từ cùng loại."
+    },
+    {
+     "cauHoi": "Dấu hai chấm trong câu “Bà dặn: “Cháu nhớ đội mũ nhé!”” báo hiệu điều gì?",
+     "luaChon": [
+      "Lời nói của bà",
+      "Câu hỏi",
+      "Hết đoạn"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Sau dấu hai chấm là lời nói trực tiếp."
+    }
+   ]
+  },
+  {
+   "id": "tv3-soSanh",
+   "ten": "So sánh",
+   "yeuCauCanDat": "Nhận biết biện pháp so sánh.",
+   "goiYPhuHuynh": "Cùng con so sánh mặt trăng, mái tóc bà với vật khác.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Câu nào có hình ảnh so sánh?",
+     "luaChon": [
+      "Mặt trăng tròn như chiếc đĩa.",
+      "Mặt trăng đã lên cao.",
+      "Đêm nay trăng sáng."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu so sánh thường có “như”, “giống như”, “là”, “tựa”."
+    },
+    {
+     "cauHoi": "Trong câu “Tiếng suối trong như tiếng hát xa.”, tiếng suối được so sánh với gì?",
+     "luaChon": [
+      "Tiếng hát xa",
+      "Tiếng chim",
+      "Tiếng gió"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Phần đứng sau “như” là sự vật dùng để so sánh."
+    },
+    {
+     "cauHoi": "Trong câu “Trẻ em như búp trên cành.”, từ so sánh là từ nào?",
+     "luaChon": [
+      "như",
+      "trên",
+      "búp"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Như” nối hai sự vật được so sánh."
+    },
+    {
+     "cauHoi": "Trong câu “Quả ớt đỏ như ngọn lửa.”, hai sự vật giống nhau ở điểm nào?",
+     "luaChon": [
+      "Màu đỏ",
+      "Vị cay",
+      "Kích thước"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu nêu rõ đặc điểm chung là “đỏ”."
+    },
+    {
+     "cauHoi": "Chọn từ hợp để so sánh: “Đôi mắt bé tròn như …”",
+     "luaChon": [
+      "hòn bi",
+      "cái thước",
+      "sợi chỉ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Hòn bi tròn nên hợp với “tròn”."
+    }
+   ]
+  },
+  {
+   "id": "tv3-docHieu",
+   "ten": "Đọc hiểu",
+   "yeuCauCanDat": "Hiểu nội dung, chi tiết và bài học của văn bản ngắn.",
+   "goiYPhuHuynh": "Cho con đọc to, rồi hỏi điều con học được.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Ai ra vườn tưới cây cùng ông Năm?",
+     "luaChon": [
+      "Cu Tí",
+      "Bà",
+      "Bố"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đoạn văn nói cu Tí chạy theo ông.",
+     "bai": "Sáng sớm, ông Năm ra vườn tưới cây. Cu Tí xách chiếc bình nhỏ chạy theo. Tí tưới mạnh quá làm mấy cây cải non nghiêng ngả. Ông cười và chỉ cho Tí cách nghiêng bình từ từ. Một tuần sau, luống cải xanh mơn mởn."
+    },
+    {
+     "cauHoi": "Vì sao cây cải non nghiêng ngả?",
+     "luaChon": [
+      "Vì Tí tưới mạnh quá",
+      "Vì gió to",
+      "Vì thiếu nước"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đọc câu thứ ba.",
+     "bai": "Sáng sớm, ông Năm ra vườn tưới cây. Cu Tí xách chiếc bình nhỏ chạy theo. Tí tưới mạnh quá làm mấy cây cải non nghiêng ngả. Ông cười và chỉ cho Tí cách nghiêng bình từ từ. Một tuần sau, luống cải xanh mơn mởn."
+    },
+    {
+     "cauHoi": "Câu chuyện khuyên em điều gì?",
+     "luaChon": [
+      "Làm việc cần nhẹ nhàng, chịu khó học hỏi",
+      "Không nên ra vườn",
+      "Tưới càng nhiều càng tốt"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Tí làm theo ông và cây tốt lên.",
+     "bai": "Sáng sớm, ông Năm ra vườn tưới cây. Cu Tí xách chiếc bình nhỏ chạy theo. Tí tưới mạnh quá làm mấy cây cải non nghiêng ngả. Ông cười và chỉ cho Tí cách nghiêng bình từ từ. Một tuần sau, luống cải xanh mơn mởn."
+    },
+    {
+     "cauHoi": "Hà nhặt được vật gì?",
+     "luaChon": [
+      "Một chiếc ví",
+      "Một quyển sách",
+      "Một chiếc mũ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đọc câu đầu tiên.",
+     "bai": "Giờ ra chơi, Hà thấy một chiếc ví nhỏ rơi cạnh gốc bàng. Trong ví có ít tiền và một thẻ học sinh. Hà mang ngay lên phòng cô tổng phụ trách. Buổi chiều, một em lớp 1 đến nhận lại, mừng rơm rớm nước mắt."
+    },
+    {
+     "cauHoi": "Hà đã làm gì với vật nhặt được?",
+     "luaChon": [
+      "Mang lên nộp cô tổng phụ trách",
+      "Cất vào cặp",
+      "Để lại gốc cây"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Đọc câu thứ ba.",
+     "bai": "Giờ ra chơi, Hà thấy một chiếc ví nhỏ rơi cạnh gốc bàng. Trong ví có ít tiền và một thẻ học sinh. Hà mang ngay lên phòng cô tổng phụ trách. Buổi chiều, một em lớp 1 đến nhận lại, mừng rơm rớm nước mắt."
+    },
+    {
+     "cauHoi": "Hà là người thế nào?",
+     "luaChon": [
+      "Thật thà",
+      "Nhút nhát",
+      "Vội vàng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Nhặt được của rơi đem trả là thật thà.",
+     "bai": "Giờ ra chơi, Hà thấy một chiếc ví nhỏ rơi cạnh gốc bàng. Trong ví có ít tiền và một thẻ học sinh. Hà mang ngay lên phòng cô tổng phụ trách. Buổi chiều, một em lớp 1 đến nhận lại, mừng rơm rớm nước mắt."
+    }
+   ]
+  }
+ ]
+}

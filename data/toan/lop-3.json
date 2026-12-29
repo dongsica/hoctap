@@ -1,0 +1,236 @@
+{
+ "mon": "toan",
+ "lop": 3,
+ "dang": [
+  {
+   "id": "t3-bangNhan",
+   "ten": "Bảng nhân 3 đến 9",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "bangNhan",
+   "yeuCauCanDat": "Vận dụng được các bảng nhân.",
+   "goiYPhuHuynh": "Mỗi ngày ôn một bảng, hỏi xuôi rồi hỏi ngược.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-bangChia",
+   "ten": "Bảng chia 3 đến 9",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "bangChia",
+   "yeuCauCanDat": "Vận dụng được các bảng chia.",
+   "goiYPhuHuynh": "Nhắc con dựa vào bảng nhân tương ứng.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-chiaDu",
+   "ten": "Phép chia có dư",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "chiaDu",
+   "yeuCauCanDat": "Nhận biết và thực hiện được phép chia có dư.",
+   "goiYPhuHuynh": "Chia kẹo cho cả nhà, đếm số còn thừa.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-nhanMotChuSo",
+   "ten": "Nhân với số có một chữ số",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "nhanMotChuSo",
+   "yeuCauCanDat": "Thực hiện được phép nhân với số có một chữ số.",
+   "goiYPhuHuynh": "Cho con đặt tính ra nháp.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-chiaMotChuSo",
+   "ten": "Chia cho số có một chữ số",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "chiaMotChuSo",
+   "yeuCauCanDat": "Thực hiện được phép chia cho số có một chữ số.",
+   "goiYPhuHuynh": "Cho con thử lại bằng phép nhân.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-timThanhPhan",
+   "ten": "Tìm thành phần chưa biết",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "timThanhPhan",
+   "yeuCauCanDat": "Tìm thành phần chưa biết của phép tính.",
+   "goiYPhuHuynh": "Hỏi con: số cần tìm là số gì trong phép tính?",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-bieuThuc",
+   "ten": "Tính giá trị biểu thức",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "bieuThuc",
+   "yeuCauCanDat": "Tính giá trị biểu thức có đến hai dấu phép tính.",
+   "goiYPhuHuynh": "Cho con gạch chân phép làm trước.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-gapGiam",
+   "ten": "Gấp, giảm một số lần",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "gapGiam",
+   "yeuCauCanDat": "Vận dụng gấp một số lên, giảm một số đi một số lần.",
+   "goiYPhuHuynh": "So tuổi, so số đồ vật trong nhà.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-motPhan",
+   "ten": "Một phần mấy của một nhóm",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "motPhan",
+   "yeuCauCanDat": "Làm quen với tìm một phần mấy của một nhóm đồ vật.",
+   "goiYPhuHuynh": "Chia đĩa quả thành các phần bằng nhau.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-hinhPhanSo",
+   "ten": "Nhận biết 1/2, 1/3, …",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "hinhPhanSo",
+   "yeuCauCanDat": "Nhận biết được một phần mấy qua hình ảnh.",
+   "goiYPhuHuynh": "Cắt bánh, gấp giấy thành các phần bằng nhau.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-doiDoLuong",
+   "ten": "Đổi đơn vị đo",
+   "mach": "Hình học và đo lường",
+   "hocKi": 1,
+   "hamSinh": "doiDoLuong",
+   "yeuCauCanDat": "Nhận biết quan hệ giữa các đơn vị độ dài, khối lượng, dung tích, thời gian.",
+   "goiYPhuHuynh": "Đọc nhãn chai, gói hàng cùng con.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-gocVuong",
+   "ten": "Góc vuông, góc không vuông",
+   "mach": "Hình học và đo lường",
+   "hocKi": 1,
+   "hamSinh": "gocVuong",
+   "yeuCauCanDat": "Nhận biết được góc vuông, góc không vuông.",
+   "goiYPhuHuynh": "Dùng góc tờ giấy để thử các góc trong nhà.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-giaiHaiBuoc",
+   "ten": "Toán hai bước tính",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "giaiHaiBuoc",
+   "yeuCauCanDat": "Giải bài toán có đến hai bước tính.",
+   "goiYPhuHuynh": "Hỏi con: cần tính gì trước, vì sao?",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-cauTaoSo",
+   "ten": "Số đến 100 000",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "cauTaoSo",
+   "yeuCauCanDat": "Đọc, viết, nhận biết cấu tạo số trong phạm vi 100 000.",
+   "goiYPhuHuynh": "Cho con đọc giá tiền khi đi chợ.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-soSanhLon",
+   "ten": "So sánh số đến 100 000",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "soSanhLon",
+   "yeuCauCanDat": "So sánh, xếp thứ tự các số trong phạm vi 100 000.",
+   "goiYPhuHuynh": "So giá hai món đồ.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-lamTron",
+   "ten": "Làm tròn số",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "lamTron",
+   "yeuCauCanDat": "Làm quen với làm tròn số đến chục, trăm, nghìn.",
+   "goiYPhuHuynh": "Ước lượng tiền đi chợ.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-congTruLon",
+   "ten": "Cộng, trừ số đến 100 000",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "congTruLon",
+   "yeuCauCanDat": "Cộng, trừ số có đến năm chữ số.",
+   "goiYPhuHuynh": "Nhắc con viết thẳng hàng.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-chuVi",
+   "ten": "Chu vi",
+   "mach": "Hình học và đo lường",
+   "hocKi": 2,
+   "hamSinh": "chuVi",
+   "yeuCauCanDat": "Tính chu vi hình chữ nhật, hình vuông.",
+   "goiYPhuHuynh": "Đo mặt bàn rồi tính chu vi.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-dienTich",
+   "ten": "Diện tích",
+   "mach": "Hình học và đo lường",
+   "hocKi": 2,
+   "hamSinh": "dienTich",
+   "yeuCauCanDat": "Tính diện tích hình chữ nhật, hình vuông.",
+   "goiYPhuHuynh": "Lát gạch giấy 1 cm² để con đếm.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-xemGio",
+   "ten": "Xem đồng hồ",
+   "mach": "Hình học và đo lường",
+   "hocKi": 2,
+   "hamSinh": "xemGio",
+   "yeuCauCanDat": "Đọc được giờ chính xác đến phút (theo vạch 5 phút).",
+   "goiYPhuHuynh": "Hỏi giờ con vài lần trong ngày.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-muaHang",
+   "ten": "Tiền Việt Nam",
+   "mach": "Hình học và đo lường",
+   "hocKi": 2,
+   "hamSinh": "muaHang",
+   "yeuCauCanDat": "Thực hành tính tiền trong mua bán đơn giản.",
+   "goiYPhuHuynh": "Cho con tự trả tiền và nhận tiền thừa.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-bangSoLieu",
+   "ten": "Đọc số liệu",
+   "mach": "Thống kê và xác suất",
+   "hocKi": 2,
+   "hamSinh": "bangSoLieu",
+   "yeuCauCanDat": "Đọc, mô tả số liệu và nêu nhận xét.",
+   "goiYPhuHuynh": "Ghi số cốc nước cả nhà uống rồi so sánh.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t3-dongXu",
+   "ten": "Khả năng xảy ra",
+   "mach": "Thống kê và xác suất",
+   "hocKi": 2,
+   "hamSinh": "dongXu",
+   "yeuCauCanDat": "Mô tả các khả năng xảy ra của một sự kiện.",
+   "goiYPhuHuynh": "Tung đồng xu 10 lần và ghi lại.",
+   "trangThai": "chua_kiem_tra"
+  }
+ ]
+}

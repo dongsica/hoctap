@@ -1,0 +1,934 @@
+{
+ "mon": "tiengAnh",
+ "lop": 5,
+ "dang": [
+  {
+   "id": "ta5-subjects",
+   "ten": "Từ vựng: môn học",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "môn Toán",
+      "môn Khoa học",
+      "môn Địa lí"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Maths” nghĩa là “môn Toán”.",
+     "noi": "Maths"
+    },
+    {
+     "cauHoi": "“môn Toán” trong tiếng Anh là gì?",
+     "luaChon": [
+      "Maths",
+      "Science",
+      "Geography"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“môn Toán” là “Maths”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "môn Khoa học",
+      "môn Lịch sử",
+      "môn Âm nhạc"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Science” nghĩa là “môn Khoa học”.",
+     "noi": "Science"
+    },
+    {
+     "cauHoi": "“môn Khoa học” trong tiếng Anh là gì?",
+     "luaChon": [
+      "Science",
+      "History",
+      "Music"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“môn Khoa học” là “Science”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "môn Lịch sử",
+      "môn Địa lí",
+      "môn Mĩ thuật"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“History” nghĩa là “môn Lịch sử”.",
+     "noi": "History"
+    },
+    {
+     "cauHoi": "“môn Lịch sử” trong tiếng Anh là gì?",
+     "luaChon": [
+      "History",
+      "Geography",
+      "Art"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“môn Lịch sử” là “History”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "môn Địa lí",
+      "môn Âm nhạc",
+      "môn Toán"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Geography” nghĩa là “môn Địa lí”.",
+     "noi": "Geography"
+    },
+    {
+     "cauHoi": "“môn Địa lí” trong tiếng Anh là gì?",
+     "luaChon": [
+      "Geography",
+      "Music",
+      "Maths"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“môn Địa lí” là “Geography”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "môn Âm nhạc",
+      "môn Mĩ thuật",
+      "môn Khoa học"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Music” nghĩa là “môn Âm nhạc”.",
+     "noi": "Music"
+    },
+    {
+     "cauHoi": "“môn Âm nhạc” trong tiếng Anh là gì?",
+     "luaChon": [
+      "Music",
+      "Art",
+      "Science"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“môn Âm nhạc” là “Music”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "môn Mĩ thuật",
+      "môn Toán",
+      "môn Lịch sử"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Art” nghĩa là “môn Mĩ thuật”.",
+     "noi": "Art"
+    },
+    {
+     "cauHoi": "“môn Mĩ thuật” trong tiếng Anh là gì?",
+     "luaChon": [
+      "Art",
+      "Maths",
+      "History"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“môn Mĩ thuật” là “Art”."
+    }
+   ]
+  },
+  {
+   "id": "ta5-health",
+   "ten": "Từ vựng: sức khỏe",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "đau đầu",
+      "đau răng",
+      "ho"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“headache” nghĩa là “đau đầu”.",
+     "noi": "headache"
+    },
+    {
+     "cauHoi": "“đau đầu” trong tiếng Anh là gì?",
+     "luaChon": [
+      "headache",
+      "toothache",
+      "cough"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“đau đầu” là “headache”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "đau răng",
+      "sốt",
+      "đau họng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“toothache” nghĩa là “đau răng”.",
+     "noi": "toothache"
+    },
+    {
+     "cauHoi": "“đau răng” trong tiếng Anh là gì?",
+     "luaChon": [
+      "toothache",
+      "fever",
+      "sore throat"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“đau răng” là “toothache”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "sốt",
+      "ho",
+      "đau bụng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“fever” nghĩa là “sốt”.",
+     "noi": "fever"
+    },
+    {
+     "cauHoi": "“sốt” trong tiếng Anh là gì?",
+     "luaChon": [
+      "fever",
+      "cough",
+      "stomach ache"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“sốt” là “fever”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "ho",
+      "đau họng",
+      "đau đầu"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“cough” nghĩa là “ho”.",
+     "noi": "cough"
+    },
+    {
+     "cauHoi": "“ho” trong tiếng Anh là gì?",
+     "luaChon": [
+      "cough",
+      "sore throat",
+      "headache"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“ho” là “cough”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "đau họng",
+      "đau bụng",
+      "đau răng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“sore throat” nghĩa là “đau họng”.",
+     "noi": "sore throat"
+    },
+    {
+     "cauHoi": "“đau họng” trong tiếng Anh là gì?",
+     "luaChon": [
+      "sore throat",
+      "stomach ache",
+      "toothache"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“đau họng” là “sore throat”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "đau bụng",
+      "đau đầu",
+      "sốt"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“stomach ache” nghĩa là “đau bụng”.",
+     "noi": "stomach ache"
+    },
+    {
+     "cauHoi": "“đau bụng” trong tiếng Anh là gì?",
+     "luaChon": [
+      "stomach ache",
+      "headache",
+      "fever"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“đau bụng” là “stomach ache”."
+    }
+   ]
+  },
+  {
+   "id": "ta5-holiday",
+   "ten": "Từ vựng: kì nghỉ và lễ hội",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "bãi biển",
+      "ngọn núi",
+      "lễ hội"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“beach” nghĩa là “bãi biển”.",
+     "noi": "beach"
+    },
+    {
+     "cauHoi": "“bãi biển” trong tiếng Anh là gì?",
+     "luaChon": [
+      "beach",
+      "mountain",
+      "festival"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bãi biển” là “beach”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "ngọn núi",
+      "hòn đảo",
+      "Năm mới"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“mountain” nghĩa là “ngọn núi”.",
+     "noi": "mountain"
+    },
+    {
+     "cauHoi": "“ngọn núi” trong tiếng Anh là gì?",
+     "luaChon": [
+      "mountain",
+      "island",
+      "New Year"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“ngọn núi” là “mountain”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "hòn đảo",
+      "lễ hội",
+      "pháo hoa"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“island” nghĩa là “hòn đảo”.",
+     "noi": "island"
+    },
+    {
+     "cauHoi": "“hòn đảo” trong tiếng Anh là gì?",
+     "luaChon": [
+      "island",
+      "festival",
+      "fireworks"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“hòn đảo” là “island”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "lễ hội",
+      "Năm mới",
+      "bãi biển"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“festival” nghĩa là “lễ hội”.",
+     "noi": "festival"
+    },
+    {
+     "cauHoi": "“lễ hội” trong tiếng Anh là gì?",
+     "luaChon": [
+      "festival",
+      "New Year",
+      "beach"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“lễ hội” là “festival”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "Năm mới",
+      "pháo hoa",
+      "ngọn núi"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“New Year” nghĩa là “Năm mới”.",
+     "noi": "New Year"
+    },
+    {
+     "cauHoi": "“Năm mới” trong tiếng Anh là gì?",
+     "luaChon": [
+      "New Year",
+      "fireworks",
+      "mountain"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Năm mới” là “New Year”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "pháo hoa",
+      "bãi biển",
+      "hòn đảo"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“fireworks” nghĩa là “pháo hoa”.",
+     "noi": "fireworks"
+    },
+    {
+     "cauHoi": "“pháo hoa” trong tiếng Anh là gì?",
+     "luaChon": [
+      "fireworks",
+      "beach",
+      "island"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“pháo hoa” là “fireworks”."
+    }
+   ]
+  },
+  {
+   "id": "ta5-food",
+   "ten": "Từ vựng: đồ ăn, thức uống",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "cơm, gạo",
+      "mì, phở sợi",
+      "thịt bò"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“rice” nghĩa là “cơm, gạo”.",
+     "noi": "rice"
+    },
+    {
+     "cauHoi": "“cơm, gạo” trong tiếng Anh là gì?",
+     "luaChon": [
+      "rice",
+      "noodles",
+      "beef"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“cơm, gạo” là “rice”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "mì, phở sợi",
+      "rau củ",
+      "nước cam"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“noodles” nghĩa là “mì, phở sợi”.",
+     "noi": "noodles"
+    },
+    {
+     "cauHoi": "“mì, phở sợi” trong tiếng Anh là gì?",
+     "luaChon": [
+      "noodles",
+      "vegetables",
+      "orange juice"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“mì, phở sợi” là “noodles”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "rau củ",
+      "thịt bò",
+      "nước lọc"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“vegetables” nghĩa là “rau củ”.",
+     "noi": "vegetables"
+    },
+    {
+     "cauHoi": "“rau củ” trong tiếng Anh là gì?",
+     "luaChon": [
+      "vegetables",
+      "beef",
+      "water"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“rau củ” là “vegetables”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "thịt bò",
+      "nước cam",
+      "cơm, gạo"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“beef” nghĩa là “thịt bò”.",
+     "noi": "beef"
+    },
+    {
+     "cauHoi": "“thịt bò” trong tiếng Anh là gì?",
+     "luaChon": [
+      "beef",
+      "orange juice",
+      "rice"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“thịt bò” là “beef”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "nước cam",
+      "nước lọc",
+      "mì, phở sợi"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“orange juice” nghĩa là “nước cam”.",
+     "noi": "orange juice"
+    },
+    {
+     "cauHoi": "“nước cam” trong tiếng Anh là gì?",
+     "luaChon": [
+      "orange juice",
+      "water",
+      "noodles"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“nước cam” là “orange juice”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "nước lọc",
+      "cơm, gạo",
+      "rau củ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“water” nghĩa là “nước lọc”.",
+     "noi": "water"
+    },
+    {
+     "cauHoi": "“nước lọc” trong tiếng Anh là gì?",
+     "luaChon": [
+      "water",
+      "rice",
+      "vegetables"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“nước lọc” là “water”."
+    }
+   ]
+  },
+  {
+   "id": "ta5-jobs",
+   "ten": "Từ vựng: ước mơ nghề nghiệp",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "phi công",
+      "nhà văn",
+      "kĩ sư"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“pilot” nghĩa là “phi công”.",
+     "noi": "pilot"
+    },
+    {
+     "cauHoi": "“phi công” trong tiếng Anh là gì?",
+     "luaChon": [
+      "pilot",
+      "writer",
+      "engineer"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“phi công” là “pilot”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "nhà văn",
+      "kiến trúc sư",
+      "họa sĩ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“writer” nghĩa là “nhà văn”.",
+     "noi": "writer"
+    },
+    {
+     "cauHoi": "“nhà văn” trong tiếng Anh là gì?",
+     "luaChon": [
+      "writer",
+      "architect",
+      "artist"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“nhà văn” là “writer”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "kiến trúc sư",
+      "kĩ sư",
+      "lính cứu hỏa"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“architect” nghĩa là “kiến trúc sư”.",
+     "noi": "architect"
+    },
+    {
+     "cauHoi": "“kiến trúc sư” trong tiếng Anh là gì?",
+     "luaChon": [
+      "architect",
+      "engineer",
+      "firefighter"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“kiến trúc sư” là “architect”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "kĩ sư",
+      "họa sĩ",
+      "phi công"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“engineer” nghĩa là “kĩ sư”.",
+     "noi": "engineer"
+    },
+    {
+     "cauHoi": "“kĩ sư” trong tiếng Anh là gì?",
+     "luaChon": [
+      "engineer",
+      "artist",
+      "pilot"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“kĩ sư” là “engineer”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "họa sĩ",
+      "lính cứu hỏa",
+      "nhà văn"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“artist” nghĩa là “họa sĩ”.",
+     "noi": "artist"
+    },
+    {
+     "cauHoi": "“họa sĩ” trong tiếng Anh là gì?",
+     "luaChon": [
+      "artist",
+      "firefighter",
+      "writer"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“họa sĩ” là “artist”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "lính cứu hỏa",
+      "phi công",
+      "kiến trúc sư"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“firefighter” nghĩa là “lính cứu hỏa”.",
+     "noi": "firefighter"
+    },
+    {
+     "cauHoi": "“lính cứu hỏa” trong tiếng Anh là gì?",
+     "luaChon": [
+      "firefighter",
+      "pilot",
+      "architect"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“lính cứu hỏa” là “firefighter”."
+    }
+   ]
+  },
+  {
+   "id": "ta5-mauCau",
+   "ten": "Hỏi đáp",
+   "yeuCauCanDat": "Hỏi đáp về nơi ở, ước mơ, sức khỏe, dự định, quá khứ.",
+   "goiYPhuHuynh": "Cho con hỏi lại bố mẹ cùng mẫu câu.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "What would you like to be in the future?",
+     "luaChon": [
+      "I’d like to be a pilot.",
+      "I’m ten years old.",
+      "I like Maths."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Hỏi ước mơ nghề nghiệp."
+    },
+    {
+     "cauHoi": "What’s the matter with you?",
+     "luaChon": [
+      "I have a headache.",
+      "I have a new bike.",
+      "I’m from Vietnam."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“What’s the matter?” là hỏi bị sao."
+    },
+    {
+     "cauHoi": "You should … .",
+     "luaChon": [
+      "see a dentist",
+      "seeing a dentist",
+      "saw a dentist"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Sau “should” dùng động từ nguyên mẫu."
+    },
+    {
+     "cauHoi": "Where will you go this summer?",
+     "luaChon": [
+      "I’ll go to the beach.",
+      "I went to the beach.",
+      "I go there yesterday."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Hỏi tương lai thì đáp bằng “will”."
+    },
+    {
+     "cauHoi": "Where were you last weekend?",
+     "luaChon": [
+      "I was in my hometown.",
+      "I will be at home.",
+      "I am at school."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Hỏi quá khứ dùng “was, were”."
+    },
+    {
+     "cauHoi": "How often do you play sports?",
+     "luaChon": [
+      "Twice a week.",
+      "In the yard.",
+      "With my friends."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“How often” là hỏi tần suất."
+    },
+    {
+     "cauHoi": "Why do you like Science?",
+     "luaChon": [
+      "Because it’s interesting.",
+      "Yes, I do.",
+      "On Friday."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Why” thì đáp bằng “Because”."
+    },
+    {
+     "cauHoi": "What’s your address?",
+     "luaChon": [
+      "It’s 25 Tran Phu Street.",
+      "It’s quiet.",
+      "I’m at home."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Hỏi địa chỉ."
+    }
+   ]
+  },
+  {
+   "id": "ta5-dienTu",
+   "ten": "Điền từ vào câu",
+   "yeuCauCanDat": "Dùng đúng thì và giới từ, so sánh hơn trong câu quen thuộc.",
+   "goiYPhuHuynh": "Cho con gạch chân từ chỉ thời gian trước khi chọn.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "We … to Da Nang last summer.",
+     "luaChon": [
+      "went",
+      "go",
+      "will go"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Last summer” dùng quá khứ."
+    },
+    {
+     "cauHoi": "I … visit my grandparents tomorrow.",
+     "luaChon": [
+      "will",
+      "was",
+      "did"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Tomorrow” dùng “will”."
+    },
+    {
+     "cauHoi": "An elephant is … than a dog.",
+     "luaChon": [
+      "bigger",
+      "big",
+      "biggest"
+     ],
+     "dapAn": 0,
+     "giaiThich": "So sánh hơn: tính từ + -er + than."
+    },
+    {
+     "cauHoi": "My house is … the bookshop and the school.",
+     "luaChon": [
+      "between",
+      "under",
+      "into"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Between … and …” là ở giữa."
+    },
+    {
+     "cauHoi": "She usually … in the morning.",
+     "luaChon": [
+      "jogs",
+      "jog",
+      "jogging"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Usually” dùng hiện tại đơn, “she” thêm s."
+    },
+    {
+     "cauHoi": "You shouldn’t eat too many … .",
+     "luaChon": [
+      "sweets",
+      "sweet",
+      "a sweet"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Sau “many” dùng danh từ số nhiều."
+    },
+    {
+     "cauHoi": "They were … the zoo yesterday.",
+     "luaChon": [
+      "at",
+      "on",
+      "of"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“At the zoo” là ở sở thú."
+    },
+    {
+     "cauHoi": "I’m good … drawing.",
+     "luaChon": [
+      "at",
+      "in",
+      "on"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Good at” là giỏi về."
+    }
+   ]
+  },
+  {
+   "id": "ta5-docHieu",
+   "ten": "Đọc hiểu",
+   "yeuCauCanDat": "Hiểu đoạn văn ngắn 60–80 từ về chủ đề quen thuộc.",
+   "goiYPhuHuynh": "Cho con tìm câu chứa đáp án và đọc to.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Where did Minh go last summer?",
+     "luaChon": [
+      "To Ha Long Bay",
+      "To Da Lat",
+      "To Hue"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu đầu.",
+     "bai": "Last summer, Minh went to Ha Long Bay with his family. They stayed there for three days. On the first day, they took a boat trip and saw many islands. Minh swam in the sea on the second day. He also ate seafood. He thought it was a wonderful holiday."
+    },
+    {
+     "cauHoi": "How long did they stay?",
+     "luaChon": [
+      "Three days",
+      "Two days",
+      "A week"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu thứ hai.",
+     "bai": "Last summer, Minh went to Ha Long Bay with his family. They stayed there for three days. On the first day, they took a boat trip and saw many islands. Minh swam in the sea on the second day. He also ate seafood. He thought it was a wonderful holiday."
+    },
+    {
+     "cauHoi": "What did Minh do on the second day?",
+     "luaChon": [
+      "He swam in the sea",
+      "He took a boat trip",
+      "He climbed a mountain"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Minh swam in the sea on the second day.”",
+     "bai": "Last summer, Minh went to Ha Long Bay with his family. They stayed there for three days. On the first day, they took a boat trip and saw many islands. Minh swam in the sea on the second day. He also ate seafood. He thought it was a wonderful holiday."
+    },
+    {
+     "cauHoi": "How old is Hoa?",
+     "luaChon": [
+      "Eleven",
+      "Ten",
+      "Twelve"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu thứ hai.",
+     "bai": "My best friend is Hoa. She is eleven years old and she lives near my house. Her favourite subject is Science because she likes doing experiments. In the future, she would like to be a doctor. She often reads books about the human body in the school library."
+    },
+    {
+     "cauHoi": "Why does Hoa like Science?",
+     "luaChon": [
+      "Because she likes doing experiments",
+      "Because she likes singing",
+      "Because it is easy"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu thứ ba.",
+     "bai": "My best friend is Hoa. She is eleven years old and she lives near my house. Her favourite subject is Science because she likes doing experiments. In the future, she would like to be a doctor. She often reads books about the human body in the school library."
+    },
+    {
+     "cauHoi": "What would Hoa like to be?",
+     "luaChon": [
+      "A doctor",
+      "A teacher",
+      "A writer"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu thứ tư.",
+     "bai": "My best friend is Hoa. She is eleven years old and she lives near my house. Her favourite subject is Science because she likes doing experiments. In the future, she would like to be a doctor. She often reads books about the human body in the school library."
+    }
+   ]
+  }
+ ]
+}

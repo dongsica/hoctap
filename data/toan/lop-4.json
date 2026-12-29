@@ -1,0 +1,236 @@
+{
+ "mon": "toan",
+ "lop": 4,
+ "dang": [
+  {
+   "id": "t4-giaTriChuSo",
+   "ten": "Hàng và lớp",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "giaTriChuSo",
+   "yeuCauCanDat": "Nhận biết cấu tạo thập phân, giá trị theo hàng của số đến lớp triệu.",
+   "goiYPhuHuynh": "Đọc số dân, giá nhà trên báo.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-chanLe",
+   "ten": "Số chẵn, số lẻ",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "chanLe",
+   "yeuCauCanDat": "Nhận biết được số chẵn, số lẻ.",
+   "goiYPhuHuynh": "Đố nhau bằng số nhà, biển số.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-lamTronLon",
+   "ten": "Làm tròn số lớn",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "lamTronLon",
+   "yeuCauCanDat": "Làm tròn số đến hàng nghìn, chục nghìn, trăm nghìn.",
+   "goiYPhuHuynh": "Ước lượng giá một món đồ lớn.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-congTruNhieuChuSo",
+   "ten": "Cộng, trừ số nhiều chữ số",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "congTruNhieuChuSo",
+   "yeuCauCanDat": "Thực hiện phép cộng, trừ các số có nhiều chữ số.",
+   "goiYPhuHuynh": "Nhắc con nhớ và mượn đúng hàng.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-trungBinhCong",
+   "ten": "Trung bình cộng",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "trungBinhCong",
+   "yeuCauCanDat": "Tìm số trung bình cộng.",
+   "goiYPhuHuynh": "Tính số trang đọc trung bình mỗi ngày.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-nhanHaiChuSo",
+   "ten": "Nhân với số hai chữ số",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "nhanHaiChuSo",
+   "yeuCauCanDat": "Nhân với số có không quá hai chữ số.",
+   "goiYPhuHuynh": "Cho con làm nháp từng tích riêng.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-chiaHaiChuSo",
+   "ten": "Chia cho số hai chữ số",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "chiaHaiChuSo",
+   "yeuCauCanDat": "Chia cho số có không quá hai chữ số.",
+   "goiYPhuHuynh": "Gợi ý con ước lượng thương.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-bieuThucChu",
+   "ten": "Biểu thức chứa chữ",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "bieuThucChu",
+   "yeuCauCanDat": "Tính giá trị biểu thức chứa chữ.",
+   "goiYPhuHuynh": "Đổi số khác cho a, b và tính lại.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-tinhThuanTien",
+   "ten": "Tính thuận tiện",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "tinhThuanTien",
+   "yeuCauCanDat": "Vận dụng tính chất phép tính để tính thuận tiện.",
+   "goiYPhuHuynh": "Hỏi con nên nhân cặp nào trước.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-tongHieu",
+   "ten": "Tổng và hiệu",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "tongHieu",
+   "yeuCauCanDat": "Giải bài toán tìm hai số khi biết tổng và hiệu.",
+   "goiYPhuHuynh": "Vẽ sơ đồ đoạn thẳng cùng con.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-rutVeDonVi",
+   "ten": "Rút về đơn vị",
+   "mach": "Số và phép tính",
+   "hocKi": 1,
+   "hamSinh": "rutVeDonVi",
+   "yeuCauCanDat": "Giải bài toán liên quan đến rút về đơn vị.",
+   "goiYPhuHuynh": "Tính giá một gói khi mua cả lốc.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-goc",
+   "ten": "Góc nhọn, tù, bẹt",
+   "mach": "Hình học và đo lường",
+   "hocKi": 1,
+   "hamSinh": "goc",
+   "yeuCauCanDat": "Nhận biết góc nhọn, góc tù, góc bẹt; làm quen đo góc.",
+   "goiYPhuHuynh": "Mở quạt, mở kéo thành các góc khác nhau.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-vuongGocSongSong",
+   "ten": "Vuông góc, song song",
+   "mach": "Hình học và đo lường",
+   "hocKi": 1,
+   "hamSinh": "vuongGocSongSong",
+   "yeuCauCanDat": "Nhận biết hai đường thẳng vuông góc, song song.",
+   "goiYPhuHuynh": "Tìm cạnh song song trên cửa, bàn.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-doiKhoiLuong",
+   "ten": "Yến, tạ, tấn",
+   "mach": "Hình học và đo lường",
+   "hocKi": 1,
+   "hamSinh": "doiKhoiLuong",
+   "yeuCauCanDat": "Nhận biết yến, tạ, tấn và quan hệ với ki-lô-gam.",
+   "goiYPhuHuynh": "Đoán cân nặng đồ vật lớn.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-doiDienTich",
+   "ten": "Đơn vị diện tích",
+   "mach": "Hình học và đo lường",
+   "hocKi": 1,
+   "hamSinh": "doiDienTich",
+   "yeuCauCanDat": "Nhận biết mm², dm², m² và chuyển đổi.",
+   "goiYPhuHuynh": "Cắt một hình vuông 1 dm² để hình dung.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-theKi",
+   "ten": "Năm và thế kỉ",
+   "mach": "Hình học và đo lường",
+   "hocKi": 1,
+   "hamSinh": "theKi",
+   "yeuCauCanDat": "Xác định năm thuộc thế kỉ nào.",
+   "goiYPhuHuynh": "Hỏi năm sinh ông bà thuộc thế kỉ nào.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-bieuDoCot",
+   "ten": "Biểu đồ cột",
+   "mach": "Thống kê và xác suất",
+   "hocKi": 1,
+   "hamSinh": "bieuDoCot",
+   "yeuCauCanDat": "Đọc biểu đồ cột và tính trung bình.",
+   "goiYPhuHuynh": "Vẽ biểu đồ nhiệt độ trong tuần.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-rutGon",
+   "ten": "Rút gọn phân số",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "rutGon",
+   "yeuCauCanDat": "Rút gọn được phân số.",
+   "goiYPhuHuynh": "Gấp giấy để thấy 2/4 bằng 1/2.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-soSanhPhanSo",
+   "ten": "So sánh phân số",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "soSanhPhanSo",
+   "yeuCauCanDat": "So sánh được các phân số.",
+   "goiYPhuHuynh": "So phần bánh mỗi người được.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-congTruPhanSo",
+   "ten": "Cộng, trừ phân số",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "congTruPhanSo",
+   "yeuCauCanDat": "Cộng, trừ được phân số.",
+   "goiYPhuHuynh": "Nhắc con quy đồng trước.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-nhanChiaPhanSo",
+   "ten": "Nhân, chia phân số",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "nhanChiaPhanSo",
+   "yeuCauCanDat": "Nhân, chia được phân số.",
+   "goiYPhuHuynh": "Hỏi con quy tắc trước khi làm.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-phanSoCuaSo",
+   "ten": "Phân số của một số",
+   "mach": "Số và phép tính",
+   "hocKi": 2,
+   "hamSinh": "phanSoCuaSo",
+   "yeuCauCanDat": "Tìm phân số của một số.",
+   "goiYPhuHuynh": "Tính 2/3 số kẹo trong hộp.",
+   "trangThai": "chua_kiem_tra"
+  },
+  {
+   "id": "t4-binhHanhThoi",
+   "ten": "Hình bình hành, hình thoi",
+   "mach": "Hình học và đo lường",
+   "hocKi": 2,
+   "hamSinh": "binhHanhThoi",
+   "yeuCauCanDat": "Nhận biết được hình bình hành, hình thoi.",
+   "goiYPhuHuynh": "Ghép que tính thành hình rồi đẩy nghiêng.",
+   "trangThai": "chua_kiem_tra"
+  }
+ ]
+}

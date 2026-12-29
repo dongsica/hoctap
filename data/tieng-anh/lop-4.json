@@ -1,0 +1,934 @@
+{
+ "mon": "tiengAnh",
+ "lop": 4,
+ "dang": [
+  {
+   "id": "ta4-daily",
+   "ten": "Từ vựng: hoạt động hằng ngày",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "thức dậy",
+      "ăn sáng",
+      "làm bài tập"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“get up” nghĩa là “thức dậy”.",
+     "noi": "get up"
+    },
+    {
+     "cauHoi": "“thức dậy” trong tiếng Anh là gì?",
+     "luaChon": [
+      "get up",
+      "have breakfast",
+      "do homework"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“thức dậy” là “get up”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "ăn sáng",
+      "đi học",
+      "xem ti vi"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“have breakfast” nghĩa là “ăn sáng”.",
+     "noi": "have breakfast"
+    },
+    {
+     "cauHoi": "“ăn sáng” trong tiếng Anh là gì?",
+     "luaChon": [
+      "have breakfast",
+      "go to school",
+      "watch TV"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“ăn sáng” là “have breakfast”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "đi học",
+      "làm bài tập",
+      "đi ngủ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“go to school” nghĩa là “đi học”.",
+     "noi": "go to school"
+    },
+    {
+     "cauHoi": "“đi học” trong tiếng Anh là gì?",
+     "luaChon": [
+      "go to school",
+      "do homework",
+      "go to bed"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“đi học” là “go to school”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "làm bài tập",
+      "xem ti vi",
+      "thức dậy"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“do homework” nghĩa là “làm bài tập”.",
+     "noi": "do homework"
+    },
+    {
+     "cauHoi": "“làm bài tập” trong tiếng Anh là gì?",
+     "luaChon": [
+      "do homework",
+      "watch TV",
+      "get up"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“làm bài tập” là “do homework”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "xem ti vi",
+      "đi ngủ",
+      "ăn sáng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“watch TV” nghĩa là “xem ti vi”.",
+     "noi": "watch TV"
+    },
+    {
+     "cauHoi": "“xem ti vi” trong tiếng Anh là gì?",
+     "luaChon": [
+      "watch TV",
+      "go to bed",
+      "have breakfast"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“xem ti vi” là “watch TV”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "đi ngủ",
+      "thức dậy",
+      "đi học"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“go to bed” nghĩa là “đi ngủ”.",
+     "noi": "go to bed"
+    },
+    {
+     "cauHoi": "“đi ngủ” trong tiếng Anh là gì?",
+     "luaChon": [
+      "go to bed",
+      "get up",
+      "go to school"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“đi ngủ” là “go to bed”."
+    }
+   ]
+  },
+  {
+   "id": "ta4-jobs",
+   "ten": "Từ vựng: nghề nghiệp",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "bác sĩ",
+      "y tá",
+      "nông dân"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“doctor” nghĩa là “bác sĩ”.",
+     "noi": "doctor"
+    },
+    {
+     "cauHoi": "“bác sĩ” trong tiếng Anh là gì?",
+     "luaChon": [
+      "doctor",
+      "nurse",
+      "farmer"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bác sĩ” là “doctor”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "y tá",
+      "giáo viên",
+      "tài xế"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“nurse” nghĩa là “y tá”.",
+     "noi": "nurse"
+    },
+    {
+     "cauHoi": "“y tá” trong tiếng Anh là gì?",
+     "luaChon": [
+      "nurse",
+      "teacher",
+      "driver"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“y tá” là “nurse”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "giáo viên",
+      "nông dân",
+      "công nhân"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“teacher” nghĩa là “giáo viên”.",
+     "noi": "teacher"
+    },
+    {
+     "cauHoi": "“giáo viên” trong tiếng Anh là gì?",
+     "luaChon": [
+      "teacher",
+      "farmer",
+      "worker"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“giáo viên” là “teacher”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "nông dân",
+      "tài xế",
+      "bác sĩ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“farmer” nghĩa là “nông dân”.",
+     "noi": "farmer"
+    },
+    {
+     "cauHoi": "“nông dân” trong tiếng Anh là gì?",
+     "luaChon": [
+      "farmer",
+      "driver",
+      "doctor"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“nông dân” là “farmer”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "tài xế",
+      "công nhân",
+      "y tá"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“driver” nghĩa là “tài xế”.",
+     "noi": "driver"
+    },
+    {
+     "cauHoi": "“tài xế” trong tiếng Anh là gì?",
+     "luaChon": [
+      "driver",
+      "worker",
+      "nurse"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“tài xế” là “driver”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "công nhân",
+      "bác sĩ",
+      "giáo viên"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“worker” nghĩa là “công nhân”.",
+     "noi": "worker"
+    },
+    {
+     "cauHoi": "“công nhân” trong tiếng Anh là gì?",
+     "luaChon": [
+      "worker",
+      "doctor",
+      "teacher"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“công nhân” là “worker”."
+    }
+   ]
+  },
+  {
+   "id": "ta4-weather",
+   "ten": "Từ vựng: thời tiết",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "trời nắng",
+      "trời mưa",
+      "nhiều gió"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“sunny” nghĩa là “trời nắng”.",
+     "noi": "sunny"
+    },
+    {
+     "cauHoi": "“trời nắng” trong tiếng Anh là gì?",
+     "luaChon": [
+      "sunny",
+      "rainy",
+      "windy"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“trời nắng” là “sunny”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "trời mưa",
+      "nhiều mây",
+      "nóng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“rainy” nghĩa là “trời mưa”.",
+     "noi": "rainy"
+    },
+    {
+     "cauHoi": "“trời mưa” trong tiếng Anh là gì?",
+     "luaChon": [
+      "rainy",
+      "cloudy",
+      "hot"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“trời mưa” là “rainy”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "nhiều mây",
+      "nhiều gió",
+      "lạnh"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“cloudy” nghĩa là “nhiều mây”.",
+     "noi": "cloudy"
+    },
+    {
+     "cauHoi": "“nhiều mây” trong tiếng Anh là gì?",
+     "luaChon": [
+      "cloudy",
+      "windy",
+      "cold"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“nhiều mây” là “cloudy”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "nhiều gió",
+      "nóng",
+      "trời nắng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“windy” nghĩa là “nhiều gió”.",
+     "noi": "windy"
+    },
+    {
+     "cauHoi": "“nhiều gió” trong tiếng Anh là gì?",
+     "luaChon": [
+      "windy",
+      "hot",
+      "sunny"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“nhiều gió” là “windy”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "nóng",
+      "lạnh",
+      "trời mưa"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“hot” nghĩa là “nóng”.",
+     "noi": "hot"
+    },
+    {
+     "cauHoi": "“nóng” trong tiếng Anh là gì?",
+     "luaChon": [
+      "hot",
+      "cold",
+      "rainy"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“nóng” là “hot”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "lạnh",
+      "trời nắng",
+      "nhiều mây"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“cold” nghĩa là “lạnh”.",
+     "noi": "cold"
+    },
+    {
+     "cauHoi": "“lạnh” trong tiếng Anh là gì?",
+     "luaChon": [
+      "cold",
+      "sunny",
+      "cloudy"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“lạnh” là “cold”."
+    }
+   ]
+  },
+  {
+   "id": "ta4-looks",
+   "ten": "Từ vựng: ngoại hình",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "cao",
+      "thấp",
+      "trẻ"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“tall” nghĩa là “cao”.",
+     "noi": "tall"
+    },
+    {
+     "cauHoi": "“cao” trong tiếng Anh là gì?",
+     "luaChon": [
+      "tall",
+      "short",
+      "young"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“cao” là “tall”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "thấp",
+      "mảnh khảnh",
+      "già"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“short” nghĩa là “thấp”.",
+     "noi": "short"
+    },
+    {
+     "cauHoi": "“thấp” trong tiếng Anh là gì?",
+     "luaChon": [
+      "short",
+      "slim",
+      "old"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“thấp” là “short”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "mảnh khảnh",
+      "trẻ",
+      "khỏe mạnh"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“slim” nghĩa là “mảnh khảnh”.",
+     "noi": "slim"
+    },
+    {
+     "cauHoi": "“mảnh khảnh” trong tiếng Anh là gì?",
+     "luaChon": [
+      "slim",
+      "young",
+      "strong"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“mảnh khảnh” là “slim”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "trẻ",
+      "già",
+      "cao"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“young” nghĩa là “trẻ”.",
+     "noi": "young"
+    },
+    {
+     "cauHoi": "“trẻ” trong tiếng Anh là gì?",
+     "luaChon": [
+      "young",
+      "old",
+      "tall"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“trẻ” là “young”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "già",
+      "khỏe mạnh",
+      "thấp"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“old” nghĩa là “già”.",
+     "noi": "old"
+    },
+    {
+     "cauHoi": "“già” trong tiếng Anh là gì?",
+     "luaChon": [
+      "old",
+      "strong",
+      "short"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“già” là “old”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "khỏe mạnh",
+      "cao",
+      "mảnh khảnh"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“strong” nghĩa là “khỏe mạnh”.",
+     "noi": "strong"
+    },
+    {
+     "cauHoi": "“khỏe mạnh” trong tiếng Anh là gì?",
+     "luaChon": [
+      "strong",
+      "tall",
+      "slim"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“khỏe mạnh” là “strong”."
+    }
+   ]
+  },
+  {
+   "id": "ta4-places",
+   "ten": "Từ vựng: địa điểm và chỉ đường",
+   "yeuCauCanDat": "Nhận biết, hiểu và dùng từ vựng theo chủ đề.",
+   "goiYPhuHuynh": "Đọc to từng từ cùng con, rồi đố ngược lại.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "thư viện",
+      "hiệu sách",
+      "công viên"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“library” nghĩa là “thư viện”.",
+     "noi": "library"
+    },
+    {
+     "cauHoi": "“thư viện” trong tiếng Anh là gì?",
+     "luaChon": [
+      "library",
+      "bookshop",
+      "park"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“thư viện” là “library”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "hiệu sách",
+      "bệnh viện",
+      "rẽ trái"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bookshop” nghĩa là “hiệu sách”.",
+     "noi": "bookshop"
+    },
+    {
+     "cauHoi": "“hiệu sách” trong tiếng Anh là gì?",
+     "luaChon": [
+      "bookshop",
+      "hospital",
+      "turn left"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“hiệu sách” là “bookshop”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "bệnh viện",
+      "công viên",
+      "rẽ phải"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“hospital” nghĩa là “bệnh viện”.",
+     "noi": "hospital"
+    },
+    {
+     "cauHoi": "“bệnh viện” trong tiếng Anh là gì?",
+     "luaChon": [
+      "hospital",
+      "park",
+      "turn right"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“bệnh viện” là “hospital”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "công viên",
+      "rẽ trái",
+      "thư viện"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“park” nghĩa là “công viên”.",
+     "noi": "park"
+    },
+    {
+     "cauHoi": "“công viên” trong tiếng Anh là gì?",
+     "luaChon": [
+      "park",
+      "turn left",
+      "library"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“công viên” là “park”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "rẽ trái",
+      "rẽ phải",
+      "hiệu sách"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“turn left” nghĩa là “rẽ trái”.",
+     "noi": "turn left"
+    },
+    {
+     "cauHoi": "“rẽ trái” trong tiếng Anh là gì?",
+     "luaChon": [
+      "turn left",
+      "turn right",
+      "bookshop"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“rẽ trái” là “turn left”."
+    },
+    {
+     "cauHoi": "Nghe và chọn nghĩa đúng.",
+     "luaChon": [
+      "rẽ phải",
+      "thư viện",
+      "bệnh viện"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“turn right” nghĩa là “rẽ phải”.",
+     "noi": "turn right"
+    },
+    {
+     "cauHoi": "“rẽ phải” trong tiếng Anh là gì?",
+     "luaChon": [
+      "turn right",
+      "library",
+      "hospital"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“rẽ phải” là “turn right”."
+    }
+   ]
+  },
+  {
+   "id": "ta4-mauCau",
+   "ten": "Hỏi đáp",
+   "yeuCauCanDat": "Hỏi đáp về hoạt động, khả năng, nghề nghiệp, thời tiết, chỉ đường.",
+   "goiYPhuHuynh": "Mỗi tối hỏi con một câu bằng tiếng Anh.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "What time do you get up?",
+     "luaChon": [
+      "I get up at six o’clock.",
+      "I get up in the park.",
+      "I’m a pupil."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“What time” là hỏi giờ."
+    },
+    {
+     "cauHoi": "What’s the weather like today?",
+     "luaChon": [
+      "It’s rainy.",
+      "It’s Tuesday.",
+      "I like it."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Hỏi thời tiết dùng “What’s the weather like?”."
+    },
+    {
+     "cauHoi": "What does your mother do?",
+     "luaChon": [
+      "She’s a nurse.",
+      "She’s tall.",
+      "She’s cooking."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu này hỏi nghề nghiệp."
+    },
+    {
+     "cauHoi": "Can you play the piano?",
+     "luaChon": [
+      "No, I can’t.",
+      "No, I don’t.",
+      "No, I’m not."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Hỏi bằng “Can” thì đáp bằng “can”."
+    },
+    {
+     "cauHoi": "What does he look like?",
+     "luaChon": [
+      "He’s tall and slim.",
+      "He likes music.",
+      "He’s a driver."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Look like” là hỏi ngoại hình."
+    },
+    {
+     "cauHoi": "Where’s the bookshop?",
+     "luaChon": [
+      "Turn left and go straight.",
+      "It’s five thousand dong.",
+      "Yes, there is."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Hỏi đường thì chỉ đường."
+    },
+    {
+     "cauHoi": "What did you do yesterday?",
+     "luaChon": [
+      "I visited my grandparents.",
+      "I will visit them.",
+      "I visit them tomorrow."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Yesterday” nên dùng quá khứ."
+    },
+    {
+     "cauHoi": "Would you like some milk?",
+     "luaChon": [
+      "Yes, please.",
+      "Yes, I am.",
+      "Yes, he does."
+     ],
+     "dapAn": 0,
+     "giaiThich": "Được mời thì đáp “Yes, please.”."
+    }
+   ]
+  },
+  {
+   "id": "ta4-dienTu",
+   "ten": "Điền từ vào câu",
+   "yeuCauCanDat": "Dùng đúng thì hiện tại đơn, quá khứ đơn với mẫu câu quen thuộc.",
+   "goiYPhuHuynh": "Cho con giải thích vì sao chọn từ đó.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "She … to school by bike every day.",
+     "luaChon": [
+      "goes",
+      "go",
+      "going"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Với “she” ở hiện tại đơn, thêm -es."
+    },
+    {
+     "cauHoi": "They … football yesterday.",
+     "luaChon": [
+      "played",
+      "play",
+      "plays"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Yesterday” dùng quá khứ."
+    },
+    {
+     "cauHoi": "I can … very fast.",
+     "luaChon": [
+      "run",
+      "runs",
+      "running"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Sau “can” dùng động từ nguyên mẫu."
+    },
+    {
+     "cauHoi": "My brother … like fish.",
+     "luaChon": [
+      "doesn’t",
+      "don’t",
+      "isn’t"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Với “my brother” dùng “doesn’t”."
+    },
+    {
+     "cauHoi": "We have English … Monday.",
+     "luaChon": [
+      "on",
+      "in",
+      "at"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trước thứ trong tuần dùng “on”."
+    },
+    {
+     "cauHoi": "I get up … six o’clock.",
+     "luaChon": [
+      "at",
+      "on",
+      "in"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trước giờ dùng “at”."
+    },
+    {
+     "cauHoi": "There … some books on the desk.",
+     "luaChon": [
+      "are",
+      "is",
+      "am"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Nhiều vật dùng “there are”."
+    },
+    {
+     "cauHoi": "Look! He … a picture.",
+     "luaChon": [
+      "is drawing",
+      "draws",
+      "drew"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Look!” cho thấy việc đang diễn ra."
+    }
+   ]
+  },
+  {
+   "id": "ta4-docHieu",
+   "ten": "Đọc hiểu",
+   "yeuCauCanDat": "Hiểu đoạn văn ngắn về chủ đề quen thuộc.",
+   "goiYPhuHuynh": "Cho con đọc to rồi nói lại bằng tiếng Việt.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "How old is Linh?",
+     "luaChon": [
+      "Nine",
+      "Six",
+      "Ten"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu thứ hai: “I am nine years old.”",
+     "bai": "My name is Linh. I am nine years old. I get up at six o’clock. I go to school by bike with my brother. After school, I do my homework and help my mum in the kitchen."
+    },
+    {
+     "cauHoi": "How does Linh go to school?",
+     "luaChon": [
+      "By bike",
+      "By bus",
+      "On foot"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu: “I go to school by bike”.",
+     "bai": "My name is Linh. I am nine years old. I get up at six o’clock. I go to school by bike with my brother. After school, I do my homework and help my mum in the kitchen."
+    },
+    {
+     "cauHoi": "Who does Linh help in the kitchen?",
+     "luaChon": [
+      "Her mum",
+      "Her brother",
+      "Her teacher"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu cuối: “help my mum in the kitchen”.",
+     "bai": "My name is Linh. I am nine years old. I get up at six o’clock. I go to school by bike with my brother. After school, I do my homework and help my mum in the kitchen."
+    },
+    {
+     "cauHoi": "What is the weather like?",
+     "luaChon": [
+      "Sunny and warm",
+      "Rainy and cold",
+      "Cloudy"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu thứ hai.",
+     "bai": "It is Sunday today. The weather is sunny and warm. Nam and his father are in the park. Nam is flying a kite. His father is reading a newspaper under a big tree."
+    },
+    {
+     "cauHoi": "What is Nam doing?",
+     "luaChon": [
+      "Flying a kite",
+      "Reading a book",
+      "Swimming"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Nam is flying a kite.”",
+     "bai": "It is Sunday today. The weather is sunny and warm. Nam and his father are in the park. Nam is flying a kite. His father is reading a newspaper under a big tree."
+    },
+    {
+     "cauHoi": "Where is Nam’s father reading?",
+     "luaChon": [
+      "Under a big tree",
+      "In the house",
+      "At the library"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Câu cuối.",
+     "bai": "It is Sunday today. The weather is sunny and warm. Nam and his father are in the park. Nam is flying a kite. His father is reading a newspaper under a big tree."
+    }
+   ]
+  }
+ ]
+}
