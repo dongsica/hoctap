@@ -1,9 +1,10 @@
 // Góc tập đọc: nghe đọc mẫu, đọc cùng bố mẹ, hỏi đọc hiểu, học thuộc lòng.
+import { bao } from './bao.js';
 import { BAI_DOC, baiCuaLop } from '../doc/bai.js';
 import { esc } from './dom.js';
 import { hinh } from './hinh.js';
 import { ICON } from './icons.js';
-import { coGiongViet, docTiengViet, chuong } from '../sound.js';
+import { coGiongViet, docTiengViet } from '../sound.js';
 import { ngay, congNgay } from '../srs.js';
 import { thanhMuc, ganMuc, dauTrang, tronMang } from '../tro/chung.js';
 import { mucCua, TEN_MUC } from '../muc.js';
@@ -129,6 +130,6 @@ function veBai(app, bai) {
     const h = hoi[Number(b.dataset.hoi)], dung = b.dataset.chon === h.dung;
     b.classList.add(dung ? 'dung' : 'sai');
     if (dung) b.parentNode.querySelectorAll('button').forEach(x => (x.disabled = true));
-    if (!tienDo.tatTieng) chuong(dung);
+    bao(app, dung);
   }));
 }

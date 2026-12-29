@@ -1,9 +1,10 @@
 // Bé nhận biết: xem ảnh thật, nghe tên, chơi đố tìm. Không cần biết chữ.
+import { bao } from '../ui/bao.js';
 import { dauTrang, tronMang, themMuc, thuongSao } from './chung.js';
 import { mucCua } from '../muc.js';
 import { esc } from '../ui/dom.js';
 import { ICON } from '../ui/icons.js';
-import { coGiongViet, docTiengViet, docTiengAnh, chuong } from '../sound.js';
+import { coGiongViet, docTiengViet, docTiengAnh } from '../sound.js';
 
 const SO_CAU = 8;
 const anh = m => `assets/nhan-biet/${m.id}.jpg`;
@@ -103,7 +104,7 @@ function choi(app, ds) {
     let sai = false;
     goc.querySelectorAll('[data-id]').forEach(b => (b.onclick = () => {
       const dung = b.dataset.id === m.id;
-      if (!app.tienDo.tatTieng) chuong(dung);
+      bao(app, dung);
       b.classList.add(dung ? 'dung' : 'sai');
       if (!dung) { sai = true; return; }
       goc.querySelectorAll('[data-id]').forEach(x => (x.disabled = true));

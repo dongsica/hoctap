@@ -37,6 +37,8 @@ export function trangBanDo(app) {
         <ol class="duong">${chang}</ol>
       </section>
     </div>`;
+  // Chặng 1 nằm dưới cùng nên phải cuộn tới; chờ sau khi app đưa trang về đầu.
+  requestAnimationFrame(() => goc.querySelector('.chang.nay')?.scrollIntoView({ block: 'center', behavior: 'smooth' }));
   tabs(goc.querySelector('#mon-bd'), dangXem, k => {
     dangXem = k;
     setTimeout(() => { if (location.hash === '#/ban-do') trangBanDo(app); }, 350);

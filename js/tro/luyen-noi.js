@@ -1,9 +1,10 @@
 // Luyện nói: nghe mẫu, ghi âm, nghe lại giọng mình rồi bố mẹ chấm.
 // Bản ghi chỉ nằm trong bộ nhớ của trang, không gửi đi đâu và không lưu lại.
+import { bao } from '../ui/bao.js';
 import { dauTrang, tronMang, tuVung, thuongSao } from './chung.js';
 import { esc } from '../ui/dom.js';
 import { ICON } from '../ui/icons.js';
-import { coGiongViet, docTiengViet, docTiengAnh, chuong } from '../sound.js';
+import { coGiongViet, docTiengViet, docTiengAnh } from '../sound.js';
 import { capNhatTieng } from '../ui/tap-doc.js';
 import { ngay } from '../srs.js';
 
@@ -89,7 +90,7 @@ export function trang(app, tieng) {
         if (!dung) app.tienDo.docSai = capNhatTieng(app.tienDo.docSai, t, false, ngay());
       }
       if (!dung) app.luu();
-      if (!app.tienDo.tatTieng) chuong(dung);
+      bao(app, dung, dung ? {} : { chu: 'Chưa đúng, mai con đọc lại nhé!' });
       i++; ve();
     }));
   }

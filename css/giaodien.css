@@ -220,3 +220,34 @@ body[data-lop="1"] .hoc .cauhoi { font-size: 30px; }
 @keyframes nay { 50% { transform: scale(1.06); } }
 @keyframes lac { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 @keyframes ln-dap { 50% { box-shadow: 0 0 0 10px rgba(217, 58, 85, .2); } }
+
+/* Dock dính đáy trên điện thoại */
+.dock { position: fixed; z-index: 20; left: 0; right: 0; bottom: 0; display: flex; padding: 4px 4px calc(4px + env(safe-area-inset-bottom)); background: var(--ux-surface); border-top: 1px solid var(--ux-line-2); }
+.dock a { flex: 1; display: grid; justify-items: center; gap: 2px; padding: 6px 0; border-radius: 14px; color: var(--ux-ink-3); font-size: 12px; font-weight: 700; text-decoration: none; }
+.dock svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.dock a[aria-current] { background: var(--ux-accent-soft); color: var(--ux-ink); }
+@media (min-width: 900px) { .dock { display: none; } }
+.cua-con { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 14px 0; }
+.cua-con a { display: grid; justify-items: center; gap: 6px; margin: 0; padding: 12px 4px; color: var(--ux-ink); text-decoration: none; }
+.cua-con .hinh, .cua-con .bieu-tuong { width: 40px; height: 40px; }
+.trang-mon h1 { display: flex; align-items: center; gap: 10px; } .trang-mon h1 .bieu-tuong { width: 40px; height: 40px; }
+.trang-mon .hoc-ngay { min-height: 64px; font-size: 21px; }
+
+/* Bảng kết quả của câu hỏi */
+#phanhoi.mo-bang { position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; max-width: 620px; max-height: 58vh; overflow: auto; margin: 0 auto; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); border-radius: 24px 24px 0 0; background: var(--ux-surface); border-top: 6px solid #119C72; box-shadow: 0 -12px 40px -16px rgba(0,0,0,.45); }
+#phanhoi.mo-bang.chua { border-top-color: #D93A55; }
+#phanhoi .phanhoi { background: none; }
+#phanhoi .phanhoi strong { color: #0b7a55; font-size: 24px; } #phanhoi .phanhoi.chua strong { color: #c22743; }
+.dap-an { font-size: 19px; }
+#phanhoi #tiep { position: sticky; bottom: 0; }
+@media (max-width: 899px) { .o-viet canvas { max-width: min(100%, 34vh); margin: 0 auto; } }
+
+/* Bảng nổi báo đúng sai trong trò chơi */
+#bao-kq { position: fixed; z-index: 70; left: 50%; top: 14px; width: max-content; max-width: calc(100vw - 24px); transform: translate(-50%, -12px); padding: 12px 22px; border-radius: 99px; color: #fff; font-size: 20px; font-weight: 800; text-align: center; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, transform .2s; }
+#bao-kq.hien { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+#bao-kq.dung { background: #0f8a65; } #bao-kq.sai { background: #c22743; }
+@media (max-width: 599px) {
+  .trang-mon .luoi-the { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .trang-mon .the-to { margin: 0; padding: 12px 8px; }
+  .trang-mon .the-to b { font-size: 16px; } .trang-mon .the-to small { font-size: 12px; }
+}

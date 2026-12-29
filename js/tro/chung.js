@@ -4,7 +4,11 @@ import { ICON } from '../ui/icons.js';
 import { TEN_MUC, mucCua } from '../muc.js';
 
 // Đầu trang: nút quay lại và tên trang.
-export const dauTrang = (ten, ve = '#/tro-choi') =>
+// Nút quay lại đưa về đúng trang môn vừa mở.
+let veMon = '#/';
+export const datVe = v => (veMon = v);
+export const monDangXem = () => veMon.split('/')[2] || '';
+export const dauTrang = (ten, ve = veMon) =>
   `<header class="tro-dau"><a class="nut nho" href="${ve}">${ICON.lui} Quay lại</a><h1>${esc(ten)}</h1></header>`;
 
 export function tronMang(ds, ngauNhien = Math.random) {

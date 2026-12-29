@@ -1,10 +1,11 @@
 // Trò Ghép cặp: lật hai thẻ để tìm cặp giống nhau.
+import { bao } from '../ui/bao.js';
 import { dauTrang, tronMang, tuVung, thuongSao, themMuc } from './chung.js';
 import { thongSo, mucCua } from '../muc.js';
 import { esc } from '../ui/dom.js';
 import { hinh } from '../ui/hinh.js';
 import { ICON } from '../ui/icons.js';
-import { docTiengAnh, chuong } from '../sound.js';
+import { docTiengAnh } from '../sound.js';
 
 const KIEU = [
   ['anhHinh', 'Từ + hình', 'Từ tiếng Anh và hình', 'Tìm cặp: từ tiếng Anh và hình của nó.'],
@@ -167,7 +168,7 @@ export function trang(app, chonKieu) {
     if (dsThe[a].cap === dsThe[b].cap) {
       dsThe[a].khop = dsThe[b].khop = true;
       dangMo = [];
-      if (!app.tienDo.tatTieng) chuong(true);
+      bao(app, true, { doc: '' });
       capNhatThe();
       if (dsThe.every(x => x.khop)) ketThuc();
       return;
@@ -175,7 +176,7 @@ export function trang(app, chonKieu) {
     dsThe[a].sai = dsThe[b].sai = true;
     khoa = true;
     capNhatThe();
-    if (!app.tienDo.tatTieng) chuong(false);
+    bao(app, false);
     const token = phien, haiThe = [a, b];
     hen = setTimeout(() => {
       if (!bang.isConnected || token !== phien) return;

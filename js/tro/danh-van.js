@@ -1,9 +1,10 @@
 // Đánh vần rồi chọn hình. Dễ: tiếng đơn giản; Vừa: tiếng có vần khó hơn; Khó: từ ghép.
+import { bao } from '../ui/bao.js';
 import { dauTrang, tronMang, themMuc, thuongSao } from './chung.js';
 import { mucCua } from '../muc.js';
 import { esc } from '../ui/dom.js';
 import { ICON } from '../ui/icons.js';
-import { coGiongViet, docTiengViet, chuong } from '../sound.js';
+import { coGiongViet, docTiengViet } from '../sound.js';
 
 const SO_CAU = 8;
 // "mã ảnh:chữ" theo từng cấp.
@@ -69,12 +70,11 @@ export function trang(app) {
     let sai = false;
     goc.querySelectorAll('[data-id]').forEach(b => (b.onclick = () => {
       const dung = b.dataset.id === m.id;
-      if (!app.tienDo.tatTieng) chuong(dung);
+      bao(app, dung, dung ? { doc: `Đúng rồi! ${m.chu}` } : {});
       b.classList.add(dung ? 'dung' : 'sai');
       if (!dung) { sai = true; return; }
       goc.querySelectorAll('[data-id]').forEach(x => (x.disabled = true));
       if (!sai) dungNgay++;
-      if (coGiongViet()) docTiengViet(m.chu);
       setTimeout(() => { if (goc.isConnected) { i++; ve(); } }, 1400);
     }));
   }

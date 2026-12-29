@@ -12,18 +12,19 @@ import { trangVuon } from './ui/vuon.js';
 import { trangTroChoi, TRO } from './ui/tro-choi.js';
 import { trangHoSo } from './ui/ho-so.js';
 import { trangKhoa } from './ui/khoa.js';
+import { trangMon } from './ui/mon.js';
 import { trangDoc } from './ui/tap-doc.js';
 import { dongHuongDan, thongBao } from './ui/lucian2.js';
 import { theoDoiHinh } from './ui/hinh.js';
 
 const goc = document.getElementById('app');
-const TRANG = { '': trangChu, 'ho-so': trangHoSo, doc: trangDoc, 'bat-dau': trangBatDau, hoc: trangHoc, 'nhan-dan': trangNhanDan, 'phu-huynh': trangPhuHuynh, nguon: trangNguon, 'ban-do': trangBanDo, vuon: trangVuon, 'tro-choi': trangTroChoi, tro: trangTro };
+const TRANG = { '': trangChu, 'ho-so': trangHoSo, doc: trangDoc, 'bat-dau': trangBatDau, mon: trangMon, hoc: trangHoc, 'nhan-dan': trangNhanDan, 'phu-huynh': trangPhuHuynh, nguon: trangNguon, 'ban-do': trangBanDo, vuon: trangVuon, 'tro-choi': trangTroChoi, tro: trangTro };
 
 // Mỗi trò chơi là một module riêng trong js/tro/, chỉ tải khi mở.
 async function trangTro(app, ten, kieu) {
   const hash = location.hash;
   // Trò của lớp khác thì không mở được, kể cả gõ thẳng địa chỉ.
-  if (!TRO.some(t => t.id === ten && (!t.lop || t.lop.includes(app.tienDo.lop)))) { location.hash = '#/tro-choi'; return; }
+  if (!TRO.some(t => t.id === ten && (!t.lop || t.lop.includes(app.tienDo.lop)))) { location.hash = '#/'; return; }
   app.goc.innerHTML = '';
   const m = await import(`./tro/${ten}.js`);
   if (location.hash === hash) m.trang(app, kieu);

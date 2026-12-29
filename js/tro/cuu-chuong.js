@@ -1,4 +1,5 @@
 // Công cụ Bảng cửu chương: xem bảng nhân, chia 2–9 và luyện 10 câu.
+import { bao } from '../ui/bao.js';
 import { dauTrang, tronMang, thuongSao, themMuc } from './chung.js';
 import { thongSo, mucCua } from '../muc.js';
 import { esc } from '../ui/dom.js';
@@ -164,6 +165,7 @@ export function trang(app) {
     } else if (d.dap !== undefined) {
       const chon = Number(d.dap), cau = st.dsCau[st.viTri];
       if (chon === cau.dapAn) {
+        bao(app, true);
         if (st.viTri + 1 >= st.dsCau.length) {
           st.xong = true;
           if (!daThuong) { daThuong = true; thuongSao(app, 2); }
@@ -172,6 +174,7 @@ export function trang(app) {
           st.viTri += 1; st.sai = []; ve('[data-dap]:not(:disabled)');
         }
       } else if (!st.sai.includes(chon)) {
+        bao(app, false);
         st.sai.push(chon); ve('[data-dap]:not(:disabled)');
       }
     } else if (d.lai !== undefined) {

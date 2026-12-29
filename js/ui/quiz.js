@@ -1,5 +1,6 @@
 // Thẻ đáp án: Lucian #015 · bàn phím số: #480 · màn chúc mừng: #093
 // Lucian UX/UI Prompt #015, #480, #093 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/
+import { bao, LOI } from './bao.js';
 import { esc } from './dom.js';
 import { mam, STICKER } from './mascot.js';
 import { ICON } from './icons.js';
@@ -8,7 +9,7 @@ import { veHinh } from '../figures.js';
 import { taoPhien, taoPhienDo, MON } from '../session.js';
 import { TEN_MUC, mucCua, mucTuDiem, hetLuot } from '../muc.js';
 import { capNhat, ngay } from '../srs.js';
-import { docTiengAnh, loiTiengAnh, chuong, coGiongViet, docTiengViet } from '../sound.js';
+import { docTiengAnh, loiTiengAnh, coGiongViet, docTiengViet } from '../sound.js';
 import { accordion, ganAccordion } from './lucian2.js';
 import { ganOViet } from '../viet-tay.js';
 
@@ -155,24 +156,30 @@ export function trangHoc(app, mon) {
     }
     if (dung) { soDung++; if (!doTrinhDo) tienDo.sao++; }
     app.luu();
-    if (!tienDo.tatTieng) chuong(dung);
+    const dapAn = c.kieu === 'chon' ? c.luaChon[c.dapAn] : c.dapAn;
+    bao(app, dung, { doc: dung ? LOI.dung : `Chưa đúng. Đáp án đúng là ${dapAn}. Lần sau con thử lại nhé!`, an: true });
     // Trả lời xong thì nghe được đáp án tiếng Anh.
     const { sau } = loiTiengAnh(c);
-    if (sau) { const doc = ganNghe(sau); if (!c.noi) setTimeout(() => { if (phien[i] === c) doc(); }, 500); }
+    if (sau) { const doc = ganNghe(sau); if (!c.noi) setTimeout(() => { if (phien[i] === c) doc(); }, 2200); }
     goc.querySelector('.cham').innerHTML = tienDoCham();
     goc.querySelector('.sao').textContent = `⭐ ${soDung}`;
 
-    const dapAn = c.kieu === 'chon' ? c.luaChon[c.dapAn] : c.dapAn;
     goc.querySelector('#phanhoi').innerHTML = `
-      <div class="the phanhoi ${dung ? '' : 'chua'}">
+      <div class="phanhoi ${dung ? '' : 'chua'}">
         ${mam(dung)}
-        <div><strong>${dung ? KHEN[i % KHEN.length] : `Gần được rồi! Đáp án là ${esc(dapAn)}${/[.!?]$/.test(dapAn) ? '' : '.'}`}</strong>
+        <div><strong>${dung ? `✔ ${KHEN[i % KHEN.length]}` : '✖ Chưa đúng rồi'}</strong>
+        ${dung ? '' : `<p class="dap-an">Đáp án đúng: <b>${esc(dapAn)}</b></p>`}
         <p>${esc(c.giaiThich)}</p>
         </div>
       </div>
       ${d?.goiYPhuHuynh ? accordion([{ hoi: 'Gợi ý cho bố mẹ', dap: esc(d.goiYPhuHuynh), mo: !dung }]) : ''}
       <button type="button" class="nut chinh rong" id="tiep">${i + 1 < phien.length ? `Câu tiếp ${ICON.tiep}` : 'Xong rồi 🎉'}</button>`;
     ganAccordion(goc.querySelector('#phanhoi'));
+    const bang = goc.querySelector('#phanhoi');
+    bang.className = dung ? 'mo-bang' : 'mo-bang chua';
+    bang.scrollTop = 0;
+    // Chừa chỗ để vẫn cuộn xem được đáp án phía sau bảng.
+    goc.querySelector('.hoc').style.paddingBottom = bang.offsetHeight + 'px';
     const tiep = goc.querySelector('#tiep');
     tiep.onclick = () => { i++; if (i < phien.length) { hoi(); window.scrollTo(0, 0); } else ketThuc(); };
     tiep.focus({ preventScroll: true });

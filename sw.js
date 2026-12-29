@@ -1,5 +1,5 @@
 // Ưu tiên mạng để luôn có bản mới; mất mạng thì dùng bản đã lưu.
-const KHO = 'on-bai-28';
+const KHO = 'on-bai-31';
 const TEP = [
   './',
   './index.html',
@@ -43,6 +43,7 @@ const TEP = [
   './js/tro/the-tu.js',
   './js/tro/xep-chu.js',
   './js/ui/ban-do.js',
+  './js/ui/bao.js',
   './js/ui/dom.js',
   './js/ui/hinh-ds.js',
   './js/ui/hinh.js',
@@ -53,6 +54,7 @@ const TEP = [
   './js/ui/lucian.js',
   './js/ui/lucian2.js',
   './js/ui/mascot.js',
+  './js/ui/mon.js',
   './js/ui/parent.js',
   './js/ui/quiz.js',
   './js/ui/shell.js',
@@ -111,6 +113,7 @@ const TEP = [
   './icons/e/1f3ae.svg',
   './icons/e/1f3af.svg',
   './icons/e/1f3c3.svg',
+  './icons/e/1f3c5.svg',
   './icons/e/1f3c6.svg',
   './icons/e/1f3ca.svg',
   './icons/e/1f3e0.svg',
@@ -228,6 +231,8 @@ const TEP = [
   './icons/e/270b.svg',
   './icons/e/270d.svg',
   './icons/e/270f.svg',
+  './icons/e/2714.svg',
+  './icons/e/2716.svg',
   './icons/e/2728.svg',
   './icons/e/2753.svg',
   './icons/e/2764.svg',

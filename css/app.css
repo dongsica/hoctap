@@ -62,7 +62,7 @@ a.u214-t.mon { min-height: 190px; color: #fff; background: linear-gradient(150de
 @media (max-width: 480px) { .tinh-nang.tinh-nang { grid-template-columns: minmax(0, 1fr); } }
 
 /* Buổi học */
-.dang-hoc .u417, .dang-hoc .u041 { display: none; }
+.dang-hoc .u417, .dang-hoc .dock { display: none; }
 .hoc { max-width: 720px; margin: 0 auto; }
 .hang { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .sao { font-weight: 850; font-size: 18px; padding: 6px 16px; border-radius: 99px; background: color-mix(in srgb, #FFB547 22%, var(--ux-surface)); }
@@ -106,7 +106,7 @@ input, textarea, select { display: block; width: 100%; min-height: 48px; margin-
   .chao .mam { width: 70px; }
 }
 @media (min-width: 760px) {
-  .u041 { display: none; }
+  .dock { display: none; }
   .chao .bome { display: none; }
 }
 @media (min-width: 760px) and (max-width: 999px) {

@@ -1,10 +1,11 @@
 // Trò Xếp chữ: xếp chữ cái thành từ tiếng Anh hoặc xếp tiếng thành câu tiếng Việt.
+import { bao, LOI } from '../ui/bao.js';
 import { dauTrang, tronMang, tuVung, thuongSao, themMuc } from './chung.js';
 import { thongSo, mucCua } from '../muc.js';
 import { esc } from '../ui/dom.js';
 import { hinh } from '../ui/hinh.js';
 import { ICON } from '../ui/icons.js';
-import { docTiengAnh, chuong } from '../sound.js';
+import { docTiengAnh } from '../sound.js';
 
 // Tách chữ (hoặc mảng tiếng) rồi xáo, luôn khác thứ tự gốc nếu có thể. Không sửa đầu vào.
 export function tachChu(tu, ngauNhien = Math.random) {
@@ -93,11 +94,12 @@ export function trang(app, chonKieu) {
     const thu = chon.map(id => kho[id].chu).join(kieu === 'en' ? '' : ' ');
     if (thu === dapAn) {
       xongCau = true; sai = false; bao = '';
-      if (!app.tienDo.tatTieng) { chuong(true); if (kieu === 'en') docTiengAnh(dapAn); }
+      bao(app, true, { doc: kieu === 'en' ? '' : LOI.dung });
+      if (kieu === 'en' && !app.tienDo.tatTieng) docTiengAnh(dapAn);
       ve('[data-viec="tiep"]'); return;
     }
     khoa = true; sai = true; bao = 'Chưa đúng rồi. Con xếp lại nhé!';
-    if (!app.tienDo.tatTieng) chuong(false);
+    bao(app, false);
     ve();
     // Rung nhẹ rồi trả chữ về chỗ cũ để con xếp lại; rời trang thì thôi.
     const hen = setTimeout(() => {

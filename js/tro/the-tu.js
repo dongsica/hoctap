@@ -1,10 +1,11 @@
 // Công cụ Thẻ từ vựng: lật thẻ tiếng Anh – tiếng Việt theo lớp đang chọn.
+import { bao } from '../ui/bao.js';
 import { dauTrang, tronMang, tuVung, thuongSao, themMuc } from './chung.js';
 import { thongSo, mucCua } from '../muc.js';
 import { esc } from '../ui/dom.js';
 import { hinh } from '../ui/hinh.js';
 import { ICON } from '../ui/icons.js';
-import { docTiengAnh, chuong } from '../sound.js';
+import { docTiengAnh } from '../sound.js';
 
 // Chồng thẻ: phần tử đầu là thẻ đang xem.
 // nho = true: con đã nhớ nên bỏ thẻ đầu. nho = false: ôn thêm nên đưa thẻ đầu xuống cuối chồng.
@@ -108,7 +109,7 @@ export function trang(app) {
         if (!daThuong) {
           daThuong = true;
           thuongSao(app, 2);
-          if (!app.tienDo.tatTieng) chuong(true);
+          bao(app, true, { chu: 'Con xem hết thẻ rồi, giỏi quá!' });
         }
       }
     } else if (viec === 'tron') {

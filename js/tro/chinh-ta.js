@@ -1,7 +1,7 @@
 // Luyện chính tả từng cặp âm hay nhầm, làm nhiều lần cho nhớ. Câu sai hỏi lại cuối lượt.
 import { dauTrang, tronMang, thuongSao } from './chung.js';
 import { esc } from '../ui/dom.js';
-import { chuong } from '../sound.js';
+import { bao } from '../ui/bao.js';
 
 const SO_CAU = 10;
 // "đúng/sai", cách nhau bằng dấu phẩy. Xếp từ dễ đến khó.
@@ -50,7 +50,7 @@ export function trang(app, chon) {
     goc.querySelectorAll('[data-t]').forEach(b => (b.onclick = () => {
       const ok = b.dataset.t === dung;
       goc.querySelectorAll('[data-t]').forEach(x => { x.disabled = true; x.classList.add(x.dataset.t === dung ? 'dung' : 'sai'); });
-      if (!app.tienDo.tatTieng) chuong(ok);
+      bao(app, ok, ok ? {} : { chu: `Chưa đúng. Viết đúng là “${dung}”.` });
       const cau = hang.shift();
       // Sai thì làm lại ở cuối lượt cho tới khi đúng.
       if (ok) { lam++; if (!daSai.has(dung)) dungNgay++; } else { daSai.add(dung); hang.push(cau); }
