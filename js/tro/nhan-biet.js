@@ -16,7 +16,7 @@ export function raDe(ds, dung, soAnh) {
   return tronMang([dung, ...tronMang(ds.filter(x => x.id !== dung.id)).slice(0, soAnh - 1)]);
 }
 
-const noi = chu => (tieng === 'en' ? docTiengAnh(chu) : docTiengViet(chu));
+const noi = (chu, cham) => (tieng === 'en' ? docTiengAnh(chu, cham) : docTiengViet(chu));
 const ten = m => (tieng === 'en' ? m.en : m.vi);
 // Máy không đọc được thì bố mẹ đọc giúp.
 const coGiong = () => (tieng === 'en' ? !!window.speechSynthesis : coGiongViet());
@@ -54,7 +54,7 @@ function veNhom(app) {
   const goc = khung(app, nhom, `
     <div class="hang nb-nut"><button type="button" class="nut" data-ve>Nhóm khác</button><button type="button" class="nut chinh" data-do>Chơi đố tìm</button></div>
     <p class="mo">${coGiong() ? 'Chạm vào ảnh để nghe tên.' : 'Máy chưa có giọng đọc. Chạm vào ảnh, bố mẹ đọc tên giúp con.'}</p>
-    <div class="the nb-to" hidden><img alt=""><b role="status"></b></div>
+    <div class="the nb-to" hidden><img alt=""><b role="status"></b>${tieng === 'en' ? '<button type="button" class="nut" data-cham>🐢 Nghe chậm</button>' : ''}</div>
     <div class="nb-luoi">${ds.map(m => `<button type="button" class="the nb-o" data-id="${m.id}"><img src="${anh(m)}" alt="${esc(ten(m))}" loading="lazy"></button>`).join('')}</div>`);
   ganTieng(goc, () => veNhom(app));
   goc.querySelector('[data-ve]').onclick = () => { nhom = ''; veChon(app); };
@@ -68,6 +68,8 @@ function veNhom(app) {
     to.querySelector('b').textContent = ten(m);
     to.scrollIntoView({ block: 'nearest' });
     noi(ten(m));
+    const cham = to.querySelector('[data-cham]');
+    if (cham) cham.onclick = () => noi(ten(m), true);
   }));
 }
 
@@ -87,7 +89,7 @@ function choi(app, ds) {
     }
     const m = cac[i], de = raDe(ds, m, mucCua(app.tienDo) + 1);
     const goc = khung(app, nhom, `
-      <div class="the nb-hoi"><button type="button" class="nut" data-nghe aria-label="Nghe lại câu hỏi">${ICON.loa}</button><b>${esc(cauDo(m, tieng))}</b></div>
+      <div class="the nb-hoi"><button type="button" class="nut" data-nghe aria-label="Nghe lại câu hỏi">${ICON.loa}</button><b>${esc(cauDo(m, tieng))}</b>${tieng === 'en' ? '<button type="button" class="nut" data-cham aria-label="Nghe chậm">🐢</button>' : ''}</div>
       ${coGiong() ? '' : '<p class="mo">Máy chưa có giọng đọc. Bố mẹ đọc câu hỏi giúp con.</p>'}
       <div class="nb-luoi nb-do">${de.map((x, k) => `<button type="button" class="the nb-o" data-id="${x.id}" aria-label="Ảnh ${k + 1}"><img src="${anh(x)}" alt=""></button>`).join('')}</div>
       <p class="mo">Câu ${i + 1}/${cac.length}</p>`);
@@ -95,6 +97,8 @@ function choi(app, ds) {
     ganTieng(goc, ve);
     const hoi = () => noi(cauDo(m, tieng));
     goc.querySelector('[data-nghe]').onclick = hoi;
+    const cham = goc.querySelector('[data-cham]');
+    if (cham) cham.onclick = () => noi(cauDo(m, tieng), true);
     hoi();
     let sai = false;
     goc.querySelectorAll('[data-id]').forEach(b => (b.onclick = () => {

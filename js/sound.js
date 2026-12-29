@@ -13,19 +13,42 @@ export function docTiengViet(chu) {
   speechSynthesis.speak(u);
 }
 
-export function docTiengAnh(chu) {
+// Giữ tham chiếu câu đang đọc: vài trình duyệt dọn mất làm câu bị tắt ngang.
+let dangDoc;
+// cham = true: đọc chậm cho bé nghe rõ từng tiếng. khiLoi: máy nhận lệnh nhưng không phát được.
+export function docTiengAnh(chu, cham = false, khiLoi) {
   const may = window.speechSynthesis;
   if (!may) return false;
   const giong = may.getVoices();
-  const en = giong.find(g => /^en[-_](US|GB)/i.test(g.lang)) || giong.find(g => /^en/i.test(g.lang));
-  if (giong.length && !en) return false;
+  // Ưu tiên giọng có sẵn trên máy: giọng qua mạng im lặng khi mạng yếu hoặc mất.
+  const anh = giong.filter(g => /^en/i.test(g.lang)).sort((x, y) => diem(y) - diem(x))[0];
+  if (giong.length && !anh) return false;
   const loi = new SpeechSynthesisUtterance(chu);
-  loi.lang = en?.lang || 'en-US';
-  if (en) loi.voice = en;
-  loi.rate = 0.8;
-  may.cancel();
+  loi.lang = anh?.lang.replace('_', '-') || 'en-US';
+  if (anh) loi.voice = anh;
+  loi.rate = cham ? 0.5 : 0.9;
+  loi.onerror = e => { if (!['interrupted', 'canceled'].includes(e.error)) khiLoi?.(); };
+  // Gọi cancel khi đang rảnh làm một số máy nuốt luôn câu kế tiếp.
+  if (may.speaking || may.pending) may.cancel();
+  may.resume?.();
+  dangDoc = loi;
   may.speak(loi);
   return true;
+}
+const diem = g => (g.localService ? 2 : 0) + (/^en[-_](US|GB)/i.test(g.lang) ? 1 : 0);
+
+// Phần tiếng Anh của một câu: nghe trước khi trả lời, và nghe lại sau khi trả lời.
+export function loiTiengAnh(c) {
+  if (!/^ta\d/.test(c.dang)) return {};
+  const truoc = c.noi || c.bai || '';
+  const dung = c.kieu === 'chon' ? c.luaChon[c.dapAn] : '';
+  let sau = truoc;
+  if (!c.noi) {
+    if (/-dienTu$/.test(c.dang)) sau = c.cauHoi.replace('…', dung);
+    else if (/-docHieu$/.test(c.dang)) sau = `${c.cauHoi} ${dung}`;
+    else if (/tiếng Anh/.test(c.cauHoi) && /^[a-z]/i.test(dung)) sau = dung;
+  }
+  return { truoc, sau };
 }
 
 let ngu;

@@ -8,7 +8,7 @@ import { veHinh } from '../figures.js';
 import { taoPhien, taoPhienDo, MON } from '../session.js';
 import { TEN_MUC, mucCua, mucTuDiem, hetLuot } from '../muc.js';
 import { capNhat, ngay } from '../srs.js';
-import { docTiengAnh, chuong, coGiongViet, docTiengViet } from '../sound.js';
+import { docTiengAnh, loiTiengAnh, chuong, coGiongViet, docTiengViet } from '../sound.js';
 import { accordion, ganAccordion } from './lucian2.js';
 import { ganOViet } from '../viet-tay.js';
 
@@ -47,10 +47,9 @@ export function trangHoc(app, mon) {
           <p class="mo">${c.laOnLai ? '🔁 Ôn lại · ' : ''}${esc(d?.ten || 'Câu bố mẹ thêm')} ${chuaKiemTra ? '<span class="nhan">chưa kiểm tra</span>' : ''}</p>
           ${c.bai ? `<p class="doan">${esc(c.bai)}</p>` : ''}
           <p class="cauhoi">${esc(c.cauHoi)}</p>
-          ${coGiongViet() ? '<button class="nut nho" id="docde" type="button">${ICON.tai} Đọc đề</button>' : ''}
-          ${c.noi ? `<button class="nut chinh loa" id="nghe" type="button">${ICON.loa} Nghe</button>
-            <p class="mo" id="khonggiong" hidden>Máy chưa có giọng đọc tiếng Anh. Nhờ bố mẹ đọc giúp nhé.</p>
-            ${accordion([{ hoi: 'Bố mẹ đọc giúp', dap: `<strong lang="en">${esc(c.noi)}</strong>` }])}` : ''}
+          ${coGiongViet() ? `<button class="nut nho" id="docde" type="button">${ICON.tai} Đọc đề</button>` : ''}
+          ${/^ta\d/.test(c.dang) || c.noi ? nutNghe(!loiTiengAnh(c).truoc) : ''}
+          ${c.noi ? accordion([{ hoi: 'Bố mẹ đọc giúp', dap: `<strong lang="en">${esc(c.noi)}</strong>` }]) : ''}
           ${c.emoji ? `<div class="hinhlon">${esc(c.emoji)}</div>` : ''}
           ${veHinh(c.hinh)}
         </section>
@@ -76,14 +75,25 @@ export function trangHoc(app, mon) {
     const docDe = goc.querySelector('#docde');
     if (docDe) docDe.onclick = () => docTiengViet(loiDoc(c));
     if (tuDoc && !c.noi && coGiongViet()) docTiengViet(loiDoc(c));
-    const nghe = goc.querySelector('#nghe');
-    if (nghe) {
-      const doc = () => { goc.querySelector('#khonggiong').hidden = docTiengAnh(c.noi); };
-      nghe.onclick = doc;
-      doc();
-    }
+    const { truoc } = loiTiengAnh(c);
+    if (truoc || c.noi) ganNghe(truoc || c.noi)();
     if (c.kieu === 'chon') ganLuaChon(c);
     else ganBanPhim(c);
+  }
+
+  // Hai nút nghe của câu tiếng Anh. Câu chưa có gì để nghe thì ẩn đến khi trả lời xong.
+  function nutNghe(an) {
+    return `<div class="hang nghe-anh" ${an ? 'hidden' : ''}><button class="nut chinh loa" id="nghe" type="button">${ICON.loa} Nghe</button>
+      <button class="nut" id="nghe-cham" type="button">🐢 Nghe chậm</button></div>
+      <p class="mo" id="khonggiong" role="status" hidden>Máy không phát được giọng tiếng Anh. Hãy mở bằng Chrome hoặc Safari, tăng âm lượng, hoặc nhờ bố mẹ đọc giúp.</p>`;
+  }
+  function ganNghe(chu) {
+    const bao = () => { const p = goc.querySelector('#khonggiong'); if (p) p.hidden = false; };
+    const doc = cham => () => { if (!docTiengAnh(chu, cham, bao)) bao(); };
+    goc.querySelector('.nghe-anh').hidden = false;
+    goc.querySelector('#nghe').onclick = doc(false);
+    goc.querySelector('#nghe-cham').onclick = doc(true);
+    return doc(false);
   }
 
   function ganLuaChon(c) {
@@ -146,6 +156,9 @@ export function trangHoc(app, mon) {
     if (dung) { soDung++; if (!doTrinhDo) tienDo.sao++; }
     app.luu();
     if (!tienDo.tatTieng) chuong(dung);
+    // Trả lời xong thì nghe được đáp án tiếng Anh.
+    const { sau } = loiTiengAnh(c);
+    if (sau) { const doc = ganNghe(sau); if (!c.noi) setTimeout(() => { if (phien[i] === c) doc(); }, 500); }
     goc.querySelector('.cham').innerHTML = tienDoCham();
     goc.querySelector('.sao').textContent = `⭐ ${soDung}`;
 

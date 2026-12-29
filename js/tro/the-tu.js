@@ -66,6 +66,7 @@ export function trang(app) {
       </button>
       <div class="tro-the-tu-nut">
         <button type="button" class="nut" data-viec="nghe" aria-label="Nghe đọc từ ${esc(the.en)}">${ICON.loa}<span>Nghe</span></button>
+        <button type="button" class="nut" data-viec="cham" aria-label="Nghe đọc chậm từ ${esc(the.en)}">🐢<span>Chậm</span></button>
         <button type="button" class="nut tro-the-tu-mui" data-viec="truoc" aria-label="Thẻ trước">${ICON.trai}</button>
         <button type="button" class="nut tro-the-tu-mui" data-viec="sau" aria-label="Thẻ sau">${ICON.phai}</button>
         <button type="button" class="nut" data-viec="tron">${ICON.tron}<span>Trộn thẻ</span></button>
@@ -80,7 +81,7 @@ export function trang(app) {
   }
 
   function lam(viec) {
-    if (viec !== 'nghe' && viec !== 'lat') window.speechSynthesis?.cancel();
+    if (viec !== 'nghe' && viec !== 'cham' && viec !== 'lat') window.speechSynthesis?.cancel();
     // Lật thẻ thì đổi ngay trên thẻ đang có để giữ hiệu ứng xoay.
     if (viec === 'lat') {
       if (!chong.length) return;
@@ -93,8 +94,8 @@ export function trang(app) {
       if (document.activeElement !== theEl) theEl.focus({ preventScroll: true });
       return;
     }
-    if (viec === 'nghe') {
-      if (chong.length) bao = docTiengAnh(chong[0].en) ? '' : 'Máy này chưa có giọng đọc tiếng Anh.';
+    if (viec === 'nghe' || viec === 'cham') {
+      if (chong.length) bao = docTiengAnh(chong[0].en, viec === 'cham') ? '' : 'Máy này chưa có giọng đọc tiếng Anh.';
     } else if (viec === 'truoc') {
       if (chong.length > 1) chong = [chong[chong.length - 1], ...chong.slice(0, -1)];
       lat = false; bao = '';
