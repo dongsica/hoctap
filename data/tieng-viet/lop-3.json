@@ -616,6 +616,39 @@
      "dapAn": 0,
      "giaiThich": "Nhặt được của rơi đem trả là thật thà.",
      "bai": "Giờ ra chơi, Hà thấy một chiếc ví nhỏ rơi cạnh gốc bàng. Trong ví có ít tiền và một thẻ học sinh. Hà mang ngay lên phòng cô tổng phụ trách. Buổi chiều, một em lớp 1 đến nhận lại, mừng rơm rớm nước mắt."
+    },
+    {
+     "cauHoi": "Luống hoa được trồng ở đâu?",
+     "bai": "Lớp 3A trồng một luống hoa ở góc sân trường. Mỗi tổ nhận chăm sóc một ngày. Hôm trời nắng gắt, Nam quên tưới nên cây héo rũ. Nam xin lỗi các bạn và mang nước ra tưới ngay. Chiều hôm đó, những chiếc lá lại tươi xanh.",
+     "luaChon": [
+      "Góc sân trường",
+      "Trong lớp học",
+      "Trước cổng làng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Lớp 3A trồng một luống hoa ở góc sân trường.”"
+    },
+    {
+     "cauHoi": "Vì sao cây héo rũ?",
+     "bai": "Lớp 3A trồng một luống hoa ở góc sân trường. Mỗi tổ nhận chăm sóc một ngày. Hôm trời nắng gắt, Nam quên tưới nên cây héo rũ. Nam xin lỗi các bạn và mang nước ra tưới ngay. Chiều hôm đó, những chiếc lá lại tươi xanh.",
+     "luaChon": [
+      "Vì Nam quên tưới",
+      "Vì mưa to",
+      "Vì bạn giẫm lên"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Hôm trời nắng gắt, Nam quên tưới nên cây héo rũ.”"
+    },
+    {
+     "cauHoi": "Quên tưới cây, Nam đã làm gì?",
+     "bai": "Lớp 3A trồng một luống hoa ở góc sân trường. Mỗi tổ nhận chăm sóc một ngày. Hôm trời nắng gắt, Nam quên tưới nên cây héo rũ. Nam xin lỗi các bạn và mang nước ra tưới ngay. Chiều hôm đó, những chiếc lá lại tươi xanh.",
+     "luaChon": [
+      "Xin lỗi và tưới ngay",
+      "Giấu đi không nói",
+      "Đổ lỗi cho tổ khác"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Nam xin lỗi các bạn và mang nước ra tưới ngay.”"
     }
    ]
   }

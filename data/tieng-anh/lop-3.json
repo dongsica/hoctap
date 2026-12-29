@@ -1409,6 +1409,495 @@
      "giaiThich": "Hỏi tên dùng “What’s”."
     }
    ]
+  },
+  {
+   "id": "ta3-cau",
+   "ten": "Đọc và viết câu",
+   "yeuCauCanDat": "Đọc hiểu và viết câu rất đơn giản.",
+   "goiYPhuHuynh": "Cho con đọc to cả câu sau khi làm.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "“I can read.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi đọc được.",
+      "Tôi thích chó.",
+      "Tôi thấy một con chó."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I can read.” nghĩa là “Tôi đọc được.”",
+     "tu": "I can read."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi đọc được.”",
+     "luaChon": [
+      "I can read."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I can read.” nghĩa là “Tôi đọc được.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I am tired.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi mệt.",
+      "Con chó đã chạy.",
+      "Tôi đang ở nhà."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I am tired.” nghĩa là “Tôi mệt.”",
+     "tu": "I am tired."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi mệt.”",
+     "luaChon": [
+      "I am tired."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I am tired.” nghĩa là “Tôi mệt.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I eat rice.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi ăn cơm.",
+      "Con mèo già.",
+      "Tôi có một con mèo."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I eat rice.” nghĩa là “Tôi ăn cơm.”",
+     "tu": "I eat rice."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi ăn cơm.”",
+     "luaChon": [
+      "I eat rice."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I eat rice.” nghĩa là “Tôi ăn cơm.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I need milk.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi cần sữa.",
+      "Tôi thích mưa.",
+      "Tôi có một cuốn sách."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I need milk.” nghĩa là “Tôi cần sữa.”",
+     "tu": "I need milk."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi cần sữa.”",
+     "luaChon": [
+      "I need milk."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I need milk.” nghĩa là “Tôi cần sữa.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I like milk.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi thích sữa.",
+      "Tôi sống ở đây.",
+      "Tôi đã thấy một con khỉ."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I like milk.” nghĩa là “Tôi thích sữa.”",
+     "tu": "I like milk."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi thích sữa.”",
+     "luaChon": [
+      "I like milk."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I like milk.” nghĩa là “Tôi thích sữa.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I like dogs.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi thích chó.",
+      "Tôi đi ngủ.",
+      "Tôi đã ăn một quả chuối."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I like dogs.” nghĩa là “Tôi thích chó.”",
+     "tu": "I like dogs."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi thích chó.”",
+     "luaChon": [
+      "I like dogs."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I like dogs.” nghĩa là “Tôi thích chó.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“The dog ran.” nghĩa là gì?",
+     "luaChon": [
+      "Con chó đã chạy.",
+      "Tôi thấy một con chó.",
+      "Tôi đã ăn một quả cam."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“The dog ran.” nghĩa là “Con chó đã chạy.”",
+     "tu": "The dog ran."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Con chó đã chạy.”",
+     "luaChon": [
+      "The dog ran."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“The dog ran.” nghĩa là “Con chó đã chạy.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“The cat is old.” nghĩa là gì?",
+     "luaChon": [
+      "Con mèo già.",
+      "Tôi đang ở nhà.",
+      "Đây là một cái bàn."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“The cat is old.” nghĩa là “Con mèo già.”",
+     "tu": "The cat is old."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Con mèo già.”",
+     "luaChon": [
+      "The cat is old."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“The cat is old.” nghĩa là “Con mèo già.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I love rain.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi thích mưa.",
+      "Tôi có một con mèo.",
+      "Đây là mèo của tôi."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I love rain.” nghĩa là “Tôi thích mưa.”",
+     "tu": "I love rain."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi thích mưa.”",
+     "luaChon": [
+      "I love rain."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I love rain.” nghĩa là “Tôi thích mưa.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I live here.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi sống ở đây.",
+      "Tôi có một cuốn sách.",
+      "Đây là phòng của tôi."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I live here.” nghĩa là “Tôi sống ở đây.”",
+     "tu": "I live here."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi sống ở đây.”",
+     "luaChon": [
+      "I live here."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I live here.” nghĩa là “Tôi sống ở đây.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I go to bed.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi đi ngủ.",
+      "Tôi đã thấy một con khỉ.",
+      "Tôi có hai con mèo."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I go to bed.” nghĩa là “Tôi đi ngủ.”",
+     "tu": "I go to bed."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi đi ngủ.”",
+     "luaChon": [
+      "I go to bed."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I go to bed.” nghĩa là “Tôi đi ngủ.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I saw a dog.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi thấy một con chó.",
+      "Tôi đã ăn một quả chuối.",
+      "Cô ấy là bác sĩ."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I saw a dog.” nghĩa là “Tôi thấy một con chó.”",
+     "tu": "I saw a dog."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi thấy một con chó.”",
+     "luaChon": [
+      "I saw a dog."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I saw a dog.” nghĩa là “Tôi thấy một con chó.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I am at home.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi đang ở nhà.",
+      "Tôi đã ăn một quả cam.",
+      "Đó là xe của anh ta."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I am at home.” nghĩa là “Tôi đang ở nhà.”",
+     "tu": "I am at home."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi đang ở nhà.”",
+     "luaChon": [
+      "I am at home."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I am at home.” nghĩa là “Tôi đang ở nhà.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I have a cat.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi có một con mèo.",
+      "Đây là một cái bàn.",
+      "Tôi đọc được."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I have a cat.” nghĩa là “Tôi có một con mèo.”",
+     "tu": "I have a cat."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi có một con mèo.”",
+     "luaChon": [
+      "I have a cat."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I have a cat.” nghĩa là “Tôi có một con mèo.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I have a book.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi có một cuốn sách.",
+      "Đây là mèo của tôi.",
+      "Tôi mệt."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I have a book.” nghĩa là “Tôi có một cuốn sách.”",
+     "tu": "I have a book."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi có một cuốn sách.”",
+     "luaChon": [
+      "I have a book."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I have a book.” nghĩa là “Tôi có một cuốn sách.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I saw a monkey.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi đã thấy một con khỉ.",
+      "Đây là phòng của tôi.",
+      "Tôi ăn cơm."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I saw a monkey.” nghĩa là “Tôi đã thấy một con khỉ.”",
+     "tu": "I saw a monkey."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi đã thấy một con khỉ.”",
+     "luaChon": [
+      "I saw a monkey."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I saw a monkey.” nghĩa là “Tôi đã thấy một con khỉ.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I ate a banana.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi đã ăn một quả chuối.",
+      "Tôi có hai con mèo.",
+      "Tôi cần sữa."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I ate a banana.” nghĩa là “Tôi đã ăn một quả chuối.”",
+     "tu": "I ate a banana."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi đã ăn một quả chuối.”",
+     "luaChon": [
+      "I ate a banana."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I ate a banana.” nghĩa là “Tôi đã ăn một quả chuối.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I ate an orange.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi đã ăn một quả cam.",
+      "Cô ấy là bác sĩ.",
+      "Tôi thích sữa."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I ate an orange.” nghĩa là “Tôi đã ăn một quả cam.”",
+     "tu": "I ate an orange."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi đã ăn một quả cam.”",
+     "luaChon": [
+      "I ate an orange."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I ate an orange.” nghĩa là “Tôi đã ăn một quả cam.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“This is a desk.” nghĩa là gì?",
+     "luaChon": [
+      "Đây là một cái bàn.",
+      "Đó là xe của anh ta.",
+      "Tôi thích chó."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“This is a desk.” nghĩa là “Đây là một cái bàn.”",
+     "tu": "This is a desk."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Đây là một cái bàn.”",
+     "luaChon": [
+      "This is a desk."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“This is a desk.” nghĩa là “Đây là một cái bàn.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“This is my cat.” nghĩa là gì?",
+     "luaChon": [
+      "Đây là mèo của tôi.",
+      "Tôi đọc được.",
+      "Con chó đã chạy."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“This is my cat.” nghĩa là “Đây là mèo của tôi.”",
+     "tu": "This is my cat."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Đây là mèo của tôi.”",
+     "luaChon": [
+      "This is my cat."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“This is my cat.” nghĩa là “Đây là mèo của tôi.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“This is my room.” nghĩa là gì?",
+     "luaChon": [
+      "Đây là phòng của tôi.",
+      "Tôi mệt.",
+      "Con mèo già."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“This is my room.” nghĩa là “Đây là phòng của tôi.”",
+     "tu": "This is my room."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Đây là phòng của tôi.”",
+     "luaChon": [
+      "This is my room."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“This is my room.” nghĩa là “Đây là phòng của tôi.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I have two cats.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi có hai con mèo.",
+      "Tôi ăn cơm.",
+      "Tôi thích mưa."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I have two cats.” nghĩa là “Tôi có hai con mèo.”",
+     "tu": "I have two cats."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi có hai con mèo.”",
+     "luaChon": [
+      "I have two cats."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I have two cats.” nghĩa là “Tôi có hai con mèo.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“She is a doctor.” nghĩa là gì?",
+     "luaChon": [
+      "Cô ấy là bác sĩ.",
+      "Tôi cần sữa.",
+      "Tôi sống ở đây."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“She is a doctor.” nghĩa là “Cô ấy là bác sĩ.”",
+     "tu": "She is a doctor."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Cô ấy là bác sĩ.”",
+     "luaChon": [
+      "She is a doctor."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“She is a doctor.” nghĩa là “Cô ấy là bác sĩ.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“That is his car.” nghĩa là gì?",
+     "luaChon": [
+      "Đó là xe của anh ta.",
+      "Tôi thích sữa.",
+      "Tôi đi ngủ."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“That is his car.” nghĩa là “Đó là xe của anh ta.”",
+     "tu": "That is his car."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Đó là xe của anh ta.”",
+     "luaChon": [
+      "That is his car."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“That is his car.” nghĩa là “Đó là xe của anh ta.”",
+     "xep": true
+    }
+   ]
   }
  ]
 }

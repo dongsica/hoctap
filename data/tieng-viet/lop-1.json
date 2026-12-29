@@ -536,6 +536,39 @@
      "dapAn": 0,
      "giaiThich": "Trong bài có câu: “Mực có lông đen.”",
      "bai": "Nhà Lan có con chó tên là Mực. Mực có lông đen. Mực giữ nhà rất giỏi."
+    },
+    {
+     "cauHoi": "Gà mẹ màu gì?",
+     "bai": "Nhà bé có một đàn gà. Gà mẹ màu vàng. Gà con kêu chíp chíp. Bé rải thóc cho gà ăn.",
+     "luaChon": [
+      "Màu vàng",
+      "Màu đen",
+      "Màu trắng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Gà mẹ màu vàng.”"
+    },
+    {
+     "cauHoi": "Gà con kêu thế nào?",
+     "bai": "Nhà bé có một đàn gà. Gà mẹ màu vàng. Gà con kêu chíp chíp. Bé rải thóc cho gà ăn.",
+     "luaChon": [
+      "Chíp chíp",
+      "Gâu gâu",
+      "Meo meo"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Gà con kêu chíp chíp.”"
+    },
+    {
+     "cauHoi": "Bé cho gà ăn gì?",
+     "bai": "Nhà bé có một đàn gà. Gà mẹ màu vàng. Gà con kêu chíp chíp. Bé rải thóc cho gà ăn.",
+     "luaChon": [
+      "Thóc",
+      "Cá",
+      "Kẹo"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Bé rải thóc cho gà ăn.”"
     }
    ]
   }

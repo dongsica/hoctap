@@ -17,6 +17,10 @@ export function trangNguon({ goc }) {
       <p>Giọng đọc tiếng Anh do máy của bạn cung cấp. Biểu tượng cảm xúc do phông chữ trên máy hiển thị, ứng dụng không kèm theo bộ hình nào.</p>
     </div>
     <div class="the">
+      <h2>Câu Anh – Việt</h2>
+      <p>Bài “Đọc và viết câu” lớp 3–5 dùng câu từ <a href="https://tatoeba.org">Tatoeba</a>, giấy phép <a href="https://creativecommons.org/licenses/by/2.0/fr/">CC BY 2.0 FR</a>. Đã chọn lọc, chưa có giáo viên duyệt.</p>
+    </div>
+    <div class="the">
       <h2>Mã nguồn</h2>
       <p>Giấy phép MIT.</p>
       <p>Hình minh hoạ: <a href="https://github.com/microsoft/fluentui-emoji">Fluent Emoji</a> của Microsoft, giấy phép MIT. Icon nút: <a href="https://lucide.dev">Lucide</a>, giấy phép ISC.</p>

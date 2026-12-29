@@ -913,6 +913,39 @@
      "dapAn": 0,
      "giaiThich": "Trong bài có câu: “Ong là loài vật chăm chỉ.”",
      "bai": "Ong là loài vật chăm chỉ. Ong bay từ vườn này sang vườn khác để hút mật hoa. Mật được mang về tổ để nuôi cả đàn."
+    },
+    {
+     "cauHoi": "Mai làm việc gì?",
+     "bai": "Cuối tuần, Mai giúp mẹ dọn nhà. Mai lau bàn, còn em Bi xếp đồ chơi vào hộp. Dọn xong, cả nhà cùng uống nước cam. Mẹ khen hai chị em rất ngoan.",
+     "luaChon": [
+      "Lau bàn",
+      "Nấu cơm",
+      "Tưới cây"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Mai lau bàn, còn em Bi xếp đồ chơi vào hộp.”"
+    },
+    {
+     "cauHoi": "Em Bi xếp đồ chơi vào đâu?",
+     "bai": "Cuối tuần, Mai giúp mẹ dọn nhà. Mai lau bàn, còn em Bi xếp đồ chơi vào hộp. Dọn xong, cả nhà cùng uống nước cam. Mẹ khen hai chị em rất ngoan.",
+     "luaChon": [
+      "Vào hộp",
+      "Vào cặp",
+      "Lên giường"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Mai lau bàn, còn em Bi xếp đồ chơi vào hộp.”"
+    },
+    {
+     "cauHoi": "Dọn xong, cả nhà làm gì?",
+     "bai": "Cuối tuần, Mai giúp mẹ dọn nhà. Mai lau bàn, còn em Bi xếp đồ chơi vào hộp. Dọn xong, cả nhà cùng uống nước cam. Mẹ khen hai chị em rất ngoan.",
+     "luaChon": [
+      "Uống nước cam",
+      "Đi ngủ",
+      "Xem phim"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Dọn xong, cả nhà cùng uống nước cam.”"
     }
    ]
   },

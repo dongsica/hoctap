@@ -136,3 +136,5 @@ html[data-theme="dark"] .de-so { color: #ff7d92; }
 .xep-chu button:disabled { opacity: .25; }
 .xep-mau { margin: 8px 0 0; font-size: 20px; }
 .xep-mau b { font-size: 30px; color: #2f7fd1; letter-spacing: .08em; }
+.xep.cau .xep-o span { width: auto; min-width: 44px; padding: 0 4px; font-size: 24px; }
+.xep.cau .xep-chu button { width: auto; min-width: 58px; padding: 0 14px; font-size: 24px; }

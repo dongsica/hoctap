@@ -1394,6 +1394,315 @@
      "bai": "My best friend is Hoa. She is eleven years old and she lives near my house. Her favourite subject is Science because she likes doing experiments. In the future, she would like to be a doctor. She often reads books about the human body in the school library."
     }
    ]
+  },
+  {
+   "id": "ta5-cau",
+   "ten": "Đọc và viết câu",
+   "yeuCauCanDat": "Đọc hiểu và viết câu rất đơn giản.",
+   "goiYPhuHuynh": "Cho con đọc to cả câu sau khi làm.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "“There is a mouse under the table.” nghĩa là gì?",
+     "luaChon": [
+      "Có con chuột dưới bàn.",
+      "Sau bữa trưa, tôi sẽ học tiếng Anh.",
+      "Tôi bơi không giỏi."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“There is a mouse under the table.” nghĩa là “Có con chuột dưới bàn.”",
+     "tu": "There is a mouse under the table."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Có con chuột dưới bàn.”",
+     "luaChon": [
+      "There is a mouse under the table."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“There is a mouse under the table.” nghĩa là “Có con chuột dưới bàn.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“My mom is cooking in the kitchen.” nghĩa là gì?",
+     "luaChon": [
+      "Mẹ tôi đang nấu ăn trong bếp.",
+      "Có nhiều cây trong rừng.",
+      "Bạn có biết cách nấu không?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“My mom is cooking in the kitchen.” nghĩa là “Mẹ tôi đang nấu ăn trong bếp.”",
+     "tu": "My mom is cooking in the kitchen."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Mẹ tôi đang nấu ăn trong bếp.”",
+     "luaChon": [
+      "My mom is cooking in the kitchen."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“My mom is cooking in the kitchen.” nghĩa là “Mẹ tôi đang nấu ăn trong bếp.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I also have a black dog.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi cũng có một con chó đen.",
+      "Trăng tròn đẹp quá.",
+      "Bạn đừng nói chuyện trong lớp."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I also have a black dog.” nghĩa là “Tôi cũng có một con chó đen.”",
+     "tu": "I also have a black dog."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi cũng có một con chó đen.”",
+     "luaChon": [
+      "I also have a black dog."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I also have a black dog.” nghĩa là “Tôi cũng có một con chó đen.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I watched TV in the morning.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi đã xem TV vào buổi sáng.",
+      "Câu hỏi đó dễ trả lời thôi.",
+      "Tôi ở nhà vào ban đêm."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I watched TV in the morning.” nghĩa là “Tôi đã xem TV vào buổi sáng.”",
+     "tu": "I watched TV in the morning."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi đã xem TV vào buổi sáng.”",
+     "luaChon": [
+      "I watched TV in the morning."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I watched TV in the morning.” nghĩa là “Tôi đã xem TV vào buổi sáng.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“What did you do over the weekend?” nghĩa là gì?",
+     "luaChon": [
+      "Bạn đã làm gì vào cuối tuần?",
+      "Bạn có sách nào để đọc không?",
+      "Có con chuột dưới bàn."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“What did you do over the weekend?” nghĩa là “Bạn đã làm gì vào cuối tuần?”",
+     "tu": "What did you do over the weekend?"
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Bạn đã làm gì vào cuối tuần?”",
+     "luaChon": [
+      "What did you do over the weekend?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“What did you do over the weekend?” nghĩa là “Bạn đã làm gì vào cuối tuần?”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“After lunch, I will study English.” nghĩa là gì?",
+     "luaChon": [
+      "Sau bữa trưa, tôi sẽ học tiếng Anh.",
+      "Cậu nên đến trường trước 8 giờ.",
+      "Mẹ tôi đang nấu ăn trong bếp."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“After lunch, I will study English.” nghĩa là “Sau bữa trưa, tôi sẽ học tiếng Anh.”",
+     "tu": "After lunch, I will study English."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Sau bữa trưa, tôi sẽ học tiếng Anh.”",
+     "luaChon": [
+      "After lunch, I will study English."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“After lunch, I will study English.” nghĩa là “Sau bữa trưa, tôi sẽ học tiếng Anh.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“There are many trees in the forest.” nghĩa là gì?",
+     "luaChon": [
+      "Có nhiều cây trong rừng.",
+      "Tôi bơi không giỏi.",
+      "Tôi cũng có một con chó đen."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“There are many trees in the forest.” nghĩa là “Có nhiều cây trong rừng.”",
+     "tu": "There are many trees in the forest."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Có nhiều cây trong rừng.”",
+     "luaChon": [
+      "There are many trees in the forest."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“There are many trees in the forest.” nghĩa là “Có nhiều cây trong rừng.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“The full moon is so beautiful.” nghĩa là gì?",
+     "luaChon": [
+      "Trăng tròn đẹp quá.",
+      "Bạn có biết cách nấu không?",
+      "Tôi đã xem TV vào buổi sáng."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“The full moon is so beautiful.” nghĩa là “Trăng tròn đẹp quá.”",
+     "tu": "The full moon is so beautiful."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Trăng tròn đẹp quá.”",
+     "luaChon": [
+      "The full moon is so beautiful."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“The full moon is so beautiful.” nghĩa là “Trăng tròn đẹp quá.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“That question is easy to answer.” nghĩa là gì?",
+     "luaChon": [
+      "Câu hỏi đó dễ trả lời thôi.",
+      "Bạn đừng nói chuyện trong lớp.",
+      "Bạn đã làm gì vào cuối tuần?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“That question is easy to answer.” nghĩa là “Câu hỏi đó dễ trả lời thôi.”",
+     "tu": "That question is easy to answer."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Câu hỏi đó dễ trả lời thôi.”",
+     "luaChon": [
+      "That question is easy to answer."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“That question is easy to answer.” nghĩa là “Câu hỏi đó dễ trả lời thôi.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“Do you have any books to read?” nghĩa là gì?",
+     "luaChon": [
+      "Bạn có sách nào để đọc không?",
+      "Tôi ở nhà vào ban đêm.",
+      "Sau bữa trưa, tôi sẽ học tiếng Anh."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Do you have any books to read?” nghĩa là “Bạn có sách nào để đọc không?”",
+     "tu": "Do you have any books to read?"
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Bạn có sách nào để đọc không?”",
+     "luaChon": [
+      "Do you have any books to read?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Do you have any books to read?” nghĩa là “Bạn có sách nào để đọc không?”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“You should arrive at school before eight.” nghĩa là gì?",
+     "luaChon": [
+      "Cậu nên đến trường trước 8 giờ.",
+      "Có con chuột dưới bàn.",
+      "Có nhiều cây trong rừng."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“You should arrive at school before eight.” nghĩa là “Cậu nên đến trường trước 8 giờ.”",
+     "tu": "You should arrive at school before eight."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Cậu nên đến trường trước 8 giờ.”",
+     "luaChon": [
+      "You should arrive at school before eight."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“You should arrive at school before eight.” nghĩa là “Cậu nên đến trường trước 8 giờ.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I'm not very good at swimming.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi bơi không giỏi.",
+      "Mẹ tôi đang nấu ăn trong bếp.",
+      "Trăng tròn đẹp quá."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I'm not very good at swimming.” nghĩa là “Tôi bơi không giỏi.”",
+     "tu": "I'm not very good at swimming."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi bơi không giỏi.”",
+     "luaChon": [
+      "I'm not very good at swimming."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I'm not very good at swimming.” nghĩa là “Tôi bơi không giỏi.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“Do you know how to cook?” nghĩa là gì?",
+     "luaChon": [
+      "Bạn có biết cách nấu không?",
+      "Tôi cũng có một con chó đen.",
+      "Câu hỏi đó dễ trả lời thôi."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Do you know how to cook?” nghĩa là “Bạn có biết cách nấu không?”",
+     "tu": "Do you know how to cook?"
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Bạn có biết cách nấu không?”",
+     "luaChon": [
+      "Do you know how to cook?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Do you know how to cook?” nghĩa là “Bạn có biết cách nấu không?”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“Don't you talk in the classroom.” nghĩa là gì?",
+     "luaChon": [
+      "Bạn đừng nói chuyện trong lớp.",
+      "Tôi đã xem TV vào buổi sáng.",
+      "Bạn có sách nào để đọc không?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Don't you talk in the classroom.” nghĩa là “Bạn đừng nói chuyện trong lớp.”",
+     "tu": "Don't you talk in the classroom."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Bạn đừng nói chuyện trong lớp.”",
+     "luaChon": [
+      "Don't you talk in the classroom."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Don't you talk in the classroom.” nghĩa là “Bạn đừng nói chuyện trong lớp.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I stay home at night.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi ở nhà vào ban đêm.",
+      "Bạn đã làm gì vào cuối tuần?",
+      "Cậu nên đến trường trước 8 giờ."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I stay home at night.” nghĩa là “Tôi ở nhà vào ban đêm.”",
+     "tu": "I stay home at night."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi ở nhà vào ban đêm.”",
+     "luaChon": [
+      "I stay home at night."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I stay home at night.” nghĩa là “Tôi ở nhà vào ban đêm.”",
+     "xep": true
+    }
+   ]
   }
  ]
 }

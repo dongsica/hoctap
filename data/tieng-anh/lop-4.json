@@ -1457,6 +1457,415 @@
      "bai": "It is Sunday today. The weather is sunny and warm. Nam and his father are in the park. Nam is flying a kite. His father is reading a newspaper under a big tree."
     }
    ]
+  },
+  {
+   "id": "ta4-cau",
+   "ten": "Đọc và viết câu",
+   "yeuCauCanDat": "Đọc hiểu và viết câu rất đơn giản.",
+   "goiYPhuHuynh": "Cho con đọc to cả câu sau khi làm.",
+   "trangThai": "chua_kiem_tra",
+   "cau": [
+    {
+     "cauHoi": "“My mother is a teacher.” nghĩa là gì?",
+     "luaChon": [
+      "Mẹ tôi là giáo viên.",
+      "Tôi đang ăn lê.",
+      "Có thể trời sẽ mưa sau bữa trưa."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“My mother is a teacher.” nghĩa là “Mẹ tôi là giáo viên.”",
+     "tu": "My mother is a teacher."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Mẹ tôi là giáo viên.”",
+     "luaChon": [
+      "My mother is a teacher."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“My mother is a teacher.” nghĩa là “Mẹ tôi là giáo viên.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I live with a cat.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi sống với một con mèo.",
+      "Con mèo có hai cái tai.",
+      "Chim đang hót bên ngoài."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I live with a cat.” nghĩa là “Tôi sống với một con mèo.”",
+     "tu": "I live with a cat."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi sống với một con mèo.”",
+     "luaChon": [
+      "I live with a cat."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I live with a cat.” nghĩa là “Tôi sống với một con mèo.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“Where is the bus station?” nghĩa là gì?",
+     "luaChon": [
+      "Bến xe buýt ở đâu?",
+      "Tôi đã đọc quyển sách này.",
+      "Cả hai cô gái đều có đôi mắt xanh."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Where is the bus station?” nghĩa là “Bến xe buýt ở đâu?”",
+     "tu": "Where is the bus station?"
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Bến xe buýt ở đâu?”",
+     "luaChon": [
+      "Where is the bus station?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Where is the bus station?” nghĩa là “Bến xe buýt ở đâu?”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I am eating an apple.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi đang ăn một quả táo.",
+      "Tôi đã đến trường sớm.",
+      "Bạn đã làm xong bài tập về nhà chưa?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I am eating an apple.” nghĩa là “Tôi đang ăn một quả táo.”",
+     "tu": "I am eating an apple."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi đang ăn một quả táo.”",
+     "luaChon": [
+      "I am eating an apple."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I am eating an apple.” nghĩa là “Tôi đang ăn một quả táo.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“The dog is eating cheese.” nghĩa là gì?",
+     "luaChon": [
+      "Con chó đang ăn phô mai.",
+      "Ngày nào tôi cũng bơi ở đây.",
+      "Bạn xem ti vi ở đâu?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“The dog is eating cheese.” nghĩa là “Con chó đang ăn phô mai.”",
+     "tu": "The dog is eating cheese."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Con chó đang ăn phô mai.”",
+     "luaChon": [
+      "The dog is eating cheese."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“The dog is eating cheese.” nghĩa là “Con chó đang ăn phô mai.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I am eating a pear.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi đang ăn lê.",
+      "Bạn có ô tô không?",
+      "Tôi đã giúp đỡ tất cả bạn bè của mình."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I am eating a pear.” nghĩa là “Tôi đang ăn lê.”",
+     "tu": "I am eating a pear."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi đang ăn lê.”",
+     "luaChon": [
+      "I am eating a pear."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I am eating a pear.” nghĩa là “Tôi đang ăn lê.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“A cat has two ears.” nghĩa là gì?",
+     "luaChon": [
+      "Con mèo có hai cái tai.",
+      "Có thể trời sẽ mưa sau bữa trưa.",
+      "Anh có thể dùng cây viết của tôi."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“A cat has two ears.” nghĩa là “Con mèo có hai cái tai.”",
+     "tu": "A cat has two ears."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Con mèo có hai cái tai.”",
+     "luaChon": [
+      "A cat has two ears."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“A cat has two ears.” nghĩa là “Con mèo có hai cái tai.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I have read the book.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi đã đọc quyển sách này.",
+      "Chim đang hót bên ngoài.",
+      "Bạn có anh/em trai không?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I have read the book.” nghĩa là “Tôi đã đọc quyển sách này.”",
+     "tu": "I have read the book."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi đã đọc quyển sách này.”",
+     "luaChon": [
+      "I have read the book."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I have read the book.” nghĩa là “Tôi đã đọc quyển sách này.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I arrived early at school.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi đã đến trường sớm.",
+      "Cả hai cô gái đều có đôi mắt xanh.",
+      "Ông ấy đang vẽ một bức tranh."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I arrived early at school.” nghĩa là “Tôi đã đến trường sớm.”",
+     "tu": "I arrived early at school."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi đã đến trường sớm.”",
+     "luaChon": [
+      "I arrived early at school."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I arrived early at school.” nghĩa là “Tôi đã đến trường sớm.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I swim here every day.” nghĩa là gì?",
+     "luaChon": [
+      "Ngày nào tôi cũng bơi ở đây.",
+      "Bạn đã làm xong bài tập về nhà chưa?",
+      "Mẹ tôi là giáo viên."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I swim here every day.” nghĩa là “Ngày nào tôi cũng bơi ở đây.”",
+     "tu": "I swim here every day."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Ngày nào tôi cũng bơi ở đây.”",
+     "luaChon": [
+      "I swim here every day."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I swim here every day.” nghĩa là “Ngày nào tôi cũng bơi ở đây.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“Do you have a car?” nghĩa là gì?",
+     "luaChon": [
+      "Bạn có ô tô không?",
+      "Bạn xem ti vi ở đâu?",
+      "Tôi sống với một con mèo."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Do you have a car?” nghĩa là “Bạn có ô tô không?”",
+     "tu": "Do you have a car?"
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Bạn có ô tô không?”",
+     "luaChon": [
+      "Do you have a car?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Do you have a car?” nghĩa là “Bạn có ô tô không?”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“It might rain after lunch.” nghĩa là gì?",
+     "luaChon": [
+      "Có thể trời sẽ mưa sau bữa trưa.",
+      "Tôi đã giúp đỡ tất cả bạn bè của mình.",
+      "Bến xe buýt ở đâu?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“It might rain after lunch.” nghĩa là “Có thể trời sẽ mưa sau bữa trưa.”",
+     "tu": "It might rain after lunch."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Có thể trời sẽ mưa sau bữa trưa.”",
+     "luaChon": [
+      "It might rain after lunch."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“It might rain after lunch.” nghĩa là “Có thể trời sẽ mưa sau bữa trưa.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“The birds outside are singing.” nghĩa là gì?",
+     "luaChon": [
+      "Chim đang hót bên ngoài.",
+      "Anh có thể dùng cây viết của tôi.",
+      "Tôi đang ăn một quả táo."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“The birds outside are singing.” nghĩa là “Chim đang hót bên ngoài.”",
+     "tu": "The birds outside are singing."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Chim đang hót bên ngoài.”",
+     "luaChon": [
+      "The birds outside are singing."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“The birds outside are singing.” nghĩa là “Chim đang hót bên ngoài.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“Both girls have blue eyes.” nghĩa là gì?",
+     "luaChon": [
+      "Cả hai cô gái đều có đôi mắt xanh.",
+      "Bạn có anh/em trai không?",
+      "Con chó đang ăn phô mai."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Both girls have blue eyes.” nghĩa là “Cả hai cô gái đều có đôi mắt xanh.”",
+     "tu": "Both girls have blue eyes."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Cả hai cô gái đều có đôi mắt xanh.”",
+     "luaChon": [
+      "Both girls have blue eyes."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Both girls have blue eyes.” nghĩa là “Cả hai cô gái đều có đôi mắt xanh.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“Did you finish your homework?” nghĩa là gì?",
+     "luaChon": [
+      "Bạn đã làm xong bài tập về nhà chưa?",
+      "Ông ấy đang vẽ một bức tranh.",
+      "Tôi đang ăn lê."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Did you finish your homework?” nghĩa là “Bạn đã làm xong bài tập về nhà chưa?”",
+     "tu": "Did you finish your homework?"
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Bạn đã làm xong bài tập về nhà chưa?”",
+     "luaChon": [
+      "Did you finish your homework?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Did you finish your homework?” nghĩa là “Bạn đã làm xong bài tập về nhà chưa?”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“Where do you watch TV?” nghĩa là gì?",
+     "luaChon": [
+      "Bạn xem ti vi ở đâu?",
+      "Mẹ tôi là giáo viên.",
+      "Con mèo có hai cái tai."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Where do you watch TV?” nghĩa là “Bạn xem ti vi ở đâu?”",
+     "tu": "Where do you watch TV?"
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Bạn xem ti vi ở đâu?”",
+     "luaChon": [
+      "Where do you watch TV?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Where do you watch TV?” nghĩa là “Bạn xem ti vi ở đâu?”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“I helped all my friends.” nghĩa là gì?",
+     "luaChon": [
+      "Tôi đã giúp đỡ tất cả bạn bè của mình.",
+      "Tôi sống với một con mèo.",
+      "Tôi đã đọc quyển sách này."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I helped all my friends.” nghĩa là “Tôi đã giúp đỡ tất cả bạn bè của mình.”",
+     "tu": "I helped all my friends."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Tôi đã giúp đỡ tất cả bạn bè của mình.”",
+     "luaChon": [
+      "I helped all my friends."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“I helped all my friends.” nghĩa là “Tôi đã giúp đỡ tất cả bạn bè của mình.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“You may use my pen.” nghĩa là gì?",
+     "luaChon": [
+      "Anh có thể dùng cây viết của tôi.",
+      "Bến xe buýt ở đâu?",
+      "Tôi đã đến trường sớm."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“You may use my pen.” nghĩa là “Anh có thể dùng cây viết của tôi.”",
+     "tu": "You may use my pen."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Anh có thể dùng cây viết của tôi.”",
+     "luaChon": [
+      "You may use my pen."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“You may use my pen.” nghĩa là “Anh có thể dùng cây viết của tôi.”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“Do you have a brother?” nghĩa là gì?",
+     "luaChon": [
+      "Bạn có anh/em trai không?",
+      "Tôi đang ăn một quả táo.",
+      "Ngày nào tôi cũng bơi ở đây."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Do you have a brother?” nghĩa là “Bạn có anh/em trai không?”",
+     "tu": "Do you have a brother?"
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Bạn có anh/em trai không?”",
+     "luaChon": [
+      "Do you have a brother?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“Do you have a brother?” nghĩa là “Bạn có anh/em trai không?”",
+     "xep": true
+    },
+    {
+     "cauHoi": "“He is drawing a picture.” nghĩa là gì?",
+     "luaChon": [
+      "Ông ấy đang vẽ một bức tranh.",
+      "Con chó đang ăn phô mai.",
+      "Bạn có ô tô không?"
+     ],
+     "dapAn": 0,
+     "giaiThich": "“He is drawing a picture.” nghĩa là “Ông ấy đang vẽ một bức tranh.”",
+     "tu": "He is drawing a picture."
+    },
+    {
+     "cauHoi": "Xếp các từ thành câu tiếng Anh: “Ông ấy đang vẽ một bức tranh.”",
+     "luaChon": [
+      "He is drawing a picture."
+     ],
+     "dapAn": 0,
+     "giaiThich": "“He is drawing a picture.” nghĩa là “Ông ấy đang vẽ một bức tranh.”",
+     "xep": true
+    }
+   ]
   }
  ]
 }

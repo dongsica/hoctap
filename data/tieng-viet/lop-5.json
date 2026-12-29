@@ -567,6 +567,39 @@
      "dapAn": 0,
      "giaiThich": "Trong bài có câu: “Sau này chị trở thành cô giáo, mở lớp học miễn phí cho trẻ em trong xóm.”",
      "bai": "Ngày còn nhỏ, chị Hạnh bị ngã nên đi lại khó khăn. Chị không nghỉ học mà ngày ngày chống nạng đến lớp. Tối đến, chị kiên trì tập đi trong sân. Sau này chị trở thành cô giáo, mở lớp học miễn phí cho trẻ em trong xóm."
+    },
+    {
+     "cauHoi": "Nhóm của Vy làm gì vào sáng chủ nhật?",
+     "bai": "Mỗi sáng chủ nhật, nhóm của Vy đi nhặt rác dọc con kênh sau trường. Lúc đầu, có người cười bảo nhặt hôm nay thì mai lại đầy. Các bạn không cãi mà lặng lẽ làm tiếp, rồi vẽ thêm mấy tấm biển nhắc mọi người bỏ rác đúng chỗ. Vài tháng sau, bờ kênh sạch hẳn, và chính người từng cười lại mang chổi ra quét cùng.",
+     "luaChon": [
+      "Nhặt rác dọc con kênh",
+      "Trồng cây trong trường",
+      "Bơi ở kênh"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Mỗi sáng chủ nhật, nhóm của Vy đi nhặt rác dọc con kênh sau trường.”"
+    },
+    {
+     "cauHoi": "Khi bị cười, các bạn đã làm gì?",
+     "bai": "Mỗi sáng chủ nhật, nhóm của Vy đi nhặt rác dọc con kênh sau trường. Lúc đầu, có người cười bảo nhặt hôm nay thì mai lại đầy. Các bạn không cãi mà lặng lẽ làm tiếp, rồi vẽ thêm mấy tấm biển nhắc mọi người bỏ rác đúng chỗ. Vài tháng sau, bờ kênh sạch hẳn, và chính người từng cười lại mang chổi ra quét cùng.",
+     "luaChon": [
+      "Lặng lẽ làm tiếp",
+      "Bỏ về",
+      "Cãi lại thật to"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Các bạn không cãi mà lặng lẽ làm tiếp, rồi vẽ thêm mấy tấm biển nhắc mọi người bỏ rác đúng chỗ.”"
+    },
+    {
+     "cauHoi": "Câu chuyện muốn nói điều gì?",
+     "bai": "Mỗi sáng chủ nhật, nhóm của Vy đi nhặt rác dọc con kênh sau trường. Lúc đầu, có người cười bảo nhặt hôm nay thì mai lại đầy. Các bạn không cãi mà lặng lẽ làm tiếp, rồi vẽ thêm mấy tấm biển nhắc mọi người bỏ rác đúng chỗ. Vài tháng sau, bờ kênh sạch hẳn, và chính người từng cười lại mang chổi ra quét cùng.",
+     "luaChon": [
+      "Việc tốt làm bền bỉ sẽ lan tỏa",
+      "Rác nhặt mãi không hết",
+      "Không nên ra bờ kênh"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Vài tháng sau, bờ kênh sạch hẳn, và chính người từng cười lại mang chổi ra quét cùng.”"
     }
    ]
   }

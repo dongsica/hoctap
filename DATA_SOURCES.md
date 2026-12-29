@@ -54,7 +54,17 @@ Roboto, và Playwrite VN (chữ tập viết; TypeTogether, Veronika Burian, Jos
 
 ## Dữ liệu ngoài
 
-Chưa dùng. Tatoeba và OpenMoji chưa được tải về. Biểu tượng cảm xúc trong app là ký tự Unicode,
+### Tatoeba (câu Anh – Việt)
+- Trang: https://tatoeba.org, tải ngày 2026-12-29 từ https://downloads.tatoeba.org/exports/per_language/
+- Tác giả: cộng đồng đóng góp Tatoeba. Giấy phép: CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/).
+- Dùng: bài "Đọc và viết câu" lớp 3–5. Mã từng câu nằm trong 	ools/cau-tatoeba.js.
+- Thay đổi: chỉ chọn một phần câu, ghép thành câu hỏi chọn nghĩa và xếp từ. Chưa có giáo viên duyệt.
+
+### New Dolch List (chỉ dùng để lọc)
+- Browne, C. và Culligan, B., CC BY-SA 4.0, https://www.newgeneralservicelist.com/new-dolch-list
+- Dùng để chọn câu có từ quen thuộc. Danh sách không được đóng gói vào app.
+
+OpenMoji chưa được tải về. Biểu tượng cảm xúc trong app là ký tự Unicode,
 hiển thị bằng phông chữ của máy người dùng.
 
 ## Ảnh thật trong “Bé nhận biết”

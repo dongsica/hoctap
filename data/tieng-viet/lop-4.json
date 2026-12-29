@@ -547,6 +547,39 @@
      "dapAn": 0,
      "giaiThich": "Nhờ kiên nhẫn, mầm cuối cùng đã mọc.",
      "bai": "Năm lên bảy, Khoa được bố cho một chiếc hộp đựng hạt giống. Khoa gieo mỗi ngày một hạt và ghi vào sổ xem hạt nào nảy mầm. Có hạt ba ngày đã nhú, có hạt hai tuần vẫn im lìm. Khoa không vứt đi mà kiên nhẫn tưới tiếp. Đến ngày thứ hai mươi, một mầm xanh bé xíu đội đất chui lên."
+    },
+    {
+     "cauHoi": "Thư viện nhỏ được mở ở đâu?",
+     "bai": "Ở làng Hạ có một thư viện nhỏ do bà Tư mở ngay trong hiên nhà. Sách được các gia đình trong xóm góp lại. Chiều chiều, trẻ con kéo đến đọc, đứa lớn đọc cho đứa bé nghe. Muốn mượn sách về, mỗi em chỉ cần ghi tên vào quyển sổ treo cạnh cửa. Nhờ đó, nhiều em trước kia ngại đọc nay đã mê sách.",
+     "luaChon": [
+      "Trong hiên nhà bà Tư",
+      "Trong trường học",
+      "Ở đình làng"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Ở làng Hạ có một thư viện nhỏ do bà Tư mở ngay trong hiên nhà.”"
+    },
+    {
+     "cauHoi": "Sách trong thư viện từ đâu mà có?",
+     "bai": "Ở làng Hạ có một thư viện nhỏ do bà Tư mở ngay trong hiên nhà. Sách được các gia đình trong xóm góp lại. Chiều chiều, trẻ con kéo đến đọc, đứa lớn đọc cho đứa bé nghe. Muốn mượn sách về, mỗi em chỉ cần ghi tên vào quyển sổ treo cạnh cửa. Nhờ đó, nhiều em trước kia ngại đọc nay đã mê sách.",
+     "luaChon": [
+      "Các gia đình trong xóm góp",
+      "Bà Tư tự viết",
+      "Mua ở chợ huyện"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Sách được các gia đình trong xóm góp lại.”"
+    },
+    {
+     "cauHoi": "Muốn mượn sách về, các em phải làm gì?",
+     "bai": "Ở làng Hạ có một thư viện nhỏ do bà Tư mở ngay trong hiên nhà. Sách được các gia đình trong xóm góp lại. Chiều chiều, trẻ con kéo đến đọc, đứa lớn đọc cho đứa bé nghe. Muốn mượn sách về, mỗi em chỉ cần ghi tên vào quyển sổ treo cạnh cửa. Nhờ đó, nhiều em trước kia ngại đọc nay đã mê sách.",
+     "luaChon": [
+      "Ghi tên vào sổ",
+      "Trả tiền",
+      "Xin cô giáo"
+     ],
+     "dapAn": 0,
+     "giaiThich": "Trong bài có câu: “Muốn mượn sách về, mỗi em chỉ cần ghi tên vào quyển sổ treo cạnh cửa.”"
     }
    ]
   }

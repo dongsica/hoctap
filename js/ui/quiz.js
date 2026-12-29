@@ -99,10 +99,10 @@ export function trangHoc(app, mon) {
 
   // Xếp chữ: bấm lần lượt các chữ cái để viết từ.
   function veXep(c) {
-    const tu = c.luaChon[0];
-    let chu = [...tu];
-    for (let k = 0; k < 9 && chu.join('') === tu; k++) chu = chu.sort(() => Math.random() - 0.5);
-    return `<div class="xep"><p class="xep-o" aria-live="polite">${'<span></span>'.repeat(tu.length)}</p>
+    const tu = c.luaChon[0], cach = tu.includes(' ') ? ' ' : '';
+    let chu = tu.split(cach);
+    for (let k = 0; k < 9 && chu.join(cach) === tu; k++) chu = chu.sort(() => Math.random() - 0.5);
+    return `<div class="xep ${cach ? 'cau' : ''}"><p class="xep-o" aria-live="polite">${'<span></span>'.repeat(chu.length)}</p>
       <div class="xep-chu">${chu.map(x => `<button type="button" lang="en">${esc(x)}</button>`).join('')}</div>
       <button type="button" class="nut nho" data-lui>${ICON.xoa} Xoá chữ</button></div>`;
   }
@@ -115,7 +115,7 @@ export function trangHoc(app, mon) {
       b.disabled = true;
       ve();
       if (da.length < o.length) return;
-      const dung = da.map(x => x.textContent).join('') === c.luaChon[0];
+      const dung = da.map(x => x.textContent).join(c.luaChon[0].includes(' ') ? ' ' : '') === c.luaChon[0];
       lui.disabled = true;
       goc.querySelector('.xep-o').classList.add(dung ? 'dung' : 'sai');
       cham(dung);
