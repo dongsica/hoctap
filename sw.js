@@ -1,5 +1,5 @@
 // Ưu tiên mạng để luôn có bản mới; mất mạng thì dùng bản đã lưu.
-const KHO = 'on-bai-41';
+const KHO = 'on-bai-42';
 const TEP = [
   './',
   './index.html',

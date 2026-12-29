@@ -20,8 +20,3 @@ test('con số trong đề được đánh dấu, chữ thường vẫn được
   assert.equal(toSo('cho 3 cái <kẹo>'), 'cho <b class="de-so">3</b> cái &lt;kẹo&gt;');
   assert.equal(toSo('giá 50 000 đồng'), 'giá <b class="de-so">50 000</b> đồng');
 });
-
-test('câu nhắc đứng trên, phép tính vào khung', () => {
-  assert.deepEqual(tachDe('Gấp lên 7 lần là nhân 7. 10 × 7 = ?'), { loi: 'Gấp lên 7 lần là nhân 7.', phep: '10 × 7 = ?' });
-  assert.deepEqual(tachDe('Tìm 1/7 của 49 bông hoa. 49 : 7 = ?'), { loi: 'Tìm 1/7 của 49 bông hoa.', phep: '49 : 7 = ?' });
-});

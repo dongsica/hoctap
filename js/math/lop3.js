@@ -49,14 +49,14 @@ export const hamSinh = {
     const k = r.so(2, 9), n = r.so(3, 12), gap = r() < 0.5;
     const a = gap ? n : n * k, kq = gap ? n * k : n;
     return {
-      cauHoi: `${gap ? 'Gấp lên' : 'Giảm đi'} ${k} lần là ${gap ? 'nhân' : 'chia'} ${k}. ${a} ${gap ? '×' : ':'} ${k} = ?`,
+      cauHoi: `${gap ? 'Gấp' : 'Giảm'} số ${a} ${gap ? 'lên' : 'đi'} ${k} lần được số nào?`,
       ...nhap(kq),
       giaiThich: `${gap ? 'Gấp lên' : 'Giảm đi'} một số lần thì ${gap ? 'nhân' : 'chia'}: ${a} ${gap ? '×' : ':'} ${k} = ${kq}.`
     };
   },
   motPhan(r) {
     const n = r.so(2, 9), q = r.so(2, 9), vat = r.lay(VAT);
-    return { cauHoi: `Tìm 1/${n} của ${n * q} ${vat}. ${n * q} : ${n} = ?`, ...nhap(q), giaiThich: `Chia thành ${n} phần bằng nhau, lấy 1 phần: ${n * q} : ${n} = ${q}.` };
+    return { cauHoi: `1/${n} của ${n * q} ${vat} là bao nhiêu ${vat}?`, ...nhap(q), giaiThich: `Chia thành ${n} phần bằng nhau, lấy 1 phần: ${n * q} : ${n} = ${q}.` };
   },
   hinhPhanSo(r) {
     const mau = r.so(2, 8);
