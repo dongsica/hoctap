@@ -178,3 +178,14 @@ body.chon-be .khung { padding-bottom: 24px; }
 .nb-to b { display: block; font-size: 32px; }
 .nb-hoi { display: flex; align-items: center; gap: 14px; font-size: 26px; }
 .nb-xong { text-align: center; }
+
+/* Đánh vần và chính tả */
+.dv-chu { text-align: center; } .dv-chu > b { display: block; font-size: clamp(40px, 12vw, 64px); }
+.dv-buoc p { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px 0 0; }
+.dv-buoc span { padding: 4px 14px; border-radius: 99px; background: var(--ux-accent-soft); font-size: 24px; font-weight: 700; }
+.danh-van .nb-do { grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); margin: 0 auto; }
+.ct-meo { font-weight: 700; }
+.ct-hai { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ct-hai button { margin: 0; min-height: 120px; border: 3px solid transparent; font: inherit; font-size: clamp(24px, 7vw, 36px); font-weight: 800; color: var(--ux-ink); cursor: pointer; }
+.ct-hai .dung { border-color: #119C72; background: #e1f4ee; color: #0b5c43; }
+.ct-hai .sai { border-color: #D93A55; opacity: .55; }

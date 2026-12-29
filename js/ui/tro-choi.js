@@ -7,6 +7,8 @@ export const TRO = [
   { mon: 'toan', id: 'ghep-cap', kieu: 'toan', ten: 'Ghép phép tính', mo: 'Tìm phép tính và kết quả', hinh: '🧩', mau: '#7B61FF' },
   { mon: 'toan', id: 'cuu-chuong', ten: 'Bảng cửu chương', mo: 'Xem và luyện nhân, chia', hinh: '🔢', mau: '#F26B21', lop: [2, 3, 4, 5] },
   { mon: 'toan', id: 'tap-to', kieu: 'so', ten: 'Tập viết số', mo: 'Tô số 0 đến 9 trên ô li', hinh: '✍', mau: '#119C72', lop: [1, 2] },
+  { mon: 'tiengViet', id: 'danh-van', ten: 'Đánh vần, chọn hình', mo: 'Ba cấp, tới từ ghép', hinh: '🔤', mau: '#7B61FF', lop: [1, 2] },
+  { mon: 'tiengViet', id: 'chinh-ta', ten: 'Luyện chính tả', mo: 'c/k, g/gh, ng/ngh, ch/tr…', hinh: '✍', mau: '#c97700', lop: [1, 2, 3] },
   { mon: 'tiengViet', id: 'nhan-biet', ten: 'Bé nhận biết', mo: 'Xem ảnh, nghe tên, đố tìm', hinh: '🐶', mau: '#2F7BE0', lop: [1, 2] },
   { mon: 'tiengViet', id: 'tap-to', kieu: 'chu', ten: 'Tập viết chữ', mo: 'Tô chữ viết tay trên ô li', hinh: '✍', mau: '#119C72', lop: [1, 2] },
   { mon: 'tiengViet', id: 'ghep-cap', kieu: 'traiNghia', ten: 'Ghép từ trái nghĩa', mo: 'Tìm hai từ ngược nghĩa', hinh: '🧩', mau: '#D93A55' },

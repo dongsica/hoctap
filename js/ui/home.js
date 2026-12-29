@@ -49,6 +49,8 @@ export function trangChu(app) {
           </a>`).join('')}
       </div>
       ${tienDo.lop <= 2 ? `<a class="the goc-doc" href="#/tro/nhan-biet">${hinh('🐶', 'bieu-tuong')}<span><b>Bé nhận biết</b><small>Xem ảnh, nghe tên, đố tìm</small></span></a>` : ''}
+      ${tienDo.lop <= 2 ? `<a class="the goc-doc" href="#/tro/danh-van">${hinh('🔤', 'bieu-tuong')}<span><b>Đánh vần, chọn hình</b><small>Từ tiếng đơn tới từ ghép</small></span></a>` : ''}
+      ${tienDo.lop <= 3 ? `<a class="the goc-doc" href="#/tro/chinh-ta">${hinh('✍', 'bieu-tuong')}<span><b>Luyện chính tả</b><small>c/k, g/gh, ng/ngh, ch/tr…</small></span></a>` : ''}
       <a class="the goc-doc" href="#/doc">${hinh('📖', 'bieu-tuong')}<span><b>Tập đọc</b><small>${tienDo.docSai.filter(x => x.hen <= homNay).length ? 'Có tiếng cần đọc lại' : 'Đọc bài, học thuộc ca dao'}</small></span></a>
       ${thanhMuc(tienDo)}
       ${goiY ? `<section class="the goi-y"><p>${goiY > lop0 ? 'Con làm tốt quá!' : 'Mấy buổi này hơi khó với con.'} Thử mức <b>${TEN_MUC[goiY - 1]}</b> nhé?</p><button type="button" class="nut chinh" id="doi-muc">Đổi mức</button></section>` : ''}
