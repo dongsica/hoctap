@@ -107,6 +107,7 @@ export function trangPhuHuynh(app) {
       <h2>Sao lưu</h2>
       <p class="mo">Trình duyệt có thể tự xoá tiến độ. Nên xuất file mỗi tuần một lần.</p>
       <button class="nut rong" id="xuat">Xuất file sao lưu</button>
+      <a class="nut rong" href="#/nguon">Nguồn và giấy phép</a><a class="nut rong" href="#/bat-dau">Trang giới thiệu</a>
       <label class="nut rong">Nhập file sao lưu <input type="file" id="nhap" accept=".json,application/json" hidden></label>
     </section>
     </div>

@@ -1,4 +1,7 @@
-import { doc, ghi, chonBe, themBe, xoaBe } from './storage.js';
+import { doc, ghi, chonBe, themBe, xoaBe, dsBe, theBe } from './storage.js';
+import { trangChao } from './ui/chao.js';
+import { trangQua } from './ui/qua.js';
+import { coMa } from './ui/khoa.js';
 import { TEP_DU_LIEU, gop } from './data.js';
 import { dungKhung } from './ui/shell.js';
 import { trangChu } from './ui/home.js';
@@ -18,7 +21,7 @@ import { dongHuongDan, thongBao } from './ui/lucian2.js';
 import { theoDoiHinh } from './ui/hinh.js';
 
 const goc = document.getElementById('app');
-const TRANG = { '': trangChu, 'ho-so': trangHoSo, doc: trangDoc, 'bat-dau': trangBatDau, mon: trangMon, hoc: trangHoc, 'nhan-dan': trangNhanDan, 'phu-huynh': trangPhuHuynh, nguon: trangNguon, 'ban-do': trangBanDo, vuon: trangVuon, 'tro-choi': trangTroChoi, tro: trangTro };
+const TRANG = { '': trangChu, 'ho-so': trangHoSo, doc: trangDoc, 'bat-dau': trangBatDau, mon: trangMon, chao: trangChao, qua: trangQua, hoc: trangHoc, 'nhan-dan': trangNhanDan, 'phu-huynh': trangPhuHuynh, nguon: trangNguon, 'ban-do': trangBanDo, vuon: trangVuon, 'tro-choi': trangTroChoi, tro: trangTro };
 
 // Mỗi trò chơi là một module riêng trong js/tro/, chỉ tải khi mở.
 async function trangTro(app, ten, kieu) {
@@ -51,16 +54,19 @@ const app = {
     const [trang, thamSo, kieu] = location.hash.slice(2).split('/');
     window.speechSynthesis?.cancel();
     dongHuongDan();
-    // Chưa cài đặt lần đầu thì vào trang bắt đầu trước.
-    if (!app.tienDo.daBatDau && !['bat-dau', 'nguon', 'ho-so'].includes(trang)) { location.hash = '#/bat-dau'; return; }
+    // Chưa có bé nào thì chào mừng; hồ sơ đang trống thì tạo bé.
+    const coBe = dsBe().ds.some(id => theBe(id).xong);
+    if (!coBe && !['chao', 'nguon', 'bat-dau'].includes(trang)) { location.hash = '#/chao'; return; }
+    if (coBe && !app.tienDo.daBatDau && !['chao', 'ho-so', 'nguon', 'bat-dau', 'phu-huynh'].includes(trang)) { location.hash = '#/chao/them'; return; }
     app.nen();
     // Tầng lớp để giao diện đổi theo tuổi.
     document.body.dataset.lop = app.tienDo.lop;
-    document.body.classList.toggle('dang-hoc', trang === 'hoc' || trang === 'ho-so' || !app.tienDo.daBatDau);
+    document.body.classList.toggle('dang-hoc', ['hoc', 'ho-so', 'chao'].includes(trang) || !app.tienDo.daBatDau);
+    document.body.classList.toggle('onboarding', trang === 'chao');
     document.body.classList.toggle('chon-be', trang === 'ho-so');
     chonMenu();
     // Phần của bố mẹ (kể cả cài đặt lại hồ sơ và in phiếu) phải qua mã; ra ngoài là khoá lại.
-    const canKhoa = trang === 'phu-huynh' || (trang === 'tro' && thamSo === 'in-phieu') || (trang === 'bat-dau' && app.tienDo.daBatDau);
+    const canKhoa = trang === 'phu-huynh' || (trang === 'tro' && thamSo === 'in-phieu') || (trang === 'bat-dau' && app.tienDo.daBatDau) || (trang === 'chao' && thamSo === 'them' && coMa());
     if (!canKhoa) app.moKhoa = false;
     if (canKhoa && !app.moKhoa) trangKhoa(app, () => { app.moKhoa = true; app.ve(); });
     else (TRANG[trang] || trangChu)(app, thamSo, kieu);
@@ -71,6 +77,14 @@ const app = {
     goc.classList.add('vao');
   }
 };
+
+// Màn chờ mờ dần rồi bỏ.
+function anCho() {
+  const cho = document.getElementById('cho');
+  if (!cho) return;
+  cho.classList.add('tat');
+  setTimeout(() => cho.remove(), 400);
+}
 
 async function khoiDong() {
   theoDoiHinh();
@@ -89,7 +103,9 @@ async function khoiDong() {
     // Mở app là chọn bé trước.
     if (['', '#', '#/'].includes(location.hash)) history.replaceState(null, '', '#/ho-so');
     app.ve();
+    anCho();
   } catch {
+    anCho();
     goc.innerHTML = '<p>Không tải được câu hỏi. Hãy kết nối mạng rồi mở lại.</p>';
   }
 }

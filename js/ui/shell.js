@@ -1,6 +1,7 @@
 // Thanh bên cho máy tính (Lucian #417) và thanh dock dính đáy cho điện thoại.
 // Lucian UX/UI Prompt #417 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/
 import { ICON } from './icons.js';
+import { IG } from './hinh-game.js';
 import { mam } from './mascot.js';
 import { monDangXem } from '../tro/chung.js';
 
@@ -8,11 +9,9 @@ import { monDangXem } from '../tro/chung.js';
 const MUC = [
   ['#/', 'nha', 'Trang nhà', 'Nhà'],
   ['#/mon/toan', 'toan', 'Toán', 'Toán'],
-  ['#/mon/tiengViet', 'tiengViet', 'Tiếng Việt', 'T.Việt'],
-  ['#/mon/tiengAnh', 'tiengAnh', 'Tiếng Anh', 'T.Anh'],
-  ['#/ban-do', 'banDo', 'Bản đồ', 'Bản đồ'],
-  ['#/vuon', 'vuon', 'Khu vườn'],
-  ['#/nhan-dan', 'nhanDan', 'Nhãn dán'],
+  ['#/mon/tiengViet', 'tiengViet', 'Tiếng Việt', 'Tiếng Việt'],
+  ['#/mon/tiengAnh', 'tiengAnh', 'Tiếng Anh', 'Tiếng Anh'],
+  ['#/qua', 'qua', 'Quà của con', 'Quà'],
   ['#/ho-so', 'themNguoi', 'Đổi bé'],
   ['#/phu-huynh', 'boMe', 'Bố mẹ'],
   ['#/bat-dau', 'huongDan', 'Hướng dẫn']
@@ -25,14 +24,14 @@ export function dungKhung(khung) {
         <div class="u417-hd"><span class="u417-mk">${mam()}</span><b class="u417-lb">Ôn cùng Mầm</b></div>
         <ul class="u417-nav">
           <li class="u417-pl" aria-hidden="true"></li>
-          ${MUC.map(([href, icon, ten]) => `<li><a class="u417-it" href="${href}" title="${ten}">${ICON[icon]}<span class="u417-lb">${ten}</span></a></li>`).join('')}
+          ${MUC.map(([href, icon, ten]) => `<li><a class="u417-it" href="${href}" title="${ten}">${IG[icon] || ICON[icon]}<span class="u417-lb">${ten}</span></a></li>`).join('')}
         </ul>
         <button class="u417-tg" type="button" aria-expanded="true" aria-label="Thu gọn menu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M7.5 2.5 4 6l3.5 3.5"/></svg></button>
       </aside>
     </div>`);
   khung.insertAdjacentHTML('beforeend', `
     <nav class="ux dock" aria-label="Menu dưới">
-      ${MUC.filter(m => m[3]).map(([href, icon, , ngan]) => `<a href="${href}">${ICON[icon]}<span>${ngan}</span></a>`).join('')}
+      ${MUC.filter(m => m[3]).map(([href, icon, , ngan]) => `<a href="${href}">${IG[icon]}<span>${ngan}</span></a>`).join('')}
     </nav>`);
 
   const ben = khung.querySelector('.u417'), tg = ben.querySelector('.u417-tg');
@@ -46,7 +45,7 @@ export function dungKhung(khung) {
   return function chon() {
     const hash = location.hash || '#/';
     // Đang ở trò chơi hay tập đọc thì vẫn sáng môn tương ứng.
-    const hien = hash.startsWith('#/doc') ? '#/mon/tiengViet' : hash.startsWith('#/tro/') && monDangXem() ? `#/mon/${monDangXem()}` : hash;
+    const hien = /^#\/(ban-do|vuon|nhan-dan)/.test(hash) ? '#/qua' : hash.startsWith('#/doc') ? '#/mon/tiengViet' : hash.startsWith('#/tro/') && monDangXem() ? `#/mon/${monDangXem()}` : hash;
     for (const a of khung.querySelectorAll('.u417-it, .dock a')) {
       if (a.getAttribute('href') === hien) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');

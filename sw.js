@@ -1,10 +1,11 @@
 // Ưu tiên mạng để luôn có bản mới; mất mạng thì dùng bản đã lưu.
-const KHO = 'on-bai-31';
+const KHO = 'on-bai-34';
 const TEP = [
   './',
   './index.html',
   './manifest.webmanifest',
   './css/app.css',
+  './css/game.css',
   './css/giaodien.css',
   './css/lucian.css',
   './css/lucian2.css',
@@ -44,8 +45,10 @@ const TEP = [
   './js/tro/xep-chu.js',
   './js/ui/ban-do.js',
   './js/ui/bao.js',
+  './js/ui/chao.js',
   './js/ui/dom.js',
   './js/ui/hinh-ds.js',
+  './js/ui/hinh-game.js',
   './js/ui/hinh.js',
   './js/ui/ho-so.js',
   './js/ui/home.js',
@@ -56,6 +59,7 @@ const TEP = [
   './js/ui/mascot.js',
   './js/ui/mon.js',
   './js/ui/parent.js',
+  './js/ui/qua.js',
   './js/ui/quiz.js',
   './js/ui/shell.js',
   './js/ui/sources.js',

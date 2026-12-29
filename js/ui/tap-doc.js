@@ -3,6 +3,7 @@ import { bao } from './bao.js';
 import { BAI_DOC, baiCuaLop } from '../doc/bai.js';
 import { esc } from './dom.js';
 import { hinh } from './hinh.js';
+import { IG } from './hinh-game.js';
 import { ICON } from './icons.js';
 import { coGiongViet, docTiengViet } from '../sound.js';
 import { ngay, congNgay } from '../srs.js';
@@ -36,7 +37,7 @@ function veDanhSach(app) {
       <h1>Tập đọc</h1>
       ${thanhMuc(tienDo)}
       ${den.length ? `<section class="the"><h2>Đọc lại các tiếng này</h2><p class="mo">Đọc to từng tiếng. Đọc đúng thì bấm dấu tích.</p>
-        <div class="tieng-lai">${den.map(x => `<span><b>${esc(x.tu)}</b><button type="button" data-dung="${esc(x.tu)}" aria-label="Đọc đúng ${esc(x.tu)}">✓</button></span>`).join('')}</div></section>` : ''}
+        <div class="tieng-lai">${den.map(x => `<span><b>${esc(x.tu)}</b><button type="button" data-dung="${esc(x.tu)}" aria-label="Đọc đúng ${esc(x.tu)}">${IG.xong}</button></span>`).join('')}</div></section>` : ''}
       <h2>Bài đọc</h2>
       <div class="luoi-the">${ds.filter(b => b.loai !== 'tho' && b.muc === muc).map(the).join('')}</div>
       <h2>Ca dao</h2>

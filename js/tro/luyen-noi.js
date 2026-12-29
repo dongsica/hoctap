@@ -4,6 +4,7 @@ import { bao } from '../ui/bao.js';
 import { dauTrang, tronMang, tuVung, thuongSao } from './chung.js';
 import { esc } from '../ui/dom.js';
 import { ICON } from '../ui/icons.js';
+import { IG } from '../ui/hinh-game.js';
 import { coGiongViet, docTiengViet, docTiengAnh } from '../sound.js';
 import { capNhatTieng } from '../ui/tap-doc.js';
 import { ngay } from '../srs.js';
@@ -46,7 +47,7 @@ export function trang(app, tieng) {
         <button type="button" class="ln-ghi" data-ghi aria-pressed="false">🎤 <span>Bấm rồi nói</span></button>
         <button type="button" class="nut" data-nghe hidden>▶ Nghe con nói</button>
         <p class="mo" role="status" data-bao></p>
-        <div class="hang ln-cham"><span>Bố mẹ chấm:</span><button type="button" class="nut chinh" data-cham="1">✓ Đọc đúng</button><button type="button" class="nut" data-cham="0">Cần đọc lại</button></div>
+        <div class="hang ln-cham"><span>Bố mẹ chấm:</span><button type="button" class="nut chinh" data-cham="1">${IG.xong} Đọc đúng</button><button type="button" class="nut" data-cham="0">Cần đọc lại</button></div>
       </section>
       <p class="mo">Lượt ${i + 1}/${ds.length} · Tiếng ghi âm chỉ ở trên máy này, không gửi đi đâu.</p></div>`;
     const goc = app.goc.querySelector('.luyen-noi'), ghi = goc.querySelector('[data-ghi]'), nghe = goc.querySelector('[data-nghe]'), bao = goc.querySelector('[data-bao]');

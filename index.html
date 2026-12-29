@@ -22,9 +22,23 @@
   <link rel="stylesheet" href="css/tro/cuu-chuong.css">
   <link rel="stylesheet" href="css/tro/tap-to.css">
   <link rel="stylesheet" href="css/tro/in-phieu.css">
+  <link rel="stylesheet" href="css/game.css">
+  <style>
+    #cho { position: fixed; z-index: 99; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; background: linear-gradient(#bfe6ff, #eaf8ff 60%, #d8f2c4); color: #1f3d2b; font: 900 26px Roboto, system-ui, sans-serif; transition: opacity .35s; }
+    #cho.tat { opacity: 0; pointer-events: none; }
+    #cho svg { width: 132px; animation: cho-nhun 1s ease-in-out infinite; }
+    #cho p { display: flex; gap: 9px; margin: 0; } #cho p i { width: 13px; height: 13px; border-radius: 50%; background: #2fbf71; animation: cho-nhun .9s ease-in-out infinite; }
+    #cho p i:nth-child(2) { animation-delay: .15s; } #cho p i:nth-child(3) { animation-delay: .3s; }
+    @keyframes cho-nhun { 50% { transform: translateY(-10px); } }
+    @media (prefers-reduced-motion: reduce) { #cho * { animation: none !important; } }
+  </style>
 </head>
 <body>
-  <div class="khung"><main id="app"><p>Đang mở…</p></main></div>
+  <div id="cho" aria-hidden="true">
+    <svg viewBox="0 0 120 120"><path d="M60 34V20" stroke="#2f9e63" stroke-width="6" stroke-linecap="round"/><path d="M60 24C48 4 26 6 18 14c8 18 28 20 42 10z" fill="#3fc47c"/><path d="M60 24C68 8 88 6 100 14c-8 16-26 20-40 10z" fill="#7fdc8a"/><ellipse cx="60" cy="74" rx="42" ry="40" fill="#ffd35a"/><ellipse cx="45" cy="68" rx="6" ry="8" fill="#3a2418"/><ellipse cx="75" cy="68" rx="6" ry="8" fill="#3a2418"/><path d="M48 84q12 16 24 0z" fill="#5a2a1c"/></svg>
+    <span>Ôn bài cùng Mầm</span><p><i></i><i></i><i></i></p>
+  </div>
+  <div class="khung"><main id="app"></main></div>
   <noscript>Ứng dụng cần bật JavaScript.</noscript>
   <script type="module" src="js/app.js"></script>
 </body>

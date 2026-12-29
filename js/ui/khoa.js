@@ -22,7 +22,8 @@ export function trangKhoa(app, xong) {
   function ve(loi = '') {
     h.textContent = TIEU_DE[buoc];
     bao.textContent = loi || (buoc === 'quen' ? `${bai[0]} × ${bai[1]} = ?` : buoc === 'dat' ? 'Để con không tự đổi lớp hay xoá hồ sơ.' : '');
-    man.textContent = buoc === 'quen' ? so || '?' : '●'.repeat(so.length) + '○'.repeat(4 - so.length);
+    if (buoc === 'quen') man.textContent = so || '?';
+    else man.innerHTML = [0, 1, 2, 3].map(k => `<i class="${k < so.length ? 'day' : ''}"></i>`).join('');
     goc.querySelector('[data-ok]').hidden = buoc !== 'quen';
     goc.querySelector('[data-quen]').hidden = buoc !== 'mo';
   }
