@@ -15,11 +15,15 @@ export const NHOM = [
   { id: 'hoinga', ten: 'dấu hỏi hay ngã', meo: 'Đọc to: dấu ngã lên giọng gãy giữa chừng, dấu hỏi hạ rồi mới lên.', cap: 'quyển vở/quyển vỡ,vỡ bát/vở bát,suy nghĩ/suy nghỉ,nghỉ ngơi/nghĩ ngơi,con thỏ/con thõ,cái mũ/cái mủ,quả ổi/quả ỗi,bữa cơm/bửa cơm,cửa sổ/cữa sỗ,sữa chua/sửa chua,sửa xe/sữa xe,con hổ/con hỗ,cái võng/cái vỏng,dễ dàng/dể dàng,chăm chỉ/chăm chĩ,gỗ lim/gổ lim' }
 ].map(n => ({ ...n, cap: n.cap.split(',').map(x => x.split('/')) }));
 
+// Mỗi lớp chỉ thấy phần vừa sức.
+export const NHOM_LOP = { 1: ['ck', 'ggh', 'ngngh'], 2: ['ck', 'ggh', 'ngngh', 'chtr', 'sx'], 3: ['chtr', 'sx', 'ln', 'hoinga'] };
+
 export function trang(app, chon) {
-  const nhom = NHOM.find(n => n.id === chon);
+  const cuaLop = NHOM.filter(n => (NHOM_LOP[app.tienDo.lop] || []).includes(n.id));
+  const nhom = cuaLop.find(n => n.id === chon);
   if (!nhom) {
-    app.goc.innerHTML = `<div class="ux tro chinh-ta">${dauTrang('Luyện chính tả')}<div class="luoi-the">${NHOM.map((n, k) =>
-      `<a class="the-to" href="#/tro/chinh-ta/${n.id}" style="--m:${k < 3 ? '#119C72' : k < 5 ? '#2F7BE0' : '#D93A55'}"><b>${n.ten}</b><small>${k < 3 ? 'Mới đánh vần' : k < 5 ? 'Đọc khá rồi' : 'Nâng cao'}</small></a>`).join('')}</div></div>`;
+    app.goc.innerHTML = `<div class="ux tro chinh-ta">${dauTrang('Luyện chính tả')}<div class="luoi-the">${cuaLop.map((n, k) =>
+      `<a class="the-to" href="#/tro/chinh-ta/${n.id}" style="--m:${['#119C72', '#2F7BE0', '#D93A55'][k % 3]}"><b>${n.ten}</b><small>10 từ một lượt</small></a>`).join('')}</div></div>`;
     return;
   }
   const hang = tronMang(nhom.cap).slice(0, SO_CAU);

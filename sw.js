@@ -1,5 +1,5 @@
 // Ưu tiên mạng để luôn có bản mới; mất mạng thì dùng bản đã lưu.
-const KHO = 'on-bai-26';
+const KHO = 'on-bai-28';
 const TEP = [
   './',
   './index.html',
@@ -37,6 +37,7 @@ const TEP = [
   './js/tro/danh-van.js',
   './js/tro/ghep-cap.js',
   './js/tro/in-phieu.js',
+  './js/tro/luyen-noi.js',
   './js/tro/nhan-biet.js',
   './js/tro/tap-to.js',
   './js/tro/the-tu.js',
@@ -214,6 +215,7 @@ const TEP = [
   './icons/e/1fa86.svg',
   './icons/e/1fa91.svg',
   './icons/e/23f1.svg',
+  './icons/e/25b6.svg',
   './icons/e/2600.svg',
   './icons/e/2601.svg',
   './icons/e/26aa.svg',

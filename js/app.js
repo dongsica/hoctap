@@ -53,6 +53,8 @@ const app = {
     // Chưa cài đặt lần đầu thì vào trang bắt đầu trước.
     if (!app.tienDo.daBatDau && !['bat-dau', 'nguon', 'ho-so'].includes(trang)) { location.hash = '#/bat-dau'; return; }
     app.nen();
+    // Tầng lớp để giao diện đổi theo tuổi.
+    document.body.dataset.lop = app.tienDo.lop;
     document.body.classList.toggle('dang-hoc', trang === 'hoc' || trang === 'ho-so' || !app.tienDo.daBatDau);
     document.body.classList.toggle('chon-be', trang === 'ho-so');
     chonMenu();
@@ -62,6 +64,10 @@ const app = {
     if (canKhoa && !app.moKhoa) trangKhoa(app, () => { app.moKhoa = true; app.ve(); });
     else (TRANG[trang] || trangChu)(app, thamSo, kieu);
     window.scrollTo(0, 0);
+    // Hiện dần khi đổi trang.
+    goc.classList.remove('vao');
+    void goc.offsetWidth;
+    goc.classList.add('vao');
   }
 };
 

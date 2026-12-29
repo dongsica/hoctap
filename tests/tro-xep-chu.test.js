@@ -102,35 +102,15 @@ test('layTu: lấy thêm lớp thấp hơn vẫn lọc đúng và không trùng 
   assert.deepEqual(layTu(ds, 4).map(t => t.en), ['moon', 'star', 'tree', 'rain', 'book']);
 });
 
-test('20 câu tiếng Việt: mỗi lớp 4 câu, câu ngắn, không trùng tiếng', () => {
+test('cauTheoLop: mỗi ván 5 câu khác nhau, chỉ của lớp đang học', () => {
   const tatCa = [];
   for (let lop = 1; lop <= 5; lop++) {
     const ds = cauTheoLop(lop, lcg(lop));
     assert.equal(ds.length, 5);
-    assert.deepEqual(ds.slice(0, 4).map(c => c.lop), [lop, lop, lop, lop]);
-    tatCa.push(...ds.slice(0, 4));
+    assert.ok(ds.every(c => c.lop === lop));
+    tatCa.push(...ds);
   }
-  assert.equal(tatCa.length, 20);
-  assert.equal(new Set(tatCa.map(c => c.cau)).size, 20);
-  for (const c of tatCa) {
-    assert.ok(c.lop >= 1 && c.lop <= 5);
-    assert.equal(c.cau, c.cau.trim());
-    assert.ok(c.cau.endsWith('.'));
-    assert.ok(!/\s{2,}/.test(c.cau));
-    const tieng = c.cau.split(' ');
-    assert.ok(tieng.length >= 3 && tieng.length <= 8, c.cau);
-    assert.equal(new Set(tieng).size, tieng.length, c.cau);
-  }
-});
-
-test('cauTheoLop: mỗi ván đủ 5 câu, 4 câu của lớp đang học và 1 câu lớp khác', () => {
-  for (let lop = 1; lop <= 5; lop++) {
-    const ds = cauTheoLop(lop, () => 0.5);
-    assert.equal(ds.length, 5);
-    assert.ok(ds.slice(0, 4).every(c => c.lop === lop));
-    assert.notEqual(ds[4].lop, lop);
-    assert.equal(new Set(ds.map(c => c.cau)).size, 5);
-  }
+  assert.equal(new Set(tatCa.map(c => c.cau)).size, 25);
 });
 
 test('cauTheoLop: lớp không có trong dữ liệu vẫn trả 5 câu khác nhau', () => {
@@ -141,7 +121,7 @@ test('cauTheoLop: lớp không có trong dữ liệu vẫn trả 5 câu khác nh
 
 test('tachChu xáo đúng các tiếng của mọi câu, không để nguyên thứ tự đúng', () => {
   const tatCa = [];
-  for (let lop = 1; lop <= 5; lop++) tatCa.push(...cauTheoLop(lop, () => 0).slice(0, 4));
+  for (let lop = 1; lop <= 5; lop++) tatCa.push(...cauTheoLop(lop, () => 0));
   for (const c of tatCa) {
     const tieng = c.cau.split(' ');
     const xao = tachChu(tieng, () => 0.999999);

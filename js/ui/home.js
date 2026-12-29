@@ -30,6 +30,28 @@ export function trangChu(app) {
   const be = theBe(dsBe().chon);
   const goiY = goiYMuc(tienDo), lop0 = tienDo.muc;
   const phu = { toan: `Lớp ${lop} · học kì ${Number(tienDo.hocKi)}`, tiengViet: 'Đọc và viết đúng', tiengAnh: 'Nghe và chọn' };
+  const the = (href, e, ten, mo) => `<a class="the goc-doc" href="${href}">${hinh(e, 'bieu-tuong')}<span><b>${ten}</b><small>${mo}</small></span></a>`;
+  const tapDoc = the('#/doc', '📖', 'Tập đọc', tienDo.docSai.filter(x => x.hen <= homNay).length ? 'Có tiếng cần đọc lại' : 'Đọc bài, học thuộc ca dao');
+  const noi = the('#/tro/luyen-noi', '🎤', 'Luyện nói', 'Nghe mẫu, ghi âm, nghe lại');
+  const chinhTa = the('#/tro/chinh-ta', '✍', 'Luyện chính tả', lop === 3 ? 'ch/tr, s/x, l/n, hỏi/ngã' : 'c/k, g/gh, ng/ngh…');
+  const danhVan = the('#/tro/danh-van', '🔤', 'Đánh vần, chọn hình', 'Từ tiếng đơn tới từ ghép');
+  const GOC = {
+    1: [danhVan, the('#/tro/nhan-biet', '🐶', 'Bé nhận biết', 'Xem ảnh, nghe tên, đố tìm'), the('#/tro/tap-to/chu', '✏️', 'Tập viết chữ', 'Tô chữ trên ô li'), chinhTa, noi, tapDoc],
+    2: [chinhTa, tapDoc, noi, danhVan, the('#/tro/nhan-biet', '🐶', 'Bé nhận biết', 'Xem ảnh, nghe tên, đố tìm')],
+    3: [chinhTa, tapDoc, noi],
+    4: [tapDoc, noi],
+    5: [tapDoc, noi]
+  };
+  const gocHoc = `<div class="goc-luoi">${(GOC[lop] || GOC[2]).join('')}</div>`;
+  const baMon = `<div class="ba-mon">
+        ${Object.entries(MON).map(([id, ten]) => `
+          <a class="mon ${id}" href="#/hoc/${id}">
+            <span class="hinh-mon">${hinh(HINH_MON[id])}</span>
+            <b>${ten}</b>
+            <small>${canOn(id) ? `${canOn(id)} câu đang chờ ôn lại` : phu[id]}</small>
+            <span class="di">Học ${ICON.choi}</span>
+          </a>`).join('')}
+      </div>`;
   goc.innerHTML = `
     <div class="ux nha">
       <header class="chao">
@@ -39,19 +61,7 @@ export function trangChu(app) {
         <span class="diem">${hinh('⭐')} ${Number(tienDo.sao)}</span>
         <a class="nut nho bome" href="#/phu-huynh" aria-label="Dành cho bố mẹ">${ICON.boMe}<span>Bố mẹ</span></a>
       </header>
-      <div class="ba-mon">
-        ${Object.entries(MON).map(([id, ten]) => `
-          <a class="mon ${id}" href="#/hoc/${id}">
-            <span class="hinh-mon">${hinh(HINH_MON[id])}</span>
-            <b>${ten}</b>
-            <small>${canOn(id) ? `${canOn(id)} câu đang chờ ôn lại` : phu[id]}</small>
-            <span class="di">Học ${ICON.choi}</span>
-          </a>`).join('')}
-      </div>
-      ${tienDo.lop <= 2 ? `<a class="the goc-doc" href="#/tro/nhan-biet">${hinh('🐶', 'bieu-tuong')}<span><b>Bé nhận biết</b><small>Xem ảnh, nghe tên, đố tìm</small></span></a>` : ''}
-      ${tienDo.lop <= 2 ? `<a class="the goc-doc" href="#/tro/danh-van">${hinh('🔤', 'bieu-tuong')}<span><b>Đánh vần, chọn hình</b><small>Từ tiếng đơn tới từ ghép</small></span></a>` : ''}
-      ${tienDo.lop <= 3 ? `<a class="the goc-doc" href="#/tro/chinh-ta">${hinh('✍', 'bieu-tuong')}<span><b>Luyện chính tả</b><small>c/k, g/gh, ng/ngh, ch/tr…</small></span></a>` : ''}
-      <a class="the goc-doc" href="#/doc">${hinh('📖', 'bieu-tuong')}<span><b>Tập đọc</b><small>${tienDo.docSai.filter(x => x.hen <= homNay).length ? 'Có tiếng cần đọc lại' : 'Đọc bài, học thuộc ca dao'}</small></span></a>
+      ${tienDo.lop === 1 ? gocHoc + baMon : baMon + gocHoc}
       ${thanhMuc(tienDo)}
       ${goiY ? `<section class="the goi-y"><p>${goiY > lop0 ? 'Con làm tốt quá!' : 'Mấy buổi này hơi khó với con.'} Thử mức <b>${TEN_MUC[goiY - 1]}</b> nhé?</p><button type="button" class="nut chinh" id="doi-muc">Đổi mức</button></section>` : ''}
       ${tienDo.nhatKy.length ? '' : '<p><a class="nut rong" href="#/hoc/do">Chưa biết chọn mức nào? Làm thử 10 câu</a></p>'}

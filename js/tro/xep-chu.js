@@ -32,27 +32,24 @@ export function layTu(dsDang, lop, toiDaChu = 8) {
   return ket;
 }
 
-// 20 câu tiếng Việt tự soạn, CHƯA ĐƯỢC NGƯỜI DUYỆT. Mỗi lớp 4 câu, các tiếng trong câu không trùng nhau.
+// 25 câu tiếng Việt tự soạn, CHƯA ĐƯỢC NGƯỜI DUYỆT. Mỗi lớp 5 câu, các tiếng trong câu không trùng nhau.
 const CAU_VIET = [
   { lop: 1, cau: 'Bé Lan đang hát.' }, { lop: 1, cau: 'Chú chó đang chạy.' },
-  { lop: 1, cau: 'Mẹ đang nấu cơm.' }, { lop: 1, cau: 'Trời đang mưa to.' },
+  { lop: 1, cau: 'Mẹ đang nấu cơm.' }, { lop: 1, cau: 'Trời đang mưa to.' }, { lop: 1, cau: 'Bà cho bé quả na.' },
   { lop: 2, cau: 'Bạn Nam đang vẽ tranh.' }, { lop: 2, cau: 'Thầy Hùng đang giảng bài.' },
-  { lop: 2, cau: 'Đàn cá đang bơi lội.' }, { lop: 2, cau: 'Gió thu thổi rất mát.' },
+  { lop: 2, cau: 'Đàn cá đang bơi lội.' }, { lop: 2, cau: 'Gió thu thổi rất mát.' }, { lop: 2, cau: 'Em tưới cây giúp mẹ.' },
   { lop: 3, cau: 'Chúng em đang tập thể dục.' }, { lop: 3, cau: 'Bác nông dân đang gặt lúa.' },
-  { lop: 3, cau: 'Mặt trời đang nhô lên.' }, { lop: 3, cau: 'Học sinh đang làm bài kiểm tra.' },
+  { lop: 3, cau: 'Mặt trời đang nhô lên.' }, { lop: 3, cau: 'Học sinh đang làm bài kiểm tra.' }, { lop: 3, cau: 'Đàn chim bay về tổ ấm.' },
   { lop: 4, cau: 'Thư viện trường em có nhiều sách hay.' }, { lop: 4, cau: 'Lan đang chăm sóc vườn hoa.' },
-  { lop: 4, cau: 'Chú bộ đội đang đứng gác.' }, { lop: 4, cau: 'Bà đang kể chuyện cổ tích.' },
+  { lop: 4, cau: 'Chú bộ đội đang đứng gác.' }, { lop: 4, cau: 'Bà đang kể chuyện cổ tích.' }, { lop: 4, cau: 'Những bông lúa uốn cong trĩu hạt.' },
   { lop: 5, cau: 'Các bạn đang chuẩn bị bài thi.' }, { lop: 5, cau: 'Vườn nhà em có nhiều cây ăn quả.' },
-  { lop: 5, cau: 'Học sinh lớp em đang tập làm văn.' }, { lop: 5, cau: 'Cả lớp đang bảo vệ môi trường.' }
+  { lop: 5, cau: 'Học sinh lớp em đang tập làm văn.' }, { lop: 5, cau: 'Cả lớp đang bảo vệ môi trường.' }, { lop: 5, cau: 'Đọc sách giúp chúng ta mở rộng hiểu biết.' }
 ];
 
-// Mỗi lớp có 4 câu; lấy thêm câu lớp dưới (lớp 1 thì lấy lớp trên) cho đủ 5 câu một ván.
+// Mỗi ván chỉ dùng câu của đúng lớp đang học, không mượn lớp khác.
 export function cauTheoLop(lop, ngauNhien = Math.random) {
-  const n = Number(lop), cua = CAU_VIET.filter(c => c.lop === n);
-  let khac = CAU_VIET.filter(c => c.lop === n - 1);
-  if (!khac.length) khac = CAU_VIET.filter(c => c.lop === n + 1);
-  if (khac.length < 5 - cua.length) khac = CAU_VIET.filter(c => c.lop !== n);
-  return [...cua, ...tronMang(khac, ngauNhien).slice(0, Math.max(0, 5 - cua.length))];
+  const cua = CAU_VIET.filter(c => c.lop === Number(lop));
+  return tronMang(cua.length ? cua : CAU_VIET, ngauNhien).slice(0, 5);
 }
 
 export function trang(app, chonKieu) {

@@ -189,3 +189,34 @@ body.chon-be .khung { padding-bottom: 24px; }
 .ct-hai button { margin: 0; min-height: 120px; border: 3px solid transparent; font: inherit; font-size: clamp(24px, 7vw, 36px); font-weight: 800; color: var(--ux-ink); cursor: pointer; }
 .ct-hai .dung { border-color: #119C72; background: #e1f4ee; color: #0b5c43; }
 .ct-hai .sai { border-color: #D93A55; opacity: .55; }
+
+/* Tầng theo lớp */
+.goc-luoi { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 14px 0; }
+.goc-luoi > .goc-doc { margin: 0; }
+body[data-lop="1"] .nha .goc-luoi b { font-size: 21px; }
+body[data-lop="1"] .nha .goc-luoi .hinh, body[data-lop="1"] .nha .goc-luoi .bieu-tuong { width: 56px; height: 56px; }
+body[data-lop="1"] .hoc .cauhoi { font-size: 30px; }
+
+/* Luyện nói */
+.ln-tieng [aria-current] { background: var(--ux-accent-soft); }
+.ln-the { text-align: center; display: grid; justify-items: center; gap: 14px; }
+.ln-chu { margin: 0; font-size: clamp(40px, 12vw, 64px); font-weight: 800; } .ln-chu.dai { font-size: clamp(24px, 6vw, 36px); }
+.ln-ghi { min-height: 72px; padding: 0 28px; border: 0; border-radius: 99px; background: #D93A55; color: #fff; font: inherit; font-size: 20px; font-weight: 800; cursor: pointer; }
+.ln-ghi[aria-pressed="true"] { animation: ln-dap 1.2s infinite; }
+.ln-cham { justify-content: center; align-items: center; flex-wrap: wrap; }
+
+/* Chuyển động: chỉ mờ dần và nhích nhẹ, không xô lệch bố cục */
+@media (prefers-reduced-motion: no-preference) {
+  #app.vao > * { animation: vao .28s ease-out; }
+  .goc-doc, .the-to, .mon, .nb-o, .ct-hai button, .ln-ghi { transition: transform .15s ease, box-shadow .15s ease, background-color .2s, border-color .2s, opacity .2s; }
+  .goc-doc:active, .the-to:active, .mon:active, .nb-o:active, .ct-hai button:active, .ln-ghi:active { transform: scale(.96); }
+  .ct-hai .dung, .nb-o.dung { animation: nay .4s ease; }
+  .ct-hai .sai, .nb-o.sai { animation: lac .35s ease; }
+  .dv-buoc span { animation: vao .3s ease-out backwards; }
+  .dv-buoc span:nth-child(2) { animation-delay: .25s; } .dv-buoc span:nth-child(3) { animation-delay: .5s; }
+  .dv-buoc span:nth-child(4) { animation-delay: .75s; } .dv-buoc span:nth-child(5) { animation-delay: 1s; }
+}
+@keyframes vao { from { opacity: 0; transform: translateY(8px); } }
+@keyframes nay { 50% { transform: scale(1.06); } }
+@keyframes lac { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+@keyframes ln-dap { 50% { box-shadow: 0 0 0 10px rgba(217, 58, 85, .2); } }
