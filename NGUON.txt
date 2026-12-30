@@ -117,7 +117,14 @@ DATA_SOURCES.md
 - Làm quen tiếng Anh lớp 1–2 (trích, có lược bớt, truy cập 2026-12-29):
   https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-lam-quen-tieng-anh-lop-1-va-lop-2-1398
 - Câu Tiếng Việt và Tiếng Anh nằm trong `data/tieng-viet.json` và `data/tieng-anh.json`, tự soạn.
-- **Chưa làm:** đối chiếu bản công báo gốc và các Thông tư 20/2021, 13/2022, 17/2025, 101/2026.
+### Đối chiếu bổ sung ngày 30/12/2026
+
+Đã đối chiếu một số yêu cầu theo lớp và tiến độ sách ở báo cáo rà soát. Chưa có thẩm định sư phạm cho toàn bộ câu hỏi. Ước lượng học kì chỉ áp dụng cho Toán.
+
+- [Bộ GD&ĐT, văn bản hợp nhất Chương trình giáo dục phổ thông](https://moet.gov.vn/content/vanban/Lists/VBPQ/Attachments/1483/vbhn-ttu-322018-202021-132022-ttbgddt.pdf)
+- [Phụ lục chương trình môn học, bản tra cứu](https://static3.luatvietnam.vn/genfile/contentmix/2018/12/26/noi-dung-mix-thong-tu-so-32-2018-tt-bgddt-110829.pdf)
+- [Thông tư 17/2025](https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2025-tt-bgddt-46255.htm) và [lộ trình ngoại ngữ theo Thông tư 101/2026](https://xaydungchinhsach.chinhphu.vn/thong-tu-so-101-2026-tt-bgddt-sua-doi-bo-sung-chuong-trinh-giao-duc-pho-thong-119261207131312543.htm).
+- [Quyết định 3588 về bộ sách dùng thống nhất](https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-3588-qd-bgddt-ve-bo-sach-giao-khoa-giao-duc-pho-thong-su-dung-thong-nhat-toan-quoc-119251227145448874.htm).
 
 ## Câu hỏi, lời giải, hình vẽ, icon
 
@@ -131,7 +138,7 @@ Lucian UX/UI Prompt, giấy phép MIT, © 2026 Seokwoooo, https://lucianlabs.dev
 
 ## Chương trình đã tham khảo cho lớp 3–5
 
-Chỉ đọc được bản tóm tắt trên trang của bên thứ ba (hoatieu.vn), chưa đối chiếu với văn bản gốc Thông tư 32/2018/TT-BGDĐT:
+Ghi chú của lần soạn ban đầu, trước đợt rà soát ngày 30/12/2026. Đã đọc bản tóm tắt trên trang của bên thứ ba (hoatieu.vn), chưa đối chiếu với văn bản gốc Thông tư 32/2018/TT-BGDĐT:
 
 - https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-tong-the-mon-toan-161480
 - https://hoatieu.vn/tai-lieu/yeu-cau-can-dat-mon-toan-lop-4-chuong-trinh-2018-224392
@@ -142,7 +149,7 @@ Câu hỏi đều tự soạn, không chép từ các trang này, và chưa đư
 
 ## Lớp 1
 
-Đọc phần lớp 1 trên bản sao của bên thứ ba, chưa đối chiếu văn bản gốc: các trang Toán và Ngữ văn ở mục trên, và
+Ghi chú lần soạn ban đầu. Đọc phần lớp 1 trên bản sao của bên thứ ba, chưa đối chiếu văn bản gốc: các trang Toán và Ngữ văn ở mục trên, và
 https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-lam-quen-tieng-anh-lop-1-va-lop-2-1398
 
 ## Hình SVG (lưu trong icons/)
