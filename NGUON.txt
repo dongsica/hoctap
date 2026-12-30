@@ -1,0 +1,289 @@
+LICENSE
+MIT License
+
+Copyright (c) 2026 dongsica
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+LICENSE-CONTENT
+Học liệu tự soạn của "Ôn bài cùng con" (thư mục data/, các đề bài, lời giải thích,
+gợi ý phụ huynh và hình vẽ) © 2026 dongsica, phát hành theo giấy phép
+Creative Commons Ghi công - Chia sẻ tương tự 4.0 Quốc tế (CC BY-SA 4.0).
+
+Toàn văn giấy phép: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Phần này không áp dụng cho trích dẫn yêu cầu cần đạt từ văn bản quy phạm pháp luật.
+Mã nguồn dùng giấy phép MIT, xem file LICENSE.
+
+
+icons/LICENSE-fluent.txt
+    MIT License
+
+    Copyright (c) Microsoft Corporation.
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE
+
+
+icons/LICENSE-lucide.txt
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+DATA_SOURCES.md
+# Nguồn dữ liệu
+
+## Chương trình học
+
+- Văn bản: Chương trình giáo dục phổ thông môn Toán, ban hành kèm Thông tư 32/2018/TT-BGDĐT (Bộ Giáo dục và Đào tạo).
+- Bản đã đọc (trang bên thứ ba, lớp 2, truy cập 2026-12-29):
+  https://navi.edu.vn/thu-vien/wp-content/uploads/2024/08/chuong-trinh-moi-gdpt-2018-mon-toan-lop-2.pdf
+- Dùng để: xác định dạng bài; trường `yeuCauCanDat` trong `data/toan/lop-2.json` là bản rút gọn.
+- Tiếng Việt lớp 2 (bản tóm lược, truy cập 2026-12-29):
+  https://lophocnguvan.com/chuong-trinh-giao-duc-pho-thong-2018-mon-ngu-van/
+- Làm quen tiếng Anh lớp 1–2 (trích, có lược bớt, truy cập 2026-12-29):
+  https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-lam-quen-tieng-anh-lop-1-va-lop-2-1398
+- Câu Tiếng Việt và Tiếng Anh nằm trong `tools/tao-noi-dung.js`, tự soạn.
+- **Chưa làm:** đối chiếu bản công báo gốc và các Thông tư 20/2021, 13/2022, 17/2025, 101/2026.
+
+## Câu hỏi, lời giải, hình vẽ, icon
+
+Tự soạn hoặc sinh bằng mã trong repo. Không chép sách giáo khoa, sách bài tập, trang đề thi.
+Chưa được giáo viên duyệt nên mang trạng thái `chua_kiem_tra`.
+
+## Thành phần giao diện
+
+Lucian UX/UI Prompt, giấy phép MIT, © 2026 Seokwoooo, https://lucianlabs.dev/uxui-prompt/
+Đã dùng và chỉnh lại: #025, #042, #044, #197, #425, #435, #436, #013, #015, #041, #093, #214, #386, #416, #417, #480, và file token màu (`css/tokens.css`).
+
+## Chương trình đã tham khảo cho lớp 3–5
+
+Chỉ đọc được bản tóm tắt trên trang của bên thứ ba (hoatieu.vn), chưa đối chiếu với văn bản gốc Thông tư 32/2018/TT-BGDĐT:
+
+- https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-tong-the-mon-toan-161480
+- https://hoatieu.vn/tai-lieu/yeu-cau-can-dat-mon-toan-lop-4-chuong-trinh-2018-224392
+- https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-tong-the-mon-ngu-van-161474
+- https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-mon-tieng-anh-1399
+
+Câu hỏi đều tự soạn, không chép từ các trang này, và chưa được người duyệt.
+
+## Lớp 1
+
+Đọc phần lớp 1 trên bản sao của bên thứ ba, chưa đối chiếu văn bản gốc: các trang Toán và Ngữ văn ở mục trên, và
+https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-lam-quen-tieng-anh-lop-1-va-lop-2-1398
+
+## Hình SVG (lưu trong icons/)
+
+| Bộ | Dùng làm | Tác giả | Giấy phép | Nguồn |
+|---|---|---|---|---|
+| Fluent Emoji (bản Color) | hình minh hoạ, `assets/hinh.bin` | Microsoft Corporation | MIT | https://github.com/microsoft/fluentui-emoji |
+| Lucide | icon nút và menu, `js/ui/icons.js` | Lucide Icons and Contributors | ISC | https://lucide.dev |
+
+Khóa trong `assets/hinh.bin` là mã Unicode của emoji. Toàn văn giấy phép: `icons/LICENSE-fluent.txt`, `icons/LICENSE-lucide.txt`.
+
+## Font
+
+Roboto, và Playwrite VN (chữ tập viết; TypeTogether, Veronika Burian, José Scaglione; https://github.com/googlefonts/Playwrite). Cả hai giấy phép SIL Open Font License 1.1, tải từ Google Fonts (fonts.googleapis.com) khi mở app.
+
+## Dữ liệu ngoài
+
+### Tatoeba (câu Anh – Việt)
+- Trang: https://tatoeba.org, tải ngày 2026-12-29 từ https://downloads.tatoeba.org/exports/per_language/
+- Tác giả: cộng đồng đóng góp Tatoeba. Giấy phép: CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/).
+- Dùng: bài "Đọc và viết câu" lớp 3–5. Mã từng câu nằm trong 	ools/cau-tatoeba.js.
+- Thay đổi: chỉ chọn một phần câu, ghép thành câu hỏi chọn nghĩa và xếp từ. Chưa có giáo viên duyệt.
+
+### New Dolch List (chỉ dùng để lọc)
+- Browne, C. và Culligan, B., CC BY-SA 4.0, https://www.newgeneralservicelist.com/new-dolch-list
+- Dùng để chọn câu có từ quen thuộc. Danh sách không được đóng gói vào app.
+
+OpenMoji chưa được tải về. Biểu tượng cảm xúc trong app là ký tự Unicode,
+hiển thị bằng phông chữ của máy người dùng.
+
+## Ảnh thật trong “Bé nhận biết”
+
+Wikimedia Commons; chỉ nhận ảnh thuộc phạm vi công cộng, CC0, CC BY, CC BY-SA. Đã thu nhỏ.
+Tác giả, giấy phép, trang gốc của từng ảnh: `assets/nhan-biet/NGUON.md` (ảnh gốc nằm trong `assets/anh.bin`).
+
+Bản thử Mầm đã biên tập lại câu nhắc giữ trật tự lớp 5 từ bộ câu Tatoeba. Nội dung đối chiếu và lời giải mới nằm trong tools/bien-tap.json.
+
+
+assets/nhan-biet/NGUON.md
+# Ảnh trong thư mục này
+
+Từ Wikimedia Commons, đã thu nhỏ. Mỗi ảnh giữ giấy phép riêng.
+
+| Tệp | Tác giả | Giấy phép | Trang gốc |
+|---|---|---|---|
+| bo.jpg | Kim Hansen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cow_(Fleckvieh_breed)_Oeschinensee_Slaunger_2009-07-07.jpg |
+| trau.jpg | Alexander Vasenin | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Water_buffalo_at_Rinca.jpg |
+| lon.jpg | kallerna | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_1.jpg |
+| ga.jpg | Andrei Niemimäki from Turku, Finland | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg |
+| vit.jpg | Martin Backert | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Amerikanische_Pekingenten_2013_01,_cropped.jpg |
+| ngong.jpg | Tomás Del Coro from Las Vegas, Nevada, USA | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Sunset_Park_-_Las_Vegas_(11044584144).jpg |
+| cho.jpg | gomagoti | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Adult_male_German_shepherd_dog_standing_at_the_beach_(retouched).jpg |
+| meo.jpg | Karin Langner-Bahmann , upload von Martin Bahmann | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg |
+| de.jpg | Kuebi = Armin Kübelbeck | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Hausziege_04.jpg |
+| cuu.jpg | Keith Weller | Public domain | https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg |
+| ngua.jpg | Nokota_Horses.jpg : François Marchal derivative work: Dana boomer ( talk ) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg |
+| tho.jpg | JM Ligero Loarte | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Rcdo.jpg |
+| chuot.jpg | Unknown author Unknown author (original) / Ilmari Karonen (editing) | Public domain | https://commons.wikimedia.org/wiki/File:Mouse_white_background.jpg |
+| voi.jpg | Giles Laurent | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg |
+| ho.jpg | Charles J. Sharp | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg |
+| su-tu.jpg | Giles Laurent | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg |
+| khi.jpg | Donald Hobern from Copenhagen, Denmark | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Macaca_mulatta_(22886604281).jpg |
+| gau.jpg | Yathin S Krishnappa | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg |
+| huou-cao-co.jpg | H. Zell | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Giraffa_camelopardalis_reticulata_01.JPG |
+| ngua-van.jpg | Yathin S Krishnappa | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg |
+| huou.jpg | USDA photo by Scott Bauer | Public domain | https://commons.wikimedia.org/wiki/File:White-tailed_deer.jpg |
+| cao.jpg | ClaudiaTen | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg |
+| gau-truc.jpg | J. Patrick Fischer | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG |
+| ha-ma.jpg | Muhammad Mahdi Karim | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg |
+| te-giac.jpg | Giles Laurent | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg |
+| ca-sau.jpg | Dewet | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:NileCrocodile.jpg |
+| rua.jpg | Childzy at en.wikipedia | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:A._gigantea_Aldabra_Giant_Tortoise.jpg |
+| ran.jpg | Rushenb | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Trimeresurus_sabahi_fucatus,_Banded_pit_viper_-_Takua_Pa_District,_Phang-nga_Province_(46710893582).jpg |
+| ech.jpg | Charlie Jackson | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Red-eyed_Leaf_Frog_(49661076226).jpg |
+| ca-vang.jpg | לינה אבוגוש | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Gold_fish1.jpg |
+| ca-heo.jpg | NASA | Public domain | https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg |
+| ca-voi.jpg | Juan Cruzado Cortés | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg |
+| cua.jpg | Hans Hillewaert | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cancer_pagurus.jpg |
+| tom.jpg | Maksym Kozlenko | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Prawns_at_Sydney_Fish_Market_-_1.jpg |
+| oc-sen.jpg | Geierunited | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Snail.jpg |
+| buom.jpg | fesoj | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Fesoj_-_Papilio_machaon_(by).jpg |
+| ong.jpg | Andreas Trepte | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg |
+| kien.jpg | Samantha Henneke from Seagrove, North Carolina, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Red_Ant_-_March_2025.jpg |
+| chuon-chuon.jpg | Charles J. Sharp | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Red_grasshawk_(Neurothemis_fluctuans)_male_Phuket_2.jpg |
+| bo-cau.jpg | Diego Delso | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Paloma_brav%C3%ADa_(Columba_livia),_Palacio_de_Nymphenburg,_M%C3%BAnich,_Alemania01.JPG |
+| canh-cut.jpg | Godot13 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:SGI-2016-South_Georgia_(Fortuna_Bay)%E2%80%93King_penguin_(Aptenodytes_patagonicus)_04.jpg |
+| cu.jpg | Carlos Delgado | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bubo_bubo_sibiricus_-_01.JPG |
+| vet.jpg | Charles J. Sharp | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Rainbow_lorikeet_(Trichoglossus_moluccanus_moluccanus)_Sydney.jpg |
+| soc.jpg | Ray eye | CC BY-SA 2.0 de | https://commons.wikimedia.org/wiki/File:Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg |
+| lac-da.jpg | Florian Prischl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_in_Nuweiba.jpg |
+| tao.jpg | Abhijit Tembhekar from Mumbai, India | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Red_Apple.jpg |
+| chuoi.jpg | Alabama Extension | CC0 | https://commons.wikimedia.org/wiki/File:Bananas_(Alabama_Extension).jpg |
+| cam.jpg | Ivar Leidus | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg |
+| xoai.jpg | Ivar Leidus | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg |
+| dua-hau.jpg | Ibo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Watermeloen.jpg |
+| nho.jpg | Vyacheslav Argenberg | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg |
+| dua.jpg | Suniltg at Malayalam Wikipedia | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg |
+| du-du.jpg | H. Zell | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Carica_papaya_005.JPG |
+| dua-xiem.jpg | HRajib | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Coconut_4.jpg |
+| thanh-long.jpg | SMasters | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Pitaya_cross_section_ed2.jpg |
+| na.jpg | Hellkt | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Ata_Sugar-apple_Pinha_Fruta_do_conde.JPG |
+| oi.jpg | Ivar Leidus | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Guava_pink_fruit.jpg |
+| vai.jpg | B.navez | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Litchi_chinensis_fruits.JPG |
+| chom-chom.jpg | không ghi | Public domain | https://commons.wikimedia.org/wiki/File:Rambutan_Fruit.jpg |
+| sau-rieng.jpg | مانفی | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Durian_in_black.jpg |
+| mit.jpg | This work was made by Tushar Hossain and released under the license(s) stated below. Please feel free to use it for any  | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:The_jackfruit_is_holding_on_to_the_tree.jpg |
+| buoi.jpg | Ivar Leidus | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Pomelo_fruit.jpg |
+| dau-tay.jpg | Ivar Leidus | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg |
+| le.jpg | Keith Weller | Public domain | https://commons.wikimedia.org/wiki/File:Pears.jpg |
+| ca-rot.jpg | Evan-Amos | Public domain | https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg |
+| ca-chua.jpg | Softeis | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Tomato_je.jpg |
+| bap-cai.jpg | Kondah | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Chou_1.jpg |
+| su-hao.jpg | Unknown | CC0 | https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var._gongylodes_(kohlrabi).jpg |
+| bi-do.jpg | Infrogmation of New Orleans | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg |
+| dua-chuot.jpg | Stephen Ausmus, USDA ARS | Public domain | https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg |
+| ca-tim.jpg | Joydeep | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG |
+| hanh-tay.jpg | Colin | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg |
+| ot.jpg | Takeaway | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Madame_Jeanette_and_other_chillies.jpg |
+| nam.jpg | chris_73 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:ChampignonMushroom.jpg |
+| sup-lo.jpg | Coyau | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg |
+| ghe.jpg | Thomas Chippendale | CC0 | https://commons.wikimedia.org/wiki/File:Set_of_fourteen_side_chairs_MET_DP110780.jpg |
+| den.jpg | Flickr user "renaissance chambara", cropped by uploader | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Anglepoise_1227.jpg |
+| quat.jpg | Peachyo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hatari_18_inch_fan.jpg |
+| dong-ho.jpg | Sun Ladder | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg |
+| but-chi.jpg | Original uploader was Dmgerman at en.wikipedia | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Pencils_hb.jpg |
+| keo.jpg | Doggerelblogger | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Standard_household_scissors.jpg |
+| thia.jpg | Donovan Govan. | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Soup_Spoon.jpg |
+| bat.jpg | Exploding Boy at en.wikipedia | Public domain | https://commons.wikimedia.org/wiki/File:Two_typical_usuicha_(thin_tea)_bowls_for_the_Japanese_tea_ceremony.jpg |
+| coc.jpg | Factorylad | Public domain | https://commons.wikimedia.org/wiki/File:Mug_of_Tea.JPG |
+| o.jpg | MONNIN Jacques | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg |
+| balo.jpg | de:Benutzer:sjr | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Rucksack1.jpg |
+| chia-khoa.jpg | Trougnouf | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg |
+| ban-chai.jpg | Jonas Bergsten | Public domain | https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg |
+| choi.jpg | Edal Anton Lefterov | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:BroomsforSale.jpg |
+| o-to.jpg | Daniel Lu ( User:dllu ) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg |
+| xe-may.jpg | Devanand.j | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Istockphoto-114285168-612x612.jpg |
+| xe-dap.jpg | 齐健 from Peking, People's Republic of China | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg |
+| xe-buyt.jpg | SIA321 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LTZ1328-19-20241030-160332.jpg |
+| tau-hoa.jpg | Алексей Задонский | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B5%D0%B7%D0%B4_%D0%BD%D0%B0_%D1%84%D0%BE%D0%BD%D0%B5_%D0%B3%D0%BE%D1%80%D1%8B_%D0%A8%D0%B0%D1%82%D1%80%D0%B8%D1%89%D0%B5._%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg |
+| tau-thuy.jpg | Ajepbah | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Containerterminal_Altenwerder_(Hamburg-Altenwerder).Iris_Bolten.4.phb.ajb.jpg |
+| xe-tai.jpg | MercurySable99 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2001_Ford_F-250_Super_Duty_XL_regular_cab_flatbed,_front_left,_05-17-2025.jpg |
+| truc-thang.jpg | Fly45yt | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:VH-SUF_Taking_Off.jpg |
+| cuu-hoa.jpg | William Murphy | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Dublin_Fire_Brigade_Pump_Ladder_D32.jpg |
+| cuu-thuong.jpg | AleWi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Stockholm,_ambulans,_2014,_21.jpg |
