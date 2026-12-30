@@ -1,6 +1,6 @@
 // Ưu tiên mạng để luôn có bản mới; mất mạng thì dùng bản đã lưu.
-const KHO = 'on-bai-48-2b0ca5a5ef';
-const TEP = ["./","./index.html","./mam.js","./mam.css","./manifest.webmanifest","./assets/hinh.bin","./assets/anh.bin","./assets/icons/mam.svg","./assets/icons/apple-touch-icon.png","./assets/icons/icon-192.png","./assets/icons/icon-512.png","./assets/icons/maskable.png","./assets/icons/favicon.png","./data/toan/lop-1.json","./data/toan/lop-2.json","./data/toan/lop-3.json","./data/toan/lop-4.json","./data/toan/lop-5.json","./data/tieng-viet/lop-1.json","./data/tieng-viet/lop-2.json","./data/tieng-viet/lop-3.json","./data/tieng-viet/lop-4.json","./data/tieng-viet/lop-5.json","./data/tieng-anh/lop-1.json","./data/tieng-anh/lop-2.json","./data/tieng-anh/lop-3.json","./data/tieng-anh/lop-4.json","./data/tieng-anh/lop-5.json","./data/nhan-biet.json"];
+const KHO = 'on-bai-49-fe557091f2';
+const TEP = ["./","./index.html","./mam.js","./mam.css","./manifest.webmanifest","./assets/hinh.bin","./assets/anh.bin","./assets/icons/mam.svg","./assets/icons/icon-192.png","./assets/icons/icon-512.png","./assets/icons/maskable.png","./data/toan.json","./data/tieng-viet.json","./data/tieng-anh.json"];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(KHO).then(c => Promise.all(TEP.map(t => c.add(t).catch(e => { if (!t.startsWith('./data/') && !t.endsWith('.bin')) throw e; })))).then(() => self.skipWaiting()));

@@ -111,12 +111,12 @@ DATA_SOURCES.md
 - Văn bản: Chương trình giáo dục phổ thông môn Toán, ban hành kèm Thông tư 32/2018/TT-BGDĐT (Bộ Giáo dục và Đào tạo).
 - Bản đã đọc (trang bên thứ ba, lớp 2, truy cập 2026-12-29):
   https://navi.edu.vn/thu-vien/wp-content/uploads/2024/08/chuong-trinh-moi-gdpt-2018-mon-toan-lop-2.pdf
-- Dùng để: xác định dạng bài; trường `yeuCauCanDat` trong `data/toan/lop-2.json` là bản rút gọn.
+- Dùng để: xác định dạng bài; trường `yeuCauCanDat` trong `data/toan.json (lớp 2)` là bản rút gọn.
 - Tiếng Việt lớp 2 (bản tóm lược, truy cập 2026-12-29):
   https://lophocnguvan.com/chuong-trinh-giao-duc-pho-thong-2018-mon-ngu-van/
 - Làm quen tiếng Anh lớp 1–2 (trích, có lược bớt, truy cập 2026-12-29):
   https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-lam-quen-tieng-anh-lop-1-va-lop-2-1398
-- Câu Tiếng Việt và Tiếng Anh nằm trong `tools/tao-noi-dung.js`, tự soạn.
+- Câu Tiếng Việt và Tiếng Anh nằm trong `data/tieng-viet.json` và `data/tieng-anh.json`, tự soạn.
 - **Chưa làm:** đối chiếu bản công báo gốc và các Thông tư 20/2021, 13/2022, 17/2025, 101/2026.
 
 ## Câu hỏi, lời giải, hình vẽ, icon
@@ -178,7 +178,7 @@ hiển thị bằng phông chữ của máy người dùng.
 Wikimedia Commons; chỉ nhận ảnh thuộc phạm vi công cộng, CC0, CC BY, CC BY-SA. Đã thu nhỏ.
 Tác giả, giấy phép, trang gốc của từng ảnh: `assets/nhan-biet/NGUON.md` (ảnh gốc nằm trong `assets/anh.bin`).
 
-Bản thử Mầm đã biên tập lại câu nhắc giữ trật tự lớp 5 từ bộ câu Tatoeba. Nội dung đối chiếu và lời giải mới nằm trong tools/bien-tap.json.
+Bản thử Mầm đã biên tập lại câu nhắc giữ trật tự lớp 5 từ bộ câu Tatoeba. Nội dung đối chiếu và lời giải mới nằm trong bản lưu công cụ phiên bản 48.
 
 
 assets/nhan-biet/NGUON.md
