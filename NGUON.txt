@@ -149,10 +149,10 @@ https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-lam-quen-tieng-anh-lop-1-va-l
 
 | Bộ | Dùng làm | Tác giả | Giấy phép | Nguồn |
 |---|---|---|---|---|
-| Fluent Emoji (bản Color) | hình minh hoạ, `assets/hinh.bin` | Microsoft Corporation | MIT | https://github.com/microsoft/fluentui-emoji |
+| Fluent Emoji (bản Color) | hình minh hoạ, `assets/hinh.json` | Microsoft Corporation | MIT | https://github.com/microsoft/fluentui-emoji |
 | Lucide | icon nút và menu, `js/ui/icons.js` | Lucide Icons and Contributors | ISC | https://lucide.dev |
 
-Khóa trong `assets/hinh.bin` là mã Unicode của emoji. Toàn văn giấy phép: `icons/LICENSE-fluent.txt`, `icons/LICENSE-lucide.txt`.
+Khóa trong `assets/hinh.json` là mã Unicode của emoji. Toàn văn giấy phép: `icons/LICENSE-fluent.txt`, `icons/LICENSE-lucide.txt`.
 
 ## Font
 
