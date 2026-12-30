@@ -187,6 +187,16 @@ Tác giả, giấy phép, trang gốc của từng ảnh: `assets/nhan-biet/NGUO
 
 Bản thử Mầm đã biên tập lại câu nhắc giữ trật tự lớp 5 từ bộ câu Tatoeba. Nội dung đối chiếu và lời giải mới nằm trong bản lưu công cụ phiên bản 48.
 
+## Lịch ôn ngôn ngữ 35 tuần
+
+Lịch tham khảo theo chủ đề và tiết học. Tiếng Việt chọn một trọng tâm mỗi tuần. Tiếng Anh lớp 1–2 dùng 2 tiết mỗi tuần với hai tiết cuối dự phòng, lớp 3–5 dùng bảng 4 tiết mỗi tuần. Tuần chuyển bài có thể khác giữa trường. Câu và hoạt động mới do Mầm biên soạn. Chưa thẩm định sư phạm.
+
+- Lớp 1 · [Tiếng Việt, Kết nối tri thức](https://download.vn/ke-hoach-day-hoc-mon-tieng-viet-1-sach-ket-noi-tri-thuc-62402) · [Tiếng Anh, Global Success](https://vndoc.com/phan-phoi-chuong-trinh-tieng-anh-1-ket-noi-tri-thuc-voi-cuoc-song-234965)
+- Lớp 2 · [Tiếng Việt, Kết nối tri thức](https://hoatieu.vn/phan-phoi-chuong-trinh-tieng-viet-lop-2-sach-ket-noi-tri-thuc-voi-cuoc-song-208642) · [Tiếng Anh, Global Success](https://vndoc.com/phan-phoi-chuong-trinh-tieng-anh-2-ket-noi-tri-thuc-voi-cuoc-song-236179)
+- Lớp 3 · [Tiếng Việt, Kết nối tri thức](https://hoatieu.vn/ke-hoach-day-hoc-mon-tieng-viet-lop-3-ket-noi-tri-thuc-voi-cuoc-song-214880) · [Tiếng Anh, Global Success](https://vndoc.com/phan-phoi-chuong-trinh-tieng-anh-3-ket-noi-tri-thuc-voi-cuoc-song-267170) · [Chủ đề](https://www.vietjack.com/tieng-anh-3-kn/index.jsp)
+- Lớp 4 · [Tiếng Việt, Kết nối tri thức](https://download.vn/ke-hoach-day-hoc-mon-tieng-viet-4-sach-ket-noi-tri-thuc-68261) · [Tiếng Anh, Global Success](https://vndoc.com/phan-phoi-chuong-trinh-tieng-anh-4-global-success-298702) · [Chủ đề](https://www.vietjack.com/tieng-anh-4-moi/tieng-anh-4-global-success.jsp)
+- Lớp 5 · [Tiếng Việt, Kết nối tri thức](https://hoatieu.vn/ke-hoach-day-hoc-tieng-viet-5-ket-noi-tri-thuc-225356) · [Tiếng Anh, Global Success](https://vndoc.com/phan-phoi-chuong-trinh-tieng-anh-5-global-success-322382) · [Chủ đề](https://www.vietjack.com/tieng-anh-5-moi/tieng-anh-5-global-success.jsp)
+
 
 assets/nhan-biet/NGUON.md
 # Ảnh trong thư mục này
