@@ -1,5 +1,5 @@
 // Ưu tiên mạng để luôn có bản mới; mất mạng thì dùng bản đã lưu.
-const KHO = 'on-bai-50-229a045e4c';
+const KHO = 'on-bai-50-cdd77772a2';
 const TEP = ["./","./index.html","./mam.js","./mam.css","./manifest.webmanifest","./assets/hinh.json","./assets/anh.bin","./assets/icons/mam.svg","./assets/icons/icon-192.png","./assets/icons/icon-512.png","./assets/icons/maskable.png","./data/toan.json","./data/tieng-viet.json","./data/tieng-anh.json"];
 
 self.addEventListener('install', e => {
