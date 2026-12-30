@@ -428,18 +428,22 @@ Người trong một nước phải thương nhau cùng.`,[],"tho")],ba=n=>Ve.fi
   <g fill="#ffd35a" stroke="#d9972e" stroke-width="2"><ellipse transform="rotate(-26 168 151)" cx="168" cy="151" rx="12" ry="16"/><ellipse transform="rotate(26 319 151)" cx="319" cy="151" rx="12" ry="16"/></g>
   <path fill="#ffb524" d="m132 45 5 13 13 5-13 5-5 13-5-13-13-5 13-5zm215 40 4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
   ${[[61,184],[372,183],[423,161]].map(([n,t])=>`<g transform="translate(${n} ${t})"><path d="M0 0v19" stroke="#267553" stroke-width="3"/><path d="M0 0v1M-6 0H6M0-6V6" stroke="white" stroke-width="10" stroke-linecap="round"/><circle r="5" fill="#ffb62e"/></g>`).join("")}
-  </svg>`}var Zo=["danh-van","chinh-ta","tap-to","tap-doc","luyen-noi","cuu-chuong"];function ia(n,t){let i=ot.filter(o=>o.mon===n&&(!o.lop||o.lop.includes(t))).map(o=>({...o,href:`#/tro/${o.id}${o.kieu?"/"+o.kieu:""}`}));return n==="tiengViet"&&i.splice(t===1?2:1,0,{id:"tap-doc",href:"#/doc",ten:"Tập đọc",mo:"Đọc bài, học ca dao",hinh:"📖",mau:"#119C72"}),n==="tiengAnh"&&i.push({id:"luyen-noi",href:"#/tro/luyen-noi/anh",ten:"Luyện nói",mo:"Ghi âm, nghe lại",hinh:"🎤",mau:"#D93A55"}),i}function ui(n,t){if(!Object.hasOwn(I,t)){location.hash="#/";return}gt(`#/mon/${t}`);let{tienDo:i}=n,o=ia(t,i.lop),a=Co(i,t),e=(h,u)=>u.length?`<h2>${h}</h2><div class="luoi-the">${u.map(m=>`<a class="the-to" href="${m.href}" style="--m:${m.mau}">
-    <span class="bieu-tuong" aria-hidden="true">${Li(m)}</span><b>${m.ten}</b><small>${m.mo}</small></a>`).join("")}</div>`:"";n.goc.innerHTML=`
+  </svg>`}var Zo=["danh-van","chinh-ta","tap-to","tap-doc","luyen-noi","cuu-chuong"];function ia(n,t){let i=ot.filter(o=>o.mon===n&&(!o.lop||o.lop.includes(t))).map(o=>({...o,href:`#/tro/${o.id}${o.kieu?"/"+o.kieu:""}`}));return n==="tiengViet"&&i.splice(t===1?2:1,0,{id:"tap-doc",href:"#/doc",ten:"Tập đọc",mo:"Đọc bài, học ca dao",hinh:"📖",mau:"#119C72"}),n==="tiengAnh"&&i.push({id:"luyen-noi",href:"#/tro/luyen-noi/anh",ten:"Luyện nói",mo:"Ghi âm, nghe lại",hinh:"🎤",mau:"#D93A55"}),i}function ui(n,t){if(!Object.hasOwn(I,t)){location.hash="#/";return}gt(`#/mon/${t}`);let{tienDo:i}=n,o=ia(t,i.lop),a=Co(i,t),e=(h,u)=>u.length?`<section style="--so-the:${u.length}"><h2>${h}</h2><div class="luoi-the">${u.map(m=>`<a class="the-to" href="${m.href}" style="--m:${m.mau}">
+    <span class="bieu-tuong" aria-hidden="true">${Li(m)}</span><b>${m.ten}</b><small>${m.mo}</small></a>`).join("")}</div></section>`:"";n.goc.innerHTML=`
     <div class="ux trang-mon ${t}">
       <header class="bia-mon">${tn[t]}<div><h1>${I[t]}</h1><p>Lớp ${Number(i.lop)} · chặng ${(i.chang[t]||0)+1}</p></div></header>
       <a class="nut chinh rong hoc-ngay" href="#/hoc/${t}">${tn.choi} Học 10 câu</a>
       <a class="nut rong" href="#/hoc/${t}/ngan">Ôn nhanh 5 câu</a>
       ${rt(i,t,z()).length?`<a class="nut rong" href="#/hoc/${t}/tuan">Bài bố mẹ chọn tuần này</a>`:""}
-      ${nt(i)}
+      <div class="hang-muc">
+        ${nt(i)}
       ${a?`<section class="the"><p>${a>i.muc?"Con làm tốt quá!":"Mấy buổi này hơi khó với con."} Thử mức <b>${On[a-1]}</b> nhé?</p><button type="button" class="nut chinh" id="doi-muc">Đổi mức</button></section>`:""}
-      ${i.nhatKy.some(h=>h.mon===t&&h.lop===i.lop)?"":`<p><a class="nut rong" href="#/hoc/${t}/do">Thử 5 câu để chọn mức môn này</a></p>`}
-      ${e("Luyện",o.filter(h=>Zo.includes(h.id)))}
-      ${e("Chơi",o.filter(h=>!Zo.includes(h.id)))}
+      ${i.nhatKy.some(h=>h.mon===t&&h.lop===i.lop)?"":`<p class="thu-muc"><a class="nut rong" href="#/hoc/${t}/do">Thử 5 câu để chọn mức môn này</a></p>`}
+      </div>
+      <div class="nhom-mon${o.length<=4?" mot-hang":""}" style="--total:${o.length}">
+        ${e("Luyện",o.filter(h=>Zo.includes(h.id)))}
+        ${e("Chơi",o.filter(h=>!Zo.includes(h.id)))}
+      </div>
     </div>`,tt(n,()=>ui(n,t));let c=n.goc.querySelector("#doi-muc");c&&(c.onclick=()=>{i.muc=a,n.luu(),ui(n,t)})}var Me=[[".nut-choi","Bắt đầu học","Bấm nút to này để làm 10 câu."],[".nhiem-vu","Nhiệm vụ","Làm đủ ba việc thì rương quà mở ra."],[".dock, .u417-nav","Chọn môn","Muốn học môn nào thì bấm môn đó."],[".bome","Dành cho bố mẹ","Đổi lớp, xem phần con hay sai, sao lưu."]],Se=(n,t=!0)=>Object.keys(I).filter(i=>t||i!=="tiengAnh").reduce((i,o)=>(n[o]||0)<(n[i]||0)?o:i);function De(n,t){let i=n.nhatKy.filter(o=>o.ngay===t);return[["Học xong một buổi",Math.min(1,i.length),1],["Học hai môn khác nhau",Math.min(2,new Set(i.map(o=>o.mon)).size),2],["Trả lời đúng 8 câu hôm nay",Math.min(8,i.reduce((o,a)=>o+a.dung,0)),8]]}var we={1:["danh-van","nhan-biet","tap-to/chu"],2:["chinh-ta","cuu-chuong","nhan-biet"],3:["cuu-chuong","chinh-ta","xep-chu"],4:["cuu-chuong","xep-chu","the-tu"],5:["cuu-chuong","xep-chu","the-tu"]};function Yi(n){let{goc:t,tienDo:i}=n;gt("#/");let o=z(),a=Number(i.lop),e=pn(Y().chon),c=Se(i.chang,i.goiYAnh??a>=3),h=De(i,o),u=h.every(([,p,$])=>p>=$),m=Bi(i.onLai.filter(p=>(p.cau.lop||2)===a),o).length,g=zt(i,o),s=g?"Hôm nay học đủ rồi, mình nghỉ mắt nhé!":u?"Con mở được rương rồi, giỏi quá!":m?`Có ${m} câu đang chờ con ôn lại.`:h[0][1]?"Thêm một chút nữa nào!":"Mình cùng chơi nhé!",l=Object.keys(I).flatMap(p=>ia(p,a)),r=we[a].map(p=>l.find($=>$.id===p||$.href===`#/tro/${p}`)).filter(Boolean);t.innerHTML=`
     <div class="ux nha">
       <header class="hud">
